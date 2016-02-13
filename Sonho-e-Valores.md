@@ -19,8 +19,9 @@ Para nós o que conta são as pessoas (certas) e não as idéias!
 
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita)  
-- Resiliência e Disciplina  
-- Trabalhe duro e estude muito - "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"
+- "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"
+  - Tenha resiliência e disciplina  (não existe fraco ou preguiçoso bem sucedido)
+  - Trabalhe duro e estude muito  (não existe burro bem sucedido)
 - Seja rápido e tenha senso de urgência  
 - Quem manda na empresa são nossos clientes/usuários  
 - Pense e aja como dono  
