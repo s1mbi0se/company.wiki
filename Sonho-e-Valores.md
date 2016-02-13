@@ -25,7 +25,8 @@ Para nós o que conta são as pessoas (certas) e não as idéias!
   - Tenha resiliência e disciplina  (não existe fraco ou preguiçoso bem sucedido)
   - Trabalhe duro e estude muito  (não existe burro bem sucedido)
 - Seja rápido e tenha senso de urgência  
-- Jamais durma com uma dúvida ou algo engasgado na garganta  
+- Trabalhe sempre sob pressão (você só descobre seus novos limites após superar os anteriores)  
+- Jamais vá dormir com com uma dúvida não questionada ou algo engasgado na garganta  
 - Tenha a criatividade e alegria de um Brasileiro e o todo o restante de um Alemão  
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores  
 - Tire da empresa, o quanto antes, qualquer um que não tenha TODOS esses valores  
