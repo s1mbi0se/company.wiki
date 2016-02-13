@@ -1,6 +1,6 @@
 - Empresa
   - [Por que "Simbiose"?] (Por-que-Simbiose%3F)
-  - Sonho e Valores
+  - [Sonho e Valores] (Sonho-e-valores)
   - História da Simbiose
   - Nossa Cultura
   - Regras internas
