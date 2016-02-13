@@ -1,0 +1,12 @@
+## Nosso Sonho
+
+> Incentivar e apoiar bons desenvolvedores à empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira;
+
+Diferente da maioria das empresas, o objetivo da Simbiose não é utilizar profissionais para que a empresa atinja seus objetivos financeiros. Na verdade, trabalhamos de forma totalmente diferente.
+
+Todos os desenvolvedores que trabalham conosco, são constantemente treinados e incentivados a criar iniciativas próprias apoiadas pela Simbiose, enquanto aprendem e trabalham nas idéias e iniciativas propostas pela empresa.
+
+Nosso objetivo é criar um ecossistema onde bons desenvolvedores possam usufruir de toda relação simbiótica existente entre as iniciativas e tecnologias criadas pela Simbiose, visando criar, lançar e evoluir suas próprias iniciativas (startups) com nosso apoio.
+
+### Então a Simbiose é uma "aceleradora"?
+Não. Nós somos uma startup shop
