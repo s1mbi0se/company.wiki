@@ -29,6 +29,11 @@ Para nós o que conta são as pessoas (certas) e não as idéias!
 - Seja rápido e tenha senso de urgência;  
 - Trabalhe sempre sob pressão; (você só descobre seus novos limites após superar os anteriores)  
 - Jamais vá dormir com com uma pergunta não respondida ou algo engasgado na garganta;  
-- Tenha a criatividade e alegria de um Brasileiro e o todo o restante de um Alemão;  
+- Se inspire na criatividade e alegria de um Brasileiro e o todo o restante em um Alemão;  
+- Não tenha nenhum medo do fracasso;  
+- Quem vive de passado é museu, aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores;  
 - Tire da empresa, o quanto antes, qualquer um que não tenha TODOS esses valores;  
+
+
+> Só vencem os que acreditam vencer. Persista até o fim. O maior fracasso é o desânimo: Concentre-se!
