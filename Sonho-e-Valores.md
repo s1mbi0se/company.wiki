@@ -13,3 +13,14 @@ Não. Nós somos o que os Americanos chamam de "startup studio, a company that c
 
 Nós não buscamos projetos externos para investir ou acelerar. Nós buscamos boas pessoas, com o perfil e atitudes certas, para capacitar e apoiar, até que se tornem bem sucedidas.  
 Para nós o que conta são as pessoas (certas) e não as idéias!
+
+
+## Nossos Valores
+
+- Faça o bem, sempre;
+- Diga a verdade, sempre, doa a quem doer; (Não minta ou omita)  
+- Resiliência e Disciplina  
+- Trabalhe duro e estude muito - "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"
+- Seja rápido e tenha senso de urgência  
+- Quem manda na empresa são nossos clientes/usuários  
+- Pense e aja como dono  
