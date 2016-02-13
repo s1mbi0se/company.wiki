@@ -17,11 +17,15 @@ Para nós o que conta são as pessoas (certas) e não as idéias!
 
 ## Nossos Valores
 
+- Quem manda na empresa são nossos clientes/usuários  
+- Pense e aja como dono  
 - Faça o bem, sempre;
-- Diga a verdade, sempre, doa a quem doer; (Não minta ou omita)  
+- Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, um dia a verdade aparece e sua credibilidade acaba)  
 - "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"
   - Tenha resiliência e disciplina  (não existe fraco ou preguiçoso bem sucedido)
   - Trabalhe duro e estude muito  (não existe burro bem sucedido)
 - Seja rápido e tenha senso de urgência  
-- Quem manda na empresa são nossos clientes/usuários  
-- Pense e aja como dono  
+- Jamais durma com uma dúvida ou algo engasgado na garganta  
+- Tenha a criatividade e alegria de um Brasileiro e o todo o restante de um Alemão  
+- Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores  
+- Tire da empresa, o quanto antes, qualquer um que não tenha TODOS esses valores  
