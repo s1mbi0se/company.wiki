@@ -1,5 +1,5 @@
 - Empresa
-  - [Por que "Simbiose"?] (Por que Simbiose)
+  - [Por que "Simbiose"?] (Por que Simbiose?)
   - Sonho e Valores
   - História da Simbiose
   - Nossa Cultura
