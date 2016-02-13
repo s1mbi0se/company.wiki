@@ -9,4 +9,6 @@ Todos os desenvolvedores que trabalham conosco, são constantemente treinados e 
 Nosso objetivo é criar um ecossistema onde bons desenvolvedores possam usufruir de toda relação simbiótica existente entre as iniciativas e tecnologias criadas pela Simbiose, visando criar, lançar e evoluir suas próprias iniciativas (startups) com nosso apoio.
 
 ### Então a Simbiose é uma "aceleradora"?
-Não. Nós somos uma startup shop
+Não. Nós somos o que os Americanos chamam de "startup studio, a company that creates new companies".
+
+Nós não buscamos projetos externos para apoiar ou acelerar. Nós buscamos boas pessoas, com o perfil e atitudes certas, para capacitar e apoiar, até que se tornem bem sucedidas.
