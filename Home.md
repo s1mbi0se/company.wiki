@@ -19,6 +19,7 @@
     - Férias e Feriados
     - Regras para Investimento em Cursos e Treinamentos
   
+
 - Processo de Seleção e Contratação
   - O que devo saber antes de me candidatar? 
   - Fluxo e prazos
@@ -28,10 +29,12 @@
   - O que esperar do primeiro dia, semana, mês e ano de trabalho
   - Opiniões de quem trabalha ou já trabalhou conosco
 
+
 - Projetos & Produtos
   - Conceito Simbiótico
   - Mercado Foco
   - Lista dos Projetos & Produtos
+
 
 - Projetos e Iniciativas Internas
   - Desafios Simbiose
@@ -41,6 +44,7 @@
   - Sua Saúde, Sua Vida
   - Eu sou dono, porr@!
   
+
 - Documentos e Procedimentos Internos
   - Operações e Organização Interna
     - Reuniões Semanais e Horários
@@ -63,6 +67,7 @@
     - Avaliações de Desempenho
     - Procedimento para Solicitações ao RH
 
+
 - Tecnologias e Conceitos Utilizados
   - Linguagens
   - Armazenamento de Dados
@@ -76,9 +81,11 @@
   - Machine Learning
   - Conceitos
 
+
 - Ferramentas Utilizadas no Dia a Dia
   - Comunicação
   - Desenvolvimento
+
 
 - Leituras e Cursos Recomendados
   - Startup e Empreendedorismo
@@ -86,6 +93,3 @@
   - Processamento de Dados
   - Information Retrieval
   - Machine Learning
-
-
-
