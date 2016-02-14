@@ -1,5 +1,5 @@
 ## Forma de contratação
-Infelizmente a única forma legal de você contratar uma pessoa no Brasil é através de CLT. Qualquer outra forma, por mais amigável ou legalmente amparada que seja, é ilegal perante a lei.
+Infelizmente a única forma legal de uma empresa contratar uma pessoa no Brasil é através de CLT. Qualquer outra forma, por mais amigável ou legalmente amparada que seja, é ilegal perante a lei.
 
 Diante disso, mesmo sendo contra nosso desejo/vontade, pois acreditamos que o governo administra muito mal o dinheiro que destinamos ao pagamento de impostos e encargos, nossa única forma de contratação atualmente é CLT.
 
