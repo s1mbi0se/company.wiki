@@ -4,7 +4,6 @@
   - [Nossos Valores] (Nossos Valores)
   - [História da Simbiose] (Historia da Simbiose)
   - [Nossa Cultura] (Nossa Cultura)
-  - [Regras Internas] (Regras Internas)
   - [Estrutura Organizacional] (Estrutura Organizacional)
   - [Como nossas pessoas são avaliadas] (Como nossas pessoas são avaliadas)
   - [Fale conosco] (Fale conosco)
