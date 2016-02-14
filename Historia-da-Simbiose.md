@@ -59,4 +59,6 @@ Ainda em 2015, trabalhamos fortemente na criação de diversos novos produtos qu
 
 Todos os produtos e serviços que tiveram seu desenvolvimento iniciado em 2015, serão lançamos nos primeiros meses de 2016.
 
+PS: Continuamos totalmente independentes, sem precisar de nenhum capital externo para crescer e evoluir.
+
 Em breve mais detalhes...
