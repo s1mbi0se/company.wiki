@@ -1,4 +1,4 @@
-- Empresa
+## Empresa
   - [Por que "Simbiose"?] (Por-que-Simbiose%3F)
   - [Nosso Sonho] (Nosso Sonho)
   - [Nossos Valores] (Nossos Valores)
@@ -18,7 +18,7 @@
     - [Regras para Investimento em Cursos e Treinamentos] (Regras para Investimento em Cursos e Treinamentos)
   
 
-- Processo de Seleção e Contratação
+## Processo de Seleção e Contratação
   - O que devo saber antes de me candidatar? 
   - Fluxo e prazos
   - Como se candidatar
@@ -28,13 +28,13 @@
   - Opiniões de quem trabalha ou já trabalhou conosco
 
 
-- Projetos & Produtos
+## Projetos & Produtos
   - Conceito Simbiótico
   - Mercado Foco
   - Lista dos Projetos & Produtos
 
 
-- Projetos e Iniciativas Internas
+## Projetos e Iniciativas Internas
   - Desafios Simbiose
   - Workshops Pessoais
   - Hackathon
@@ -43,7 +43,7 @@
   - Eu sou dono, porr@!
   
 
-- Documentos e Procedimentos Internos
+## Documentos e Procedimentos Internos
   - Operações e Organização Interna
     - Reuniões Semanais e Horários
     - Comitê para Avaliação de Arquitetura
@@ -66,7 +66,7 @@
     - Procedimento para Solicitações ao RH
 
 
-- Tecnologias e Conceitos Utilizados
+## Tecnologias e Conceitos Utilizados
   - Linguagens
   - Armazenamento de Dados
     - SQL-like
@@ -80,12 +80,12 @@
   - Conceitos
 
 
-- Ferramentas Utilizadas no Dia a Dia
+## Ferramentas Utilizadas no Dia a Dia
   - Comunicação
   - Desenvolvimento
 
 
-- Leituras e Cursos Recomendados
+## Leituras e Cursos Recomendados
   - Startup e Empreendedorismo
   - Armazenamento de Dados
   - Processamento de Dados
