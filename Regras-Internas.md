@@ -3,8 +3,8 @@ Essas são algumas das regras de trabalho da Simbiose que não são negociáveis
 Se alguma das regras abaixo não for cumprida, acreditamos que você não tenha o perfil para atingir o [nosso sonho] (nosso sonho) e, portanto, deva buscar outra empresa.
 
 * Você deve ter um local de trabalho próprio/adequado;  
-Não é por que você trabalha de casa que irá trabalhar na cozinha, sala de TV, etc..  
-Você deve ter um ambiente de trabalho quieto, agradável e sem perturbações.
+Não é por que você trabalha de casa que irá ficar na cozinha, sala de TV, etc..  
+Você deve ter um ambiente exclusivo de trabalho, que seja quieto, agradável e sem perturbações.
 
 * Você deve ter uma rotina de trabalho;  
 O simples fato de você trabalhar de casa não significa que você possa simplesmente levantar da cama e ligar o computador.  
