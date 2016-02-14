@@ -1,0 +1,23 @@
+Somos muito flexíveis quanto o horário de trabalho das pessoas que trabalham conosco.
+
+A nossa regra é simples:  
+a) Caso você seja organizado, produtivo e tenha foco: 6 horas por dia + 1 hora de almoço (opcional), apenas caso você deseje fazer um intervalo durante as 6 horas.  
+b) Caso você não seja organizado, nem tenha foco: 8 horas por dia + 1 hora de almoço;  
+
+Diante disso, obviamente as pessoas que trabalham conosco fazem 6 horas por dia, no horário definido por ela em conjunto com a empresa.
+
+Nesse link abaixo você pode visualizar o horário de trabalho de todas as pessoas da empresa. (link acessível apenas para pessoas da Simbiose)  
+[Horário de Trabalho da Equipe] (https://docs.google.com/spreadsheets/d/1c2MoT5s4p2SZEM5-RpTXE77UGWkWu4-7m5POjEvC8_w/edit#gid=0&vpid=C4)
+
+Como preencher a planilha de horário:  
+1) Essa planilha está acessível apenas usando a conta de email da Simbiose;  
+2) O preenchimento deve ser por dia da semana, mas não tem problema se no seu caso todos os dias forem iguais;  
+3) Coloque "1" no horário que for trabalhar e que deverá estar disponível para toda a equipe;  
+4) Coloque horários que você consiga cumprir 99% das vezes... não adianta colocar um horário e nunca cumprir (chegar atrasado).  
+
+Observações e Regras sobre os horários:  
+1) Se você já sabe que em determinado dia da semana e/ou em um horário específico possui algum compromisso e que ficará ausente, deixe o horário em branco;  
+2) Seus horários não devem ser blocos com menos de 3 horas cada, isso é, não pode fazer 2 horas, depois mais 2 horas, depois mais 2 horas em horários totalmente diferentes; (tirando as exceções acima mencionadas e os almoços)  
+3) Os horários de almoço e/ou lanche devem ficar em branco; (mas você pode fazer 6 horas "diretas" se preferir)  
+4) Seus horários não podem superar 6 horas por dia e não devem ser menores do que 5 horas por dia, sendo que essa 1 hora restante deve ser "compensada" em outro dia da MESMA semana;  
+5) O total de horas semanais deve ser 30;  
