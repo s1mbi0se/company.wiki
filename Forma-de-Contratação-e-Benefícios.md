@@ -6,7 +6,7 @@ Diante disso, mesmo sendo contra nosso desejo/vontade, pois acreditamos que o go
 ## Benefícios
 Acreditamos que o fornecimento de benefícios como Vale Refeição, Vale Transporte, Plano Odontológico, Assistência Média, dentro outros, são totalmente contra a [nossa cultura] (nossa cultura) e o [nosso sonho] (nosso sonho), pois não incentivam em nada as pessoas a empreender ou correrem atrás de seus objetivos e sonhos, ao contrário, na nossa visão, as torna mais acomodadas.
 
-Nossa visão é que um empreendedor de verdade prefere ganhar dinheiro e ele mesmo decidir como e onde investir seu dinheiro.
+Nossa visão é que um empreendedor de verdade prefere ganhar dinheiro e depois ele mesmo decidir como e onde irá investi-lo.
 
 Diante disso, não fornecemos e não forneceremos quaisquer benefícios para quem trabalha conosco, com excessão dos itens listados abaixo.
 
