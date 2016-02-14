@@ -51,7 +51,7 @@ Durante todo o ano de 2015 nós fizemos um completo realinhamento na empresa, pr
 
 Foi nesse grande realinhamento que mudamos totalmente o formato e sonho da empresa, deixando de ser apenas uma empresa de tecnologia que cria produtos de alta tecnologia, para sermos um verdadeiro ecossistema para desenvolvimento e apoio de bons desenvolvedores que queriam empreender.
 
-Entenda mais sobre isso lendo sobre o Nosso Sonho.
+Entenda mais sobre isso lendo sobre o [Nosso Sonho] (Nosso Sonho).
 
 Ainda em 2015, trabalhamos fortemente na criação de diversos novos produtos que utilizam nossa plataforma de processamento de dados, bem como todos nossos dados, para prover serviços e produtos que melhorem a vida de empresas e pessoas.
 
