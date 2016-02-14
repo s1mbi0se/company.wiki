@@ -7,18 +7,16 @@
   - [Regras Internas] (Regras Internas)
   - [Estrutura Organizacional] (Estrutura Organizacional)
   - [Como nossas pessoas são avaliadas] (Como nossas pessoas são avaliadas)
-  - [No que ainda pecamos] (No que ainda pecamos)
-  - [Onde acreditamos que somos melhores] (Onde acreditamos que somos melhores)
   - [Fale conosco] (Fale conosco)
   - RH
-    - Regras do Trabalho Remoto
-    - Regras para Contratação
-    - Forma de Contratação e Benefícios
-    - Horário de Trabalho
-    - Plano de Carreira
-    - Metas Pessoais
-    - Férias e Feriados
-    - Regras para Investimento em Cursos e Treinamentos
+    - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)
+    - [Regras para Contratação] (Regras para Contratação)
+    - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)
+    - [Horário de Trabalho] (Horário de Trabalho)
+    - [Plano de Carreira] (Plano de Carreira)
+    - [Metas Pessoais] (Metas Pessoais)
+    - [Férias e Feriados] (Férias e Feriados)
+    - [Regras para Investimento em Cursos e Treinamentos] (Regras para Investimento em Cursos e Treinamentos)
   
 
 - Processo de Seleção e Contratação
