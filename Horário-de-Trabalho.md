@@ -23,5 +23,5 @@ No link abaixo você pode visualizar o horário de trabalho de todas as pessoas 
 3) Os horários de almoço e/ou lanche devem ficar em branco; (mas você pode fazer 6 horas "diretas" se preferir)  
 4) Seus horários preferencialmente não devem superar 6 horas por dia;
 5) Caso excepcionalmente precise fazer 5 horas em um determinado dia da semana, essa 1 hora restante deve ser "compensada" em outro dia da MESMA semana;  
-6) Seus horários de trabalho devem ser alocados entre 7:00 AM e 20:00 PM, de segunda-feira a sexta-feira.
+6) Seus horários de trabalho devem ser alocados entre 7:00 AM e 20:00 PM, de segunda-feira a sexta-feira.  
 7) O total de horas trabalhadas na semana deve ser igual a 30;  
