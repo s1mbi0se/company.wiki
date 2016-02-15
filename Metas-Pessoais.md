@@ -1,13 +1,13 @@
-No início de cada ano, é uma prática da Simbiose solicitar de cada pessoa da equipe estabeleça suas metas profissionais para o ano.
+No início de cada ano é uma prática da Simbiose solicitar de cada pessoa da equipe estabeleça suas metas profissionais para o ano que está iniciando.
 
-O objetivo com essa solicitação é apoiar e garantir que todas as pessoas da nossa equipe saibam exatamente o que desejam conquistar ao longo do ano e que possuem a visibilidade completa do que precisam fazer para atingir seus objetivos.
+O objetivo com essa solicitação é incentivar e garantir que todas as pessoas da nossa equipe saibam exatamente o que desejam conquistar ao longo do ano e que possuem a visibilidade completa do que precisam fazer para atingir seus objetivos.
 
 Para ajudar nas definições e desdobramento das metas, disponibilizamos um modelo de planilha que pode ser acessado através do link abaixo:
 
 [Modelo para Definição e Desdobramento de Metas 2016] ()
 
 **Como definir suas metas e realizar o desdobramento delas:**
-Definir as metas e realizar o desdobramento das ações que precisam ser concluídas para que as metas sejam cumpridas não é uma tarefa simples e fácil.  
+Definir as metas e realizar o desdobramento das ações que precisam ser concluídas para que as metas sejam cumpridas, não é uma tarefa simples e fácil.  
 
 Diante disso, sugerimos a leitura dos seguintes links:
 - https://www.mindtools.com/page6.html
