@@ -1,6 +1,6 @@
 
 ## Simbiose
-Para aqueles que nesse momento não lembram do que estudaram na escola, segue a definição de Simbiose, no contexto da biologia:
+Para aqueles que nesse momento não lembram muito do que estudaram na escola sobre biologia, segue a definição de Simbiose:
 
 > "[Simbiose] (https://pt.wikipedia.org/wiki/Simbiose) é uma relação mutuamente vantajosa entre dois ou mais organismos vivos de espécies diferentes."
 
@@ -12,7 +12,9 @@ Segundo o dicionário, uma das definições de [ventures] (http://dictionary.ref
 
 > "A business enterprise or speculation in which something is risked in the hope of profit; a commercial or other speculation"
 
-O "Ventures", que acompanha o "Simbiose", foi adicionado justamente para deixar claro que todos nossos projetos e iniciativas são altamente inovadoras e, consequentemente, trazem consigo diversos riscos e também muitas oportunidades.
+O "Ventures", que acompanha o "Simbiose", foi adicionado justamente para deixar claro que todos nossos projetos e iniciativas são altamente inovadores e, consequentemente, trazem consigo diversos riscos mas também muitas oportunidades de ganho e crescimento.
 
 ## Simbiose Ventures
 Diante dos conceitos expostos acima, o que se pode esperar da Simbiose Ventures é uma empresa que concentre um grande volume de projetos altamente inovadores e desafiadores, onde todos contribuem e beneficiam uns aos outros de alguma forma.
+
+Todos os projetos futuro que pretendemos criar devem, obrigatoriamente, possibilitar algum tipo de relação simbiótica com os demais projetos que já foram criados anteriormente.
