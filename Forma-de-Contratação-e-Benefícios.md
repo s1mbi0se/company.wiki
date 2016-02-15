@@ -11,4 +11,4 @@ Nossa visão é que um empreendedor de verdade prefere ganhar seu próprio dinhe
 Diante disso, não fornecemos e não forneceremos quaisquer benefícios para quem trabalha conosco, com excessão dos itens listados abaixo.
 
 * [Investimento em cursos e treinamentos] (Regras-para-Investimento-em-Cursos-e-Treinamentos)
-* [Projetos e Iniciativas Internas] (https://github.com/s1mbi0se/company/wiki/Simbiose-Ventures#projetos-e-iniciativas-internas)
+* [Projetos e Iniciativas Internas] (https://github.com/s1mbi0se/company/wiki#projetos-e-iniciativas-internas)
