@@ -1,5 +1,6 @@
-A cultura que criamos e mantemos dentro da Simbiose é única e entendemos que não é qualquer pessoa que se adapta a ela.   
-Diante disso, sugerimos que você leia atentamente cada um dos itens abaixo, aproveitando para questionar se é esse tipo de empresa que você quer fazer parte.
+A cultura que criamos e mantemos dentro da Simbiose é única e entendemos que não é qualquer pessoa que se adapte a ela.   
+
+Diante disso, sugerimos que leia atentamente cada um dos itens abaixo, aproveitando para questionar se é esse tipo de empresa que você quer fazer parte.
 
 Nossa cultura está diretamente alinhada com [nossos valores] (nossos valores) quanto empresa.  
 
@@ -15,11 +16,11 @@ Resumindo: missão dada, missão cumprida, ponto final.
 ## Cultura sobre pessoas
 Acreditamos totalmente em meritocracia, considerando que as pessoas partam da mesma base e tenham as mesmas condições para crescimento e demonstração de suas capacidades e competências.  
 
-Por conta disso, sempre trabalhamos e nos preocupamos em possibilitar que todas as nossas pessoas tenham o mesmo ponto de partida e todas as condições para crescimento.  
+Por conta disso, sempre trabalhamos e nos preocupamos em possibilitar que todas as nossas pessoas tenham o mesmo ponto de partida e as mesmas condições para crescimento.  
 
-Isso pode parecer duro e frio para alguns, mas acreditamos que exista um processo de [seleção natural] (https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural) para todas as pessoas que contratamos, onde somente as pessoas mais alinhadas com [nossos valores] (nossos valores) continuam e perpetuam dentro da empresa.  
+Isso pode parecer duro e frio para alguns, mas acreditamos que exista um processo de [seleção natural] (https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural) para todas as pessoas que contratamos, onde somente as pessoas mais alinhadas com [nossos valores] (nossos valores) permanecem e perpetuam dentro da empresa.  
 
-Acreditamos que o vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev reflita muito sobre nossa visão e filosofia a respeito das nossas pessoas.  
+Acreditamos que o vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev reflita muito sobre nossa visão e filosofia de como cuidar de nossas pessoas.  
 [Carlos Brito em Stanford - Hire the Right People] (https://www.youtube.com/watch?v=OSnWnqq23JU)
 
 Se você não acredita em meritocracia ou acha que meritocracia "depende do caso", a Simbiose não é o melhor lugar para você.  
@@ -27,48 +28,48 @@ Se você não acredita em meritocracia ou acha que meritocracia "depende do caso
 ## Cultura sobre remuneração e crescimento
 Toda nossa cultura sobre remuneração e crescimento dentro da empresa está diretamente alinhada ao [nosso sonho] (nosso sonho), que é "incentivar e apoiar bons desenvolvedores à empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira".  
 
-Diante disso, na Simbiose, você é o único e exclusivo responsável por seu crescimento! Não existe camaradagem ou compaixão. Se você cumprir com suas metas e objetivos você irá crescer, caso contrário, não.  
+Diante disso, na Simbiose você é o único e exclusivo responsável por seu crescimento! Não existe camaradagem ou compaixão. Se você cumprir com suas metas e objetivos irá crescer sem precisar pedir ou justificar, caso contrário, não irá.  
 
-Criamos um [plano de carreira] (plano de carreira) que serve como base para seu crescimento de remuneração dentro da empresa, enquanto você estuda, aprende e se prepara para empreender e, consequentemente, adquirir sua independência financeira.  
+Criamos um [plano de carreira] (plano de carreira) que serve como base para o crescimento de sua remuneração dentro da empresa, enquanto você estuda, aprende e se prepara para empreender e, consequentemente, adquirir sua independência financeira.  
 
-Não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria "independência financeira" e, consequentemente, a concretização do [nosso sonho] (nosso sonho).
+Não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "independência financeira" e, consequentemente, a concretização do [nosso sonho] (nosso sonho).
 
 **IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, começar de baixo, tendo sua remuneração inicial a primeira faixa do [plano de carreira] (plano de carreira)! Ninguém pode iniciar ganhando mais do que estabelece a primeira faixa do plano de carreira, independente de quem seja ou quais competências e qualificações tenha.  
-Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira avaliação de desempenho, que acontece religiosamente após 6 meses da data de entrada na empresa.
+Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira [avaliação de desempenho] (https://github.com/s1mbi0se/company/wiki/Como-nossas-pessoas-s%C3%A3o-avaliadas#avalia%C3%A7%C3%A3o-individual-semestral), que acontece religiosamente após 6 meses da data de entrada na empresa.
 
 Portanto, se você busca apenas um lugar para "trabalhar" e ganhar "x mil reais por mês", a Simbiose não é o melhor lugar para você.  
 
 ## Cultura sobre forma de trabalho
 Nós temos uma cultura de cobrança muito forte sobre organização, disciplina e cumprimento de metas.  
-Não temos e não teremos a cultura ou objetivo de ser um lugar "cool to work". Acreditamos que a Simbiose é um lugar pra ganhar dinheiro, aprender e crescer. Diante disso, se deseja um lugar "cool to work", jogar videogame, andar de bicicleta, ter almoço grátis, etc... essa empresa não é para você.
+Não temos a cultura ou objetivo de ser um lugar "cool to work". Acreditamos que a Simbiose é um lugar pra ganhar aprender, crescer e realizar seus sonhos profissionais. Diante disso, se deseja um lugar "cool to work", jogar videogame, andar de bicicleta, ter almoço grátis, etc... essa empresa não é para você.
 
-Todas as pessoas que trabalham conosco são diariamente questionadas sobre sua organização, sua disciplina e o que estão fazendo para que suas metas sejam atingidas.
+Todas as pessoas que trabalham conosco são diariamente questionadas sobre sua organização, disciplina e o que estão fazendo para que suas metas sejam atingidas.  
 
-Nós temos um ritmo de trabalho forte, mas prezamos muito pelo equilíbrio entre vida pessoal e profissional.  
-Ainda assim, temos uma grande expectativa e cobramos fortemente todos da nossa equipe sobre a evolução nos estudos nas horas em que não está trabalhando.  
-Isso novamente faz parte dos nossos valores: "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"  
+Temos um ritmo de trabalho MUITO forte, mas também prezamos MUITO pelo equilíbrio entre vida pessoal e profissional.  
+Ainda assim, existe uma grande expectativa e cobramos fortemente todos da nossa equipe sobre a evolução nos estudos nas horas em que não está trabalhando.  
+Isso novamente faz parte dos [nossos valores] (https://github.com/s1mbi0se/company/wiki/Nossos-Valores): "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"  
 
-Nosso estilo de gestão é muito simples: todas as pessoas iniciam tendo liberdade para fazer o que bem entender, porém, se não entregar os projetos no prazo e não tiver pedido ajuda, passará a ser micro-gerenciado, até que possa readquirir nossa confiança para ter liberdade plena.  
+Nosso estilo de gestão é muito simples: todas as pessoas iniciam tendo liberdade para fazer o que bem entender, porém, se não entregar os projetos no prazo e não tiver insistentemente pedido ajuda para tentar cumprir as metas, passará a ser micro-gerenciado, até que possa readquirir nossa confiança para ter liberdade plena.  
 
-Não somos "xiitas" quanto a prazos de projetos, afinal, desenvolvimento e criação de produtos na maioria dos casos é uma arte, mas também não aceitamos que os prazos e projetos sejam sempre furados.  
+Não somos "xiitas" quanto aos prazos de projetos, afinal, desenvolvimento e criação de produtos na maioria dos casos é uma arte, mas também não aceitamos que os prazos dos projetos sejam sempre furados.  
 
 Não impomos um método de organização para todos, cada um utiliza a forma de organização que for melhor para si, desde que efetivamente exista organização e que consigamos ter visibilidade sobre as tarefas e o andamento do projetos.  
 
-Trabalhamos muito com a mentalidade de desenvolvedores de projetos Open Source, isso é, existem tarefas que precisam ser feitas e você deve buscá-las, sem que ninguém precise te mandar ou te cobrar, pois se isso tiver que acontecer, você jamais será um empreendedor.  
+Trabalhamos muito com a mentalidade dos grandes desenvolvedores de projetos Open Source, isso é, existem tarefas que precisam ser feitas e você deve buscá-las, sem que ninguém precise te mandar ou te cobrar, pois se isso tiver que acontecer, você jamais será um empreendedor, afinal, ninguém precisa mandar um empreendedor fazer o que precisa ser feito.  
 
 Diante do exposto, se você busca um lugar "tranquilo" para trabalhar, a Simbiose não é o melhor lugar para você.  
 
 ## Cultura sobre gestão
-Os gestores da empresa possuem um bom conhecimento técnico, mas as vezes suas expectativas em relação a algo podem ser irreais ou distorcidas. Diante disso, caberá a você demostrar que o que foi solicitado não pode ser feito no prazo imaginado.
+Os gestores da empresa possuem um bom conhecimento técnico, mas as vezes suas expectativas em relação a algo podem ser irreais ou distorcidas. Diante disso, caberá a você demostrar que o que foi solicitado não pode ser feito no prazo desejado ou imaginado.
 
 Ainda assim, vale lembrar que os gestores dessa empresa pensam e agem de acordo com essa afirmação:  
 "Não sabendo que era impossível, foi lá e fez" Jean Cocteau / Mark Twain
 
 ## Cultura sobre equipe
-A Simbiose é reconhecida por todos que trabalham ou já trabalharam na empresa por ter uma equipe de verdade, onde todas as pessoas se ajudam e apoiam o tempo todo.
+A Simbiose é reconhecida por todos que trabalham ou já trabalharam conosco por ter uma equipe de verdade, onde todas as pessoas se ajudam e apoiam o tempo todo.  
 
-Não existe espaço para individualismo ou "estrelinhas" na empresa.
+Não existe espaço para individualismo ou "estrelinhas" na empresa.  
 
-Por conta disso, é esperado que todos se coloquem à disposição para ajudar um colega que está enfrentando alguma dificuldade e ofereça ajuda proativamente.  
+Por conta disso, é esperado que todos se coloquem à disposição para ajudar um colega que esteja enfrentando alguma dificuldade e ofereça ajuda proativamente.  
 
-Ninguém chega lá sozinho. Se você acha que é um gênio e que conseguirá desvendar a próxima grande teoria do mundo sozinho, a Simbiose não é o melhor lugar para você.  
+Acreditamos que "ninguém chega lá sozinho". Se você acha que é um gênio e que conseguirá desvendar a próxima grande teoria do mundo sozinho, a Simbiose não é o melhor lugar para você.  
