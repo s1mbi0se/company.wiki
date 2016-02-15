@@ -1,14 +1,14 @@
-Somos muito flexíveis quanto ao horário de trabalho das pessoas. Para nós, o mais importante são as entregas do que os horários em que elas são feitas.
+Somos muito flexíveis quanto ao horário de trabalho das pessoas que trabalham conosco. Para nós, o mais importante são as entregas do que os horários em que elas são feitas.
 
-Ainda assim, como trabalhamos em equipe, ter uma previsibilidade de horários é fundamental para que todos possam saber em qual horário você estará disponível para ser contatado.
+Ainda assim, como trabalhamos em equipe, ter uma previsibilidade de horários é fundamental para que todos possam saber em quais horários poderemos contar com você.
 
 **A nossa regra para carga horária é simples:**  
-a) Caso você seja organizado, produtivo e tenha foco: 6 horas por dia + 1 hora de almoço (opcional), apenas caso você deseje fazer um intervalo durante as 6 horas.  
-b) Caso você não seja organizado, nem tenha foco: 8 horas por dia + 1 hora de almoço;  
+a) Caso você seja organizado, produtivo e tenha foco: deverá ter uma carga horária de 6 horas por dia + 1 hora de almoço (opcional), apenas caso você deseje fazer um intervalo durante as 6 horas.  
+b) Caso você não seja organizado, nem tenha foco: deverá ter uma carga horária de 8 horas por dia + 1 hora de almoço;  
 
-Diante disso, obviamente a grande maioria das pessoas que trabalham conosco fazem 6 horas por dia, no horário definido por elas em conjunto com a empresa.
+Obviamente a grande maioria das pessoas que trabalham conosco possuem uma carga horária de 6 horas por dia, no horário definido por elas em conjunto com a empresa.
 
-Nesse link abaixo você pode visualizar o horário de trabalho de todas as pessoas da empresa. (link acessível apenas para pessoas da Simbiose)  
+No link abaixo você pode visualizar o horário de trabalho de todas as pessoas da empresa. (link acessível apenas para pessoas da Simbiose)  
 [Horário de Trabalho da Equipe] (https://docs.google.com/spreadsheets/d/1c2MoT5s4p2SZEM5-RpTXE77UGWkWu4-7m5POjEvC8_w/edit#gid=0&vpid=C4)
 
 **Como preencher a planilha de horário:**  
