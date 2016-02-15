@@ -92,5 +92,5 @@
   - [Processamento de Dados] (Links sobre Processamento de Dados)
   - [Information Retrieval] (Links sobre Information Retrieval)
   - [Machine Learning] (Links sobre Machine Learning)
-  - [Links sobre Python] (Links sobre Python)
-  - [Links sobre Java] (Links sobre Java)
+  - [Materiais sobre Python] (Links sobre Python)
+  - [Materiais sobre Java] (Links sobre Java)
