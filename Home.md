@@ -91,6 +91,6 @@
   - [Armazenamento de Dados] (Links sobre Armazenamento de Dados)
   - [Processamento de Dados] (Links sobre Processamento de Dados)
   - [Information Retrieval] (Links sobre Information Retrieval)
-  - [Machine Learning] (Links sobre Machine Learning)
+  - [Data Science & Machine Learning] (Links sobre Data Science & Machine Learning)
   - [Materiais sobre Python] (Links sobre Python)
   - [Materiais sobre Java] (Links sobre Java)
