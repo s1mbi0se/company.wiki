@@ -86,8 +86,11 @@
 
 
 ## Leituras e Cursos Recomendados
-  - Startup e Empreendedorismo
-  - Armazenamento de Dados
-  - Processamento de Dados
-  - Information Retrieval
-  - Machine Learning
+  - [Startup e Empreendedorismo] (Links sobre Startup e Empreendedorismo)
+  - [Gestão de Tempo e Produtividade] (Links Gestão de Tempo e Produtividade)
+  - [Armazenamento de Dados] (Links sobre Armazenamento de Dados)
+  - [Processamento de Dados] (Links sobre Processamento de Dados)
+  - [Information Retrieval] (Links sobre Information Retrieval)
+  - [Machine Learning] (Links sobre Machine Learning)
+  - [Links sobre Python] (Links sobre Python)
+  - [Links sobre Java] (Links sobre Java)
