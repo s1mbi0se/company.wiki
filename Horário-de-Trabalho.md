@@ -9,6 +9,7 @@ b) Caso você não seja organizado, nem tenha foco: deverá ter uma carga horár
 Obviamente a grande maioria das pessoas que trabalham conosco possuem uma carga horária de 6 horas por dia, no horário definido por elas em conjunto com a empresa.
 
 No link abaixo você pode visualizar o horário de trabalho de todas as pessoas da empresa. (link acessível apenas para pessoas da Simbiose)  
+
 [Horário de Trabalho da Equipe] (https://docs.google.com/spreadsheets/d/1c2MoT5s4p2SZEM5-RpTXE77UGWkWu4-7m5POjEvC8_w/edit#gid=0&vpid=C4)
 
 **Como preencher a planilha de horário:**  
