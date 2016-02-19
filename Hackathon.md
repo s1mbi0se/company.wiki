@@ -1,0 +1,19 @@
+A cada mês a Simbiose promove um hackathon interno, onde os participantes concorrem entre si, individualmente ou em grupo, visando ganhar o prêmio oferecido pela Simbiose, que podem ser bonificação em dinheiro, dias extras de férias, viagens, dentre outros.
+
+## Periodicidade e Horários
+O hackathon da Simbiose acontece sempre na última sexta-feira do mês, iniciando as 18:00 PM e indo até as 02:00 AM do dia seguinte (Sábado).
+
+## Desafios:
+
+Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos os hackathon já realizados, assim como os próximos:
+
+[Hackathon Simbiose] ()
+
+## Participação/Inscrição:
+
+Caso deseje se inscrever em algum hackathon disponível, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
+
+[Formulário de Inscrição no Hackathon Simbiose] ()
+
+
+**Importante:** Caso o(s) participante(s) ganhe(m) algum prêmio em dinheiro, essa bonificação não terá nenhuma relação com a remuneração do colaborador e, portanto, não deverá ser considerada parte integrante da remuneração para os efetivos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário.
