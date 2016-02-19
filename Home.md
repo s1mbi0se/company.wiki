@@ -85,12 +85,16 @@
 
 
 ## Leituras e Cursos Recomendados (Público)
-  - [Startup e Empreendedorismo] (Links sobre Startup e Empreendedorismo)
-  - [Gestão de Tempo e Produtividade] (Links Gestão de Tempo e Produtividade)
-  - [Armazenamento de Dados] (Links sobre Armazenamento de Dados)
-  - [Processamento de Dados] (Links sobre Processamento de Dados)
-  - [Information Retrieval] (Links sobre Information Retrieval)
-  - [Data Science & Machine Learning] (Links sobre Data Science & Machine Learning)
-  - [Materiais sobre Python] (Links sobre Python)
-  - [Materiais sobre Java] (Links sobre Java)
-  - [Nova Publicidade Digital (DSP, SSP, etc..)] (Nova Publicidade Digital)
+  - Empreendedorismo, Gestão e Produtos:
+    - [Startup e Empreendedorismo] (Links sobre Startup e Empreendedorismo)
+    - [Criação e Gestão de Produtos] (Criação e Gestão de Produtos)
+    - [Gestão de Tempo e Produtividade] (Links Gestão de Tempo e Produtividade)
+
+  - Tecnologia:
+    - [Armazenamento de Dados] (Links sobre Armazenamento de Dados)
+    - [Processamento de Dados] (Links sobre Processamento de Dados)
+    - [Information Retrieval] (Links sobre Information Retrieval)
+    - [Data Science & Machine Learning] (Links sobre Data Science & Machine Learning)
+    - [Materiais sobre Python] (Links sobre Python)
+    - [Materiais sobre Java] (Links sobre Java)
+    - [Nova Publicidade Digital (DSP, SSP, etc..)] (Nova Publicidade Digital)
