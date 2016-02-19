@@ -93,3 +93,4 @@
   - [Data Science & Machine Learning] (Links sobre Data Science & Machine Learning)
   - [Materiais sobre Python] (Links sobre Python)
   - [Materiais sobre Java] (Links sobre Java)
+  - [Nova Publicidade Digital (DSP, SSP, etc..)] (Nova Publicidade Digital)
