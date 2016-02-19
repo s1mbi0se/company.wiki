@@ -12,7 +12,7 @@ No link abaixo você pode visualizar o horário de trabalho de todas as pessoas 
 
 [Horário de Trabalho da Equipe] (https://docs.google.com/spreadsheets/d/1c2MoT5s4p2SZEM5-RpTXE77UGWkWu4-7m5POjEvC8_w/edit#gid=0&vpid=C4)
 
-**Como preencher a planilha de horário:**  
+**Como preencher a planilha de horários:**  
 1) Essa planilha está acessível apenas usando a conta de email da Simbiose;  
 2) O preenchimento deve ser por dia da semana, mas não tem problema se no seu caso todos os dias forem iguais;  
 3) Coloque "1" no horário que for trabalhar e que deverá estar disponível para toda a equipe;  
