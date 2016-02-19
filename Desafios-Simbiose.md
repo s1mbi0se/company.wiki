@@ -9,6 +9,8 @@ Todos os desafios propostos possuem as mesmas regras como base.
 4. Caso o participante ganhe o desafio e peça para deixar/sair da empresa em até 12 meses (1 ano) após o término do desafio, todo o valor pago pela empresa (como bonificação e/ou reembolso) será descontado do participante, pois entendemos que a empresa não teve tempo suficiente para recuperar os investimentos realizados;  
 Importante citar que essa regra só vale nos casos onde o participante pede demissão ou é demitido por justa causa, não sendo válida caso a empresa opte por demitir o participante;
 
+**Importante:** Caso o participante ganhe algum prêmio em dinheiro, essa bonificação não terá nenhuma relação com a remuneração do colaborador e, portanto, não deverá ser considerada parte integrante da remuneração para os efetivos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário.
+
 ## Desafios:
 
 Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos os desafios já realizados, assim como os desafios disponíveis:
