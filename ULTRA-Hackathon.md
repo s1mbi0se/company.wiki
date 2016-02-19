@@ -1,0 +1,62 @@
+No final de cada ano a Simbiose promove um hackathon interno um pouco diferente, chamado de ULTRA Hackathon, onde os participantes devem se organizar em grupos, visando criar um novo produto / projeto do zero, desde sua concepção até o lançamento interno ou externo.
+
+Diferente do [hackathon mensal] (Hackathon), o ULTRA Hackathon acontece DURANTE e fora o horário de trabalho da Simbiose, por um período de 2 semanas.
+
+Além de terem que criar um produto do zero, a grande diferença desse hackathon é o prêmio disputado, que pode chegar a **algumas dezenas de milhares de reais**.
+
+## Premiação:
+
+Para as pessoas que desejarem participar do ULTRA Hackathon, que é totalmente opcional, é descontado o valor de R$ 50,00 da remuneração mensal.
+
+Esse valor de R$ 50,00 é destinado ao "fundo" para pagamento do prêmio do ULTRA Hackathon.
+
+Para cada R$ 50,00 reais depositados por pessoa mensalmente, a Simbiose deposita mais R$ 50,00.
+
+Diante disso, ao final do ano, todo o valor depositado no "fundo" pelas pessoas da equipe e também pela Simbiose é utilizado na premiação dos vencedores.
+
+Considerando que o tamanho da equipe da Simbiose já bem superior a 10 pessoas, o valor do "fundo" é sempre maior que R$ 10.000,00, o que torna o ULTRA Hackathon uma iniciativa única.
+
+## Jurados e Ranking:
+
+Para determinar os vencedores do ULTRA Hackathon, a seguinte regra é adotada:  
+1) Todos os participantes votam na startup (grupo) que achou melhor. O voto de cada pessoa vale 1 ponto;  
+2) São convidados dois empreendedores externos, que sejam donos de startups, para votarem na startup (grupo) que acharam melhor. O voto de cada convidado vale 2 pontos;  
+3) A diretoria da Simbiose vota na startup (grupo) que achou melhor. O voto da Simbiose vale 3 pontos;  
+
+As Top 3 startups (grupos) com maior quantidade de pontos, receberão os seguintes prêmios:  
+- 1º Lugar: 60% do valor disponível no fundo;  
+- 2º Lugar: 30% do valor disponível no fundo;  
+- 3º Lugar: 10% do valor disponível no fundo;  
+
+## Período:
+O ULTRA Hackathon da Simbiose tem duração de 2 semanas e acontece sempre na 2º e na 3º semana de Dezembro, iniciando 8:00 AM de segunda-feira da segunda semana de Dezembro e indo até as 23:59 PM da quinta-feira da terceira semana de Dezembro.
+
+No dia seguinte, sexta-feira da terceira semana de Dezembro, cada startup (grupo) deverá fazer a apresentação do seu projeto/produto, sendo que as 15:00 PM os vencedores são divulgados.
+
+## Regras:
+
+* Cada startup (grupo) deve ter, no mínimo, 2 pessoas e, no máximo, 5 pessoas;
+* Cada startup (grupo) deverá criar um projeto e produto, interno ou externo, que seja totalmente operacional;
+* Não existirá limite mínimo ou máximo de horas que cada startup (grupo) pode trabalhar, desde que cumprido o período do hackathon;
+* Cada startup (grupo) é livre para escolher seus próprios participantes, seguindo a quantidade mínima e máxima de integrantes;
+* Não é permitido utilizar qualquer coisa pré-criada ou elaborada ANTES do início do ULTRA Hackathon;
+* Não é permitido idealizar, combinar ou discutir sobre idéias para o ULTRA Hackathon antes que ele comece;
+* Caso seja identificado que alguma startup (grupo) utilizou qualquer coisa pré-criada ou elaborada ANTES do início do ULTRA Hackathon e/ou idealizou, combinou ou discutiu sobre idéias para o ULTRA Hackathon antes que ele comece, a startup (grupo) será desclassificada e excluída do ULTRA Hackathon, não tendo direito a qualquer reembolso dos valores investidos por cada participante;
+* Como existirão startups (grupos) que não ficarão entre os Top 3 classificados e, por conta disso, não ganharão nenhum prêmio, essas não terão nenhum direito a qualquer reembolso dos valores investidos por cada participante;
+* Cada startup (grupo) terá apenas 3 minutos para apresentar sua idéia e objetivos com o projeto / produto e mais 10 minutos para fazer a demonstração ao vivo;
+
+**Importante:**  
+1) Os prêmios em dinheiro pagos aos participantes não terão nenhuma relação com a remuneração do colaborador e, portanto, não deverá ser considerada parte integrante da remuneração para os efetivos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário.  
+2) Caso algum participante deixe de trabalhar na empresa após ter contribuído mensalmente com R$ 50,00 para o ULTRA Hackathon, o valor total investido pelo participante no ULTRA Hackathon não será reembolsado pela Simbiose no momento de sua rescisão.
+
+## Participantes:
+
+Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos as pessoas que estão participando do ULTRA Hackathon:
+
+[Participantes do ULTRA Hackathon] ()
+
+## Participação/Inscrição:
+
+Caso deseje participar do ULTRA Hackathon, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
+
+[Formulário de Inscrição do ULTRA Hackathon] ()
