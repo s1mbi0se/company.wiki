@@ -1,0 +1,22 @@
+Temos uma forte cultura de desafiar nossas pessoas com missões e projetos especiais que, se realizados, podem valer bons prêmios como: bonificação em dinheiro, dias extras de férias, viagens, dentre outros.
+
+Todos os desafios propostos possuem as mesmas regras como base.  
+
+## Regras:
+1. O desafio é totalmente opcional e, caso aceito, deve ser realizado fora do horário de trabalho, sem que isso gere qualquer vínculo de horas extras com a Simbiose. Caso o participante seja pego realizando o desafio no horário de trabalho, ele será desclassificado;  
+2. Caso o desafio envolva algum investimento por parte do participante, o mesmo deverá arcar com o investimento e, caso atinja o objetivo do desafio, a Simbiose realizará o reembolso do investimento realizado, de acordo com os valors previamente acordados com os participantes.  
+3. Se houver algum investimento e o participante não atingir o objetivo do desafio, ele não receberá nenhum reembolso da Simbiose;  
+4. Caso o participante ganhe o desafio e peça para deixar/sair da empresa em até 12 meses (1 ano) após o término do desafio, todo o valor pago pela empresa (como bonificação e/ou reembolso) será descontado do participante, pois entendemos que a empresa não teve tempo suficiente para recuperar os investimentos realizados;  
+Importante citar que essa regra só vale nos casos onde o participante pede demissão ou é demitido por justa causa, não sendo válida caso a empresa opte por demitir o participante;
+
+## Desafios:
+
+Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos os desafios já realizados, assim como os desafios disponíveis:
+
+[Desafios Simbiose] ()
+
+## Participação/Inscrição:
+
+Caso deseje se inscrever em algum desafio disponível, basta acessar, preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
+
+[Inscrição no Desafio Simbiose] ()
