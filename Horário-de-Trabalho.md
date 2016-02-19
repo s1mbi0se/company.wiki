@@ -1,6 +1,6 @@
 Somos muito flexíveis quanto ao horário de trabalho das pessoas que trabalham conosco. Para nós, o mais importante são as entregas do que os horários em que elas são feitas.
 
-Ainda assim, como trabalhamos em equipe, ter uma previsibilidade de horários é fundamental para que todos possam saber em quais horários poderemos contar com você.
+Ainda assim, como trabalhamos em equipe, ter uma previsibilidade de horários é fundamental para que todos possam saber em quais horários poderemos contar com cada pessoa.
 
 **A nossa regra para carga horária é simples:**  
 a) Caso você seja organizado, produtivo e tenha foco: deverá ter uma carga horária de 6 horas por dia + 1 hora de almoço (opcional), apenas caso você deseje fazer um intervalo durante as 6 horas.  
