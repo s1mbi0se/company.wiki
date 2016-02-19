@@ -4,9 +4,9 @@
 
 Diferente da maioria das empresas, o objetivo da Simbiose não é utilizar profissionais para que a empresa atinja seus objetivos comerciais e financeiros. Na verdade, trabalhamos de forma totalmente diferente.
 
-Todos os desenvolvedores que trabalham conosco são constantemente treinados e incentivados a criar iniciativas próprias, que serão apoiadas pela Simbiose, enquanto aprendem e trabalham nas idéias e iniciativas propostas pela própria empresa.
+Todos as pessoas que trabalham conosco, sejam desenvolvedores ou de outras áreas, são constantemente treinados e incentivados a criar iniciativas próprias, que serão apoiadas pela Simbiose, enquanto aprendem e trabalham nas idéias e iniciativas propostas pela própria empresa.
 
-Nosso objetivo é criar um ecossistema onde bons desenvolvedores possam usufruir de toda relação simbiótica existente entre as iniciativas e tecnologias criadas pela Simbiose, visando criar, lançar e evoluir suas próprias iniciativas (startups) com nosso apoio.
+Nosso objetivo é criar um ecossistema onde boas pessoas, principalmente desenvolvedores, possam usufruir de toda [relação simbiótica] (Conceito-Simbiótico) existente entre as iniciativas e tecnologias criadas pela Simbiose, visando criar, lançar e evoluir suas próprias iniciativas (startups) com nosso apoio.
 
 ### Então a Simbiose é uma "aceleradora"?
 Não. Nós somos o que os Americanos chamam de "startup studio, a company that creates new companies".
