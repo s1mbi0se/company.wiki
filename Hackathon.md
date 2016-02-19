@@ -13,7 +13,7 @@ Através do link abaixo, disponível apenas para pessoas da Simbiose, é possív
 
 Caso deseje se inscrever em algum hackathon disponível, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
 
-[Formulário de Inscrição no Hackathon Simbiose] ()
+[Formulário de Inscrição do Hackathon Simbiose] ()
 
 
 **Importante:** Caso o(s) participante(s) ganhe(m) algum prêmio em dinheiro, essa bonificação não terá nenhuma relação com a remuneração do colaborador e, portanto, não deverá ser considerada parte integrante da remuneração para os efetivos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário.
