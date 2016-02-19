@@ -9,7 +9,6 @@
   - [Fale conosco] (Fale conosco)
   - **RH**
     - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)
-    - [Regras para Contratação] (Regras para Contratação)
     - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)
     - [Horário de Trabalho] (Horário de Trabalho)
     - [Plano de Carreira] (Plano de Carreira)
