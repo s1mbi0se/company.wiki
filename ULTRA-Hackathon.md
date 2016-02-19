@@ -36,7 +36,8 @@ No dia seguinte, sexta-feira da terceira semana de Dezembro, cada startup (grupo
 ## Regras:
 
 * Cada startup (grupo) deve ter, no mínimo, 2 pessoas e, no máximo, 5 pessoas;
-* Cada startup (grupo) deverá criar um projeto e produto, interno ou externo, que seja totalmente operacional;
+* Cada startup (grupo) deve deve informar quais serão seus integrantes até 1 dia útil antes do início do ULTRA Hackathon;
+* Cada startup (grupo) deverá criar um projeto e produto, interno ou externo, que seja totalmente operacional e, caso externo, esteja publicado na internet e disponível para uso;
 * Não existirá limite mínimo ou máximo de horas que cada startup (grupo) pode trabalhar, desde que cumprido o período do hackathon;
 * Cada startup (grupo) é livre para escolher seus próprios participantes, seguindo a quantidade mínima e máxima de integrantes;
 * Não é permitido utilizar qualquer coisa pré-criada ou elaborada ANTES do início do ULTRA Hackathon;
