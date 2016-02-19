@@ -33,7 +33,7 @@
   - [Lista dos Projetos & Produtos] (Lista dos Projetos & Produtos)
 
 
-## Projetos e Iniciativas Internas (Público)
+## Projetos e Iniciativas Internas (Público/Privado)
   - [Desafios Simbiose] (Desafios Simbiose)
   - [Workshops Pessoais] (Workshops Pessoais)
   - [Hackathon] (Hackathon)
