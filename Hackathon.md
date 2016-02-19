@@ -1,7 +1,7 @@
 A cada mês a Simbiose promove um hackathon interno, onde os participantes concorrem entre si, individualmente ou em grupo, visando ganhar o prêmio oferecido pela Simbiose, que pode ser bonificação em dinheiro, dias extras de férias, viagens, dentre outros.
 
 ## Periodicidade e Horários
-O hackathon da Simbiose acontece sempre na última sexta-feira do mês, iniciando as 18:00 PM e indo até as 02:00 AM do dia seguinte (Sábado).
+O hackathon da Simbiose acontece sempre na última sexta-feira do mês e possui 8 horas de duração, iniciando as 18:00 PM e indo até as 02:00 AM do dia seguinte (Sábado).
 
 ## Desafios:
 
