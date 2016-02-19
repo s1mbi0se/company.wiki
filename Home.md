@@ -1,4 +1,4 @@
-## Empresa
+## Empresa (Público)
   - [Por que "Simbiose"?] (Por-que-Simbiose%3F)
   - [Nosso Sonho] (Nosso Sonho)
   - [Nossos Valores] (Nossos Valores)
@@ -7,7 +7,7 @@
   - [Estrutura Organizacional] (Estrutura Organizacional)
   - [Como nossas pessoas são avaliadas] (Como nossas pessoas são avaliadas)
   - [Fale conosco] (Fale conosco)
-  - RH
+  - **RH**
     - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)
     - [Regras para Contratação] (Regras para Contratação)
     - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)
@@ -18,7 +18,7 @@
     - [Regras para Investimento em Cursos e Treinamentos] (Regras para Investimento em Cursos e Treinamentos)
   
 
-## Processo de Seleção e Contratação
+## Processo de Seleção e Contratação (Público)
   - O que devo saber antes de me candidatar? 
   - Fluxo e prazos
   - Como se candidatar
@@ -28,27 +28,27 @@
   - Opiniões de quem trabalha ou já trabalhou conosco
 
 
-## Projetos & Produtos
-  - Conceito Simbiótico
-  - Mercado Foco
-  - Lista dos Projetos & Produtos
+## Projetos & Produtos (Público)
+  - [Conceito Simbiótico] (Conceito Simbiótico)
+  - [Mercado Foco] (Mercado Foco)
+  - [Lista dos Projetos & Produtos] (Lista dos Projetos & Produtos)
 
 
-## Projetos e Iniciativas Internas
-  - Desafios Simbiose
-  - Workshops Pessoais
-  - Hackathon
-  - ULTRA Hackathon
-  - Sua Saúde, Sua Vida
-  - Eu sou dono, porr@!
+## Projetos e Iniciativas Internas (Público)
+  - [Desafios Simbiose] (Desafios Simbiose)
+  - [Workshops Pessoais] (Workshops Pessoais)
+  - [Hackathon] (Hackathon)
+  - [ULTRA Hackathon] (ULTRA Hackathon)
+  - [Sua Saúde, Sua Vida] (Sua Saúde, Sua Vida)
+  - [Eu sou dono, porr@!] (Eu sou dono, porr@!)
   
 
-## Documentos e Procedimentos Internos
-  - Operações e Organização Interna
-    - Reuniões Semanais e Horários
-    - Comitê para Avaliação de Arquitetura
-    - Comitê para Avaliação de Idéias
-  - Tecnologia
+## Documentos e Procedimentos Internos (Privado)
+  - **Operações e Organizações Internas**
+    - [Reuniões Semanais e Horários] (Reuniões Semanais e Horários)
+    - [Comitê para Avaliação de Arquitetura] (Comitê para Avaliação de Arquitetura)
+    - [Comitê para Avaliação de Idéias] (Comitê para Avaliação de Idéias)
+  - **Tecnologia**
     - Infraestrutura
       - Nossa Infraestrutura
       - Procedimento para Solicitações de Infra
@@ -57,16 +57,16 @@
       - Procedimento para Solicitações de Monitoramento
     - Regras de SLA e Atendimento
     - Regras de Desenvolvimento e Deploy
-  - RH
-    - Informações da Equipe
-    - Contrato de Trabalho e Outros Documentos
-    - Holerite e Procedimentos Mensais
-    - Calendário Oficial
-    - Avaliações de Desempenho
-    - Procedimento para Solicitações ao RH
+  - **RH**
+    - [Informações da Equipe] (Informações da Equipe)
+    - [Contrato de Trabalho e Outros Documentos] (Contrato de Trabalho e Outros Documentos)
+    - [Holerite e Procedimentos Mensais] (Holerite e Procedimentos Mensais)
+    - [Controle de Férias e Faltas] (Controle de Férias e Faltas)
+    - [Avaliações de Desempenho] (Avaliações de Desempenho)
+    - [Procedimento para Solicitações ao RH] (Procedimento para Solicitações ao RH)
 
 
-## Tecnologias e Conceitos Utilizados
+## Tecnologias e Conceitos Utilizados (Público)
   - Linguagens
   - Armazenamento de Dados
     - SQL-like
@@ -80,12 +80,12 @@
   - Conceitos
 
 
-## Ferramentas Utilizadas no Dia a Dia
+## Ferramentas Utilizadas no Dia a Dia (Público)
   - Comunicação
   - Desenvolvimento
 
 
-## Leituras e Cursos Recomendados
+## Leituras e Cursos Recomendados (Público)
   - [Startup e Empreendedorismo] (Links sobre Startup e Empreendedorismo)
   - [Gestão de Tempo e Produtividade] (Links Gestão de Tempo e Produtividade)
   - [Armazenamento de Dados] (Links sobre Armazenamento de Dados)
