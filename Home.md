@@ -39,7 +39,7 @@
   - [Workshops Pessoais] (Workshops Pessoais)
   - [Hackathon] (Hackathon)
   - [ULTRA Hackathon] (ULTRA Hackathon)
-  - [Sua Saúde, Sua Vida] (Sua Saúde, Sua Vida)
+  - [Minha Saúde, Minha Vida] (Minha Saúde, Minha Vida)
   - [Eu sou dono, porr@!] (Eu sou dono, porr@!)
   
 
