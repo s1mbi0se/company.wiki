@@ -2,7 +2,6 @@ Lista de bons materiais e links compartilhados por nossa equipe.
 
 ### Empreendedorismo
 - http://jasonevanish.com/2012/07/01/11-books-every-entrepreneur-should-read/
-- 
 
 ### Pitch Deck e Elevator Pitch
 - http://techcrunch.com/2012/01/07/pitchdeck/
@@ -18,4 +17,3 @@ Lista de bons materiais e links compartilhados por nossa equipe.
 - http://startupi.com.br/2011/11/video-como-gerar-modelos-de-negocio/
 - http://blog.zencoder.com/2012/05/31/selling-to-developers-is-neither-b2b-nor-b2c/
 - https://en.wikipedia.org/wiki/1%25_rule_(Internet_culture)
-- 
