@@ -4,17 +4,17 @@ Esse comitê foi criado para que todas as pessoas da Simbiose possam expor e val
 
 Para a reunião do comitê, o(s) criador(es) da idéia deve(m) apresentá-la utilizando o conteúdo e sequência estabelecidos abaixo:  
 
-0) Descreva sobe o que se trata sua idéia em apenas uma frase (elevator pitch);  
-1) Qual o(s) problema(s) que sua idéia está tentando resolver?  
+0) Descreva sobre o que se trata sua idéia em apenas uma frase (elevator pitch);  
+1) Qual o(s) problema(s) que sua idéia deseja resolver?  
 2) Como sua idéia resolve esse(s) problema(s)?  
 3) Como e quanto você ganha de dinheiro quando sua idéia resolve o(s) problema(s)?  
 4) Qual o perfil das pessoas/empresas que possuem esse problema?  
-5) Qual o tamanho do problema (mercado) que sua idéia pretende resolver?  
+5) Qual o tamanho da oportunidade/mercado que sua idéia pretende resolver?  
 6) Por que você é a pessoa mais indicada para criar a idéia que resolve esse problema? O que você conhece sobre esse problema?  
-7) Por que as pessoas usaria sua idéia para resolver o(s) problema(s) e não outras opções?  
-8) Como pretende fazer para que todas as pessoas que possuem o(s) problema(s) conheçam sua idéia?   
+7) Por que as pessoas/empresas usariam sua idéia para resolver o(s) problema(s) e não outras opções?  
+8) Como fará para que todas as pessoas que possuem o(s) problema(s) conheçam sua idéia?   
 9) Quais são os riscos envolvidos em tentar resolver esse problema?  
-10) Quais recursos você precisa para criar essa idéia, humanos e/ou financeiros?  
+10) Quais recursos você precisa para criar essa idéia, humanos e financeiros?  
 
 Cada idéia terá, no máximo, até 30 minutos para ser apresentada, devendo expor pelo menos todos os itens acima solicitados (na sequência apresentada) e outros específicos que possam fazer sentido para a idéia.
 
