@@ -62,6 +62,7 @@
     - [Holerite e Procedimentos Mensais] (Holerite e Procedimentos Mensais)
     - [Controle de Férias e Faltas] (Controle de Férias e Faltas)
     - [Avaliações de Desempenho] (Avaliações de Desempenho)
+    - [Procedimento para entrada de uma nova pessoa na equipe] (Procedimento para entrada de uma nova pessoa)
     - [Procedimento para Solicitações ao RH] (Procedimento para Solicitações ao RH)
 
 
