@@ -44,7 +44,7 @@
 
 ## Documentos e Procedimentos Internos (Privado)
   - **Operações e Organizações Internas**
-    - [Reuniões Semanais e Horários] (Reuniões Semanais e Horários)
+    - [Reuniões Oficiais e Horários] (Reuniões Oficiais e Horários)
     - [Comitê para Avaliação de Arquitetura] (Comitê para Avaliação de Arquitetura)
     - [Comitê para Avaliação de Idéias] (Comitê para Avaliação de Idéias)
   - **Tecnologia**
