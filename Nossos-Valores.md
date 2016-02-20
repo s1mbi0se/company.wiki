@@ -21,4 +21,6 @@
 - Tire da empresa, o quanto antes, qualquer pessoa que não tenha TODOS esses valores;  
 
 
+***
+
 > Só vencem os que acreditam vencer. Persista até o fim. O maior fracasso é o desânimo: Concentre-se!
