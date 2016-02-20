@@ -10,7 +10,7 @@ Você pode visualizar todos os feriados que seguimos na Simbiose através do cal
 ## Calendário Oficial Simbiose  
 
 [Calendário Oficial de 2016] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/178deacDY0OyigXjByByNnFEitbc-xVNFMY5uqU-uepg/edit?usp=sharing)  
-(link acessível apenas para equipe da Simbiose)
+(link acessível apenas para pessoas da Simbiose)
 
 * Pontos Facultativos: As datas marcadas como "ponto facultativo", caso não seja trabalhado pela pessoa, serão descontadas do pagamento de cada pessoa no mês em questão ou então das férias, a exclusivo critério da Simbiose.
 
