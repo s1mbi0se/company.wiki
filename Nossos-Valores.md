@@ -3,7 +3,7 @@
 
 - Quem manda na empresa são nossos clientes/usuários;  
 - Um produto "bom" não é suficiente para nossos clientes;
-- Pense e aja como dono;  
+- Pense e aja como dono, não como um funcionário;  
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
 - "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"
