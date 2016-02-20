@@ -1,0 +1,29 @@
+O comitê para avaliação de idéias tem como objetivo analisar, questionar e dar sugestões para as idéias de produtos e projetos (startups) criadas por pessoas da Simbiose.
+
+Esse comitê foi criado para que todas as pessoas da Simbiose possam expor e validar suas idéias, bem como receber críticas e sugestões, visando identificar o potencial de cada uma delas.
+
+Para a reunião do comitê, o(s) criador(es) da idéia deve(m) apresentá-la utilizando o conteúdo e sequência estabelecidos abaixo:  
+
+0) Descreva sobe o que se trata sua idéia em apenas uma frase (elevator pitch);  
+1) Qual o(s) problema(s) que sua idéia está tentando resolver?  
+2) Como sua idéia resolve esse(s) problema(s)?  
+3) Como e quanto você ganha de dinheiro quando sua idéia resolve o(s) problema(s)?  
+4) Qual o perfil das pessoas/empresas que possuem esse problema?  
+5) Qual o tamanho do problema (mercado) que sua idéia pretende resolver?  
+6) Por que você é a pessoa mais indicada para criar a idéia que resolve esse problema? O que você conhece sobre esse problema?  
+7) Por que as pessoas usaria sua idéia para resolver o(s) problema(s) e não outras opções?  
+8) Como pretende fazer para que todas as pessoas que possuem o(s) problema(s) conheçam sua idéia?   
+9) Quais são os riscos envolvidos em tentar resolver esse problema?  
+10) Quais recursos você precisa para criar essa idéia, humanos e/ou financeiros?  
+
+Cada idéia terá, no máximo, até 30 minutos para ser apresentada, devendo expor pelo menos todos os itens acima solicitados (na sequência apresentada) e outros específicos que possam fazer sentido para a idéia.
+
+## Leituras recomendadas:
+- http://techcrunch.com/2012/01/07/pitchdeck/
+- http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html
+- http://themacro.com/articles/2015/11/how-to-design-a-better-pitch-deck/
+- http://onstartups.com/tabid/3339/bid/98034/The-Pitch-Deck-We-Used-To-Raise-500-000-For-Our-Startup.aspx
+- http://techcrunch.com/2015/06/08/lessons-from-a-study-of-perfect-pitch-decks-vcs-spend-an-average-of-3-minutes-44-seconds-on-them/#.9bfe3n:TFRU
+- http://www.jasonshen.com/2012/eleven-compelling-startup-pitch-archetypes-with-examples-from-yc-companies/
+- http://www.businessinsider.com/airbnb-a-13-billion-dollar-startups-first-ever-pitch-deck-2011-9#-1
+- http://www.businessinsider.com/this-is-the-first-pitch-deck-foursquare-ever-showed-investors-2011-12?op=1
