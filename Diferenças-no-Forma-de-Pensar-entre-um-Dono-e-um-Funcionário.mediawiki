@@ -14,8 +14,8 @@ Diante disso, apesar de nossa cultura ficar evidente, visando deixar ainda mais 
 | Cumpre o prazo que foi estabelecido por ELE MESMO, independente se precisará ou não trabalhar mais horas para isso, afinal, gerou expectativas e se comprometeu com outras pessoas em relação a conclusão das tarefas.
 |-
 | Investimento em Capacitação
-| Acredita que é obrigação da empresa investir em seu desenvolvimento e, se por algum motivo não está preparado para um novo desafio ou desenvolver uma tarefa específica, é por quê a empresa não fez a parte dela.
-| Investe constantemente em sua própria capacitação para que possa estar preparado para assumir novos desafios e responsabilidades quando elas aparecerem.
+| É reativo, acredita que é obrigação da empresa investir em seu desenvolvimento e, se por algum motivo não está preparado para um novo desafio ou desenvolver uma tarefa específica, é por quê a empresa não fez a parte dela.
+| É proativo, investe constantemente em sua própria capacitação para que possa estar preparado para assumir novos desafios e responsabilidades quando elas aparecerem.
 |-
 | Amplitude de Conhecimento
 | Busca novos conhecimentos relacionados apenas com suas atribuições e assuntos de interesse. Exemplo: se for um desenvolvedor, busca apenas conhecer sobre novas tecnologias e linguagens.
