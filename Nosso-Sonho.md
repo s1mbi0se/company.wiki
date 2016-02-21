@@ -1,6 +1,6 @@
 ## Nosso Sonho
 
-> Incentivar e apoiar bons desenvolvedores à empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira;
+> Incentivar e apoiar bons desenvolvedores a empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira;
 
 Diferente da maioria das empresas, o objetivo da Simbiose não é utilizar profissionais para que a empresa atinja seus objetivos comerciais e financeiros. Na verdade, trabalhamos de forma totalmente diferente.
 
