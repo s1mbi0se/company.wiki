@@ -4,6 +4,7 @@
   - [Nossos Valores] (Nossos Valores)
   - [História da Simbiose] (Historia da Simbiose)
   - [Nossa Cultura] (Nossa Cultura)
+    - [Diferenças no Forma de Pensar entre um Dono e um Funcionário] (Diferenças no Forma de Pensar entre um Dono e um Funcionário)
   - [Estrutura Organizacional] (Estrutura Organizacional)
   - [Como nossas pessoas são avaliadas] (Como nossas pessoas são avaliadas)
   - [Fale conosco] (Fale conosco)
