@@ -11,7 +11,7 @@
   - Trabalhe duro e estude muito;  (não existe medíocre bem sucedido)
 - "Não sabendo que era impossível, foi lá e fez" Jean Cocteau / Mark Twain
   - Não dê muito valor para quem disser que algo é impossível de ser feito / realizado;
-  - Sonhe grande e não tenha nenhum medo do fracasso;  
+  - Sonhe grande e não tenha medo do fracasso;  
 - Seja rápido e tenha senso de urgência;  
 - Trabalhe sempre sob pressão; (você só descobre seus novos limites após superar os anteriores)  
 - Jamais vá dormir com com uma pergunta não respondida ou algo engasgado na garganta;  
