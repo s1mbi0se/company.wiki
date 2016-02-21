@@ -1,4 +1,4 @@
-Lista de bons materiais e links compartilhados por nossa equipe.
+Lista de bons materiais e links compartilhados por nossa equipe que dizem respeito à Criação e Gestão de Produtos, Modelos de Negócios, Apresentação de Idéias e outros assuntos relacionados.
 
 ### Modelos de Negócio (Business Model Generation)
 - http://startupi.com.br/2011/11/video-como-gerar-modelos-de-negocio/
