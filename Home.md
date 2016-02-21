@@ -100,4 +100,7 @@
     - [Data Science & Machine Learning] (Links sobre Data Science & Machine Learning)
     - [Materiais sobre Python] (Links sobre Python)
     - [Materiais sobre Java] (Links sobre Java)
+    - [Git 101] (Git 101)
+
+  - Publicidade e Mídia:
     - [Nova Publicidade Digital (DSP, SSP, etc..)] (Nova Publicidade Digital)
