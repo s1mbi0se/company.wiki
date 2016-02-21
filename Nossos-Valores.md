@@ -2,7 +2,7 @@
 ## Valores imutáveis da nossa constituição
 
 - Quem manda na empresa são nossos clientes/usuários;  
-- Um serviço ou produto "muito bom" não é suficiente para nossos clientes;
+- Um serviço ou produto "muito bom" não é suficiente para nossos clientes/usuários;
 - Pense e aja como dono, não como um funcionário;  
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
