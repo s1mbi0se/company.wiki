@@ -50,13 +50,13 @@
     - [Comitê para Avaliação de Idéias] (Comitê para Avaliação de Idéias)
   - **Tecnologia**
     - Infraestrutura
-      - Nossa Infraestrutura
-      - Procedimento para Solicitações de Infra
+      - [Nossa Infraestrutura] (Nossa Infraestrutura)
+      - [Procedimento para Solicitações de Infra] (Procedimento para Solicitações de Infra)
     - Monitoramento
-      - Nossos Monitoramentos
-      - Procedimento para Solicitações de Monitoramento
-    - Regras de SLA e Atendimento
-    - Regras de Desenvolvimento e Deploy
+      - [Nossos Monitoramentos] (Nossos Monitoramentos)
+      - [Procedimento para Solicitações de Monitoramento] (Procedimento para Solicitações de Monitoramento)
+    - [Regras de SLA e Atendimento] (Regras de SLA e Atendimento)
+    - [Regras de Desenvolvimento e Deploy] (Regras de Desenvolvimento e Deploy)
   - **RH**
     - [Informações da Equipe] (Informações da Equipe)
     - [Contrato de Trabalho e Outros Documentos] (Contrato de Trabalho e Outros Documentos)
