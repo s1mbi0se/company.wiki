@@ -28,7 +28,7 @@
   - Opiniões de quem trabalha ou já trabalhou conosco
 
 
-## Projetos & Produtos (Público/Privado)
+## Projetos & Produtos Simbiose (Público/Privado)
   - [Conceito Simbiótico] (Conceito Simbiótico)
   - [Mercado Foco] (Mercado Foco)
   - [Lista dos Projetos & Produtos] (Lista dos Projetos & Produtos)
