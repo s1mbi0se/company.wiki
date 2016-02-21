@@ -2,7 +2,7 @@
 ## Valores imutáveis da nossa constituição
 
 - Quem manda na empresa são nossos clientes/usuários;  
-- Um produto "bom" não é suficiente para nossos clientes;
+- Um produto "muito bom" não é suficiente para nossos clientes;
 - Pense e aja como dono, não como um funcionário;  
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
@@ -11,14 +11,15 @@
   - Trabalhe duro e estude muito;  (não existe medíocre bem sucedido)
 - "Não sabendo que era impossível, foi lá e fez" Jean Cocteau / Mark Twain
   - Não dê muito valor para quem disser que algo é impossível de ser feito / realizado;
+  - Sonhe grande e não tenha nenhum medo do fracasso;  
 - Seja rápido e tenha senso de urgência;  
 - Trabalhe sempre sob pressão; (você só descobre seus novos limites após superar os anteriores)  
 - Jamais vá dormir com com uma pergunta não respondida ou algo engasgado na garganta;  
 - Se inspire na criatividade e alegria de um Brasileiro e o todo o restante (organização, disciplina, etc..) em um Alemão;  
-- Não tenha nenhum medo do fracasso;  
 - Sempre pense em como cortar custos e gastos;  
 - Quem vive de passado é museu, aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
-- Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores;  
+- Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores, não aceite alguém que seja apenas "bom";  
+- Valorize e premie frequentemente os melhores;  
 - Tire da empresa, o quanto antes, qualquer pessoa que não tenha TODOS esses valores;  
 
 
