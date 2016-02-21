@@ -12,7 +12,7 @@ Como Python é uma linguagem de programação grande e com muitos aspectos a ser
 ### Django 101
 
 Links úteis:  
-- **[https://docs.djangoproject.com/en/1.5/ Documentação Oficial]**
+- **[https://docs.djangoproject.com/en/1.9/ Documentação Oficial]**
 - [https://docs.djangoproject.com/en/1.5/intro/tutorial01/ Tutorial oficial do Django]  
 - [http://www.youtube.com/watch?v=srHZoj3ASmk Contruindo um Blog em 30 minutos com Django]  
 - [https://docs.djangoproject.com/en/1.5/topics/http/decorators/ Decoradores de View]  
