@@ -26,7 +26,7 @@ Acreditamos que o vídeo do Sr. Carlos Brito sobre a cultura de seleção e dese
 Se você não acredita em meritocracia ou acha que meritocracia "depende do caso", a Simbiose não é o melhor lugar para você.  
 
 ## Cultura sobre remuneração e crescimento
-Toda nossa cultura sobre remuneração e crescimento dentro da empresa está diretamente alinhada ao [nosso sonho] (nosso sonho), que é "incentivar e apoiar bons desenvolvedores à empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira".  
+Toda nossa cultura sobre remuneração e crescimento dentro da empresa está diretamente alinhada ao [nosso sonho] (nosso sonho), que é "incentivar e apoiar bons desenvolvedores a empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira".  
 
 Diante disso, na Simbiose você é o único e exclusivo responsável por seu crescimento! Não existe camaradagem ou compaixão. Se você cumprir com suas metas e objetivos irá crescer sem precisar pedir ou justificar, caso contrário, não irá.  
 
