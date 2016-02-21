@@ -21,7 +21,7 @@
 ## Processo de Seleção e Contratação (Público)
   - O que devo saber antes de me candidatar? 
   - Fluxo e prazos
-  - Como se candidatar
+  - Como me candidatar
   - O que (e quem) nós buscamos
   - O que (e quem) não queremos
   - O que esperar do primeiro dia, semana, mês e ano de trabalho
