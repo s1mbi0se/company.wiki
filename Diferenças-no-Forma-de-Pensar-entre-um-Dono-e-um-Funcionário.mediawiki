@@ -1,0 +1,60 @@
+Feliz ou infelizmente é nítida a diferença entre um dono/empreendedor e um "funcionário tradicional" na forma de pensar e agir.
+
+Como o [nosso sonho] (nosso sonho) é "incentivar e apoiar bons desenvolvedores à empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira", não conseguiríamos conquistá-lo se nossas pessoas pensarem e agirem como "funcionários tradicionais".
+
+Diante disso, apesar de [nossa cultura] (nossa cultura) estar evidente, visando deixar ainda mais claro e tangível as diferenças na forma de pensar e agir entre um dono e um funcionário, criamos a tabela comparativa abaixo:
+
+{|
+!Quesito
+!Pensamento de Funcionário
+!Pensamento de Dono
+|-
+| Horário de Trabalho
+| Faz estritamente seus horários e sempre que precisa ficar após o horário para finalizar uma tarefa e cumprir com o prazo combinado, reclama e acha isso um absurdo.
+| Cumpre o prazo que foi acordado, independente se precisará ou não trabalhar mais horas para isso, afinal, gerou expectativas e se comprometeu com outras pessoas em relação aos prazos.
+|-
+| Investimento em Capacitação
+| Acredita que é obrigação da empresa investir em seu desenvolvimento e, se por algum motivo não está preparado para um novo desafio ou desenvolver uma tarefa específica, é por quê a empresa não fez a parte dela.
+| Investe constantemente em sua própria capacitação para que possa estar preparado para assumir novos desafios e responsabilidades quando elas aparecerem.
+|-
+| Amplitude de Conhecimento
+| Busca novos conhecimentos relacionados apenas com suas atribuições e assuntos de interesse. Exemplo: se for um desenvolvedor, busca apenas conhecer sobre novas tecnologias e linguagens.
+| Busca todo e qualquer tipo de conhecimento necessário para que possa se tornar uma pessoa melhor e um profissional mais completo. Exemplo: se for um desenvolvedor, além de buscar sobre novas tecnologias e linguagens, também estuda sobre gestão de tempo, organização pessoal, gestão de pessoas, etc...
+|-
+| Crescimento Profissional
+| Fica constantemente se comparando com as outras pessoas da equipe/empresa e sempre faz seu próprio julgamento se uma outra pessoa da equipe devia ou não ter sido promovida.
+| Traça seus próprios planos e metas de crescimento e procura se aproximar de pessoas boas para que possam lhe ajudar a aprender e crescer. Fica feliz sempre que qualquer pessoa é promovida e faz de tudo para apoiá-la em seus desafios.
+|-
+| Assumir Responsabilidades
+| Sempre que algum problema acontece ou comete um erro, se esquiva e/ou esconde os erros cometidos, procurando sempre justificar o que aconteceu, além de acreditar que é a empresa quem deve encontrar soluções para resolver o problema.
+| Informa rapidamente seus colegas de trabalho sobre algum problema e reconhece imediatamente seus erros, sem medo de ser exposto ou ser julgado, buscando imediatamente e proativamente possíveis soluções para o problema.
+|-
+| Desafios
+| Sempre que se depara com um grande desafio, reclama e começa a encontrar justificativas de por que não conseguirá atingir seus objetivos e, geralmente, pensa em desistir. 
+| Avisa seus colegas sobre o desafio, mantém o foco e reune toda a ajuda que puder para que o desafio seja rapidamente superado, jamais desistindo.
+|-
+| Pressão
+| Reclama em trabalhar sob pressão, acredita que as coisas deveriam ser feita em um ritmo mais "tranquilo". 
+| Adora trabalhar sob pressão, pois frequentemente consegue descobrir quais são seus limites e superá-los, ganhando mais confiança em si mesmo e a certeza de que "tudo é possível".
+|-
+| Divergência de Opinião
+| Quando não concorda com algo, "engole o sapo" e não expõe sua opinião de forma madura e estruturada para as pessoas adequadas. Prefere informalmente fuxicar e reclamar com os colegas de trabalho sobre sua opinião contrária.
+| Sempre que não concorda com algo, pensa no assunto com imparcialidade e, na sequência, expõe sua opinião para as pessoas adequadas. Jamais faz comentários informais com colegas de trabalho sobre sua divergência de opinião ou participa de fofocas.
+|-
+| Gastos e Custos
+| Não se preocupa muito com gastos, custos ou desperdícios desnecessários, afinal, o dinheiro que paga por isso não é seu, mas sim da empresa e é ela que precisa se preocupar com isso.
+| Fica sempre atento com gastos, custos e fica louco com qualquer tipo de desperdício, pois entende que o dinheiro da empresa é um só e, se sobrar mais (lucro), ele poderá ser dividido com as pessoas da empresa ou reinvestido no crescimento de todos.
+|-
+| Uso do Tempo
+| Faz as coisas no seu próprio ritmo, sem muita organização de tempo e não se importa muito se uma tarefa que poderia ser realizada em alguns minutos levou algumas horas.
+| Tem "senso de urgência", organiza seu tempo de forma que consiga cumprir com todas suas responsabilidades e jamais leva mais tempo do que precisa para realizar uma determinada tarefa.
+|-
+| Passado
+| Vive lembrando do passado e fazendo referência a ele, tanto em coisas positivas quando negativas. Não consegue simplesmente entender que o passado é imutável e que deve seguir em frente.
+| Aprende com os erros e acertos do passado e segue em frente de uma vez por todas, afinal, entende que o que passou passou e não poderá ser alterado.
+|-
+| Demissões
+| Fica com dó de alguém que foi demitido pela empresa, sempre acha que a empresa está cometendo um erro e não entende o motivo daquilo ter acontecido, afinal, aquela era uma boa pessoa.
+| Entende que, apesar da pessoa demitida ser uma boa pessoa, para uma empresa ela é um profissional, que possui deveres e responsabilidades que devem ser cumpridos. Busca entender os motivos que levaram a empresa a tirar alguém da equipe e, caso ainda tenha dúvidas, busca as pessoas adequadas para questionar e entender o que aconteceu. Entende que uma empresa só demite alguém caso essa pessoa não esteja alinhada com suas crenças e valores ou que tenha cometido uma falha muito grave.
+|-
+|}
