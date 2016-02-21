@@ -1,3 +1,4 @@
+Lista de bons materiais e links compartilhados por nossa equipe que dizem respeito à linguagem Java e outros assuntos relacionados.
 
 ## Dicas de Java
 
