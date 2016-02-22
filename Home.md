@@ -40,7 +40,7 @@
   - [Hackathon] (Hackathon)
   - [ULTRA Hackathon] (ULTRA Hackathon)
   - [Minha Saúde, Minha Vida] (Minha Saúde, Minha Vida)
-  - [Eu sou dono, porr@!] (Eu sou dono, porr@!)
+  - [Eu também sou dono, porr@!] (Eu também sou dono, porr@!)
   
 
 ## Documentos e Procedimentos Internos (Privado)
