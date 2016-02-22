@@ -26,7 +26,7 @@ Como definitivamente NÃO era esperado, em Dezembro de 2013 tivemos todas as pro
 
 Ao invés de simplesmente desistir do sonho, dobramos nosso investimento e contratamos ainda mais pessoas para nos ajudar a reconstruir DO ZERO tudo o que havíamos feito durante 1 ano inteiro.
 
-Por incrível que pareça, pensamos: ainda bem que não havíamos conseguido investidores brasileiros para o nosso sonho, pois quando se cria uma NOVA tecnologia, algo que nunca foi feito antes por ninguém, as vezes infelizmente não é possível prever prazos e os resultados e até hoje não conhecemos investidores brasileiros preparados para lidar com esse tipo de desafio / situação.
+Por incrível que pareça, pensamos: ainda bem que não havíamos conseguido investidores brasileiros para o nosso sonho, pois quando se cria uma NOVA tecnologia, algo que nunca foi feito antes por ninguém, as vezes infelizmente não é possível prever prazos e os resultados e, até hoje, não conhecemos investidores brasileiros preparados para lidar com esse tipo de desafio / situação.
 
 ### Julho de 2014
 
