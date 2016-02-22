@@ -15,7 +15,7 @@
 - Seja rápido e tenha senso de urgência;  
 - Trabalhe sempre sob pressão; (você só descobre seus novos limites após superar os anteriores)  
 - Jamais vá dormir com com uma pergunta não respondida ou algo engasgado na garganta;  
-- Se inspire na criatividade e alegria de um Brasileiro e o todo o restante (organização, disciplina, etc..) em um Alemão;  
+- Se inspire na criatividade e alegria de um Brasileiro e o todo o restante (organização, disciplina, etc..) de um Alemão;  
 - Sempre pense em como cortar custos e gastos;  
 - Quem vive de passado é museu, aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores, não aceite alguém que seja apenas "bom";  
