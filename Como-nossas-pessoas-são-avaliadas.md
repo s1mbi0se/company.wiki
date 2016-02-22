@@ -7,7 +7,7 @@ Essa avaliação é individual, privada e está relacionada ao [plano de carreir
 
 A cada 6 meses, a contar da entrada da pessoa na empresa, realizamos uma avaliação detalhada de cada membro da equipe, em conjunto com o mesmo, de acordo com todos os itens (habilidades) que compõem o plano de carreira da Simbiose.
 
-Nessa avaliação são analisadas as competências/habilidade técnicas e também as as competências/habilidade gerais, visando identificar em qual posição do plano de carreira a pessoa deve ser enquadrada para os 6 meses seguintes.  
+Nessa avaliação, são analisadas as competências/habilidade técnicas e também as as competências/habilidade gerais, visando identificar em qual posição do plano de carreira a pessoa deve ser enquadrada para os 6 meses seguintes.  
 
 Durante essa avaliação individual, a pessoa tem a oportunidade de se auto-avaliar em cada um dos itens e também escutar e entender qual a visão da empresa sobre ela nos mesmos itens.  
 
