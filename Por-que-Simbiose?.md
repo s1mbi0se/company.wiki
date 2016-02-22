@@ -17,4 +17,4 @@ O "Ventures", que acompanha o "Simbiose", foi adicionado justamente para deixar 
 ## Simbiose Ventures
 Diante dos conceitos expostos acima, o que se pode esperar da Simbiose Ventures é uma empresa que concentre um grande volume de projetos altamente inovadores e desafiadores, onde todos contribuem e beneficiam uns aos outros de alguma forma.
 
-Todos os projetos futuro que pretendemos criar devem, obrigatoriamente, possibilitar algum tipo de relação simbiótica com os demais projetos que já foram criados anteriormente.
+Todos os projetos futuros que pretendemos criar devem, obrigatoriamente, possibilitar algum tipo de relação simbiótica com os demais projetos que já foram criados anteriormente.
