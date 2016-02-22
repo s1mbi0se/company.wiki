@@ -51,7 +51,7 @@ Além disso, ainda em 2014, conseguimos diversos grandes contratos de integraç�
 
 Durante todo o ano de 2015 nós fizemos um completo realinhamento na empresa, principalmente visando preparar a empresa para os próximos 5 anos. 
 
-Foi nesse grande realinhamento que mudamos totalmente o formato e sonho da empresa, deixando de ser apenas uma empresa que cria produtos de alta tecnologia, para sermos um verdadeiro ecossistema para desenvolvimento e apoio de bons desenvolvedores que queriam empreender, utilizando como base tudo o que já aprendemos, nossos erros e acertos.  
+Foi nesse grande realinhamento que mudamos totalmente o formato e sonho da empresa, deixando de ser apenas uma empresa que cria produtos de alta tecnologia, para sermos um verdadeiro ecossistema para desenvolvimento e apoio de bons desenvolvedores que queiram empreender, utilizando como base tudo o que já aprendemos, nossos erros e acertos.  
 
 Entenda mais sobre isso lendo sobre o [Nosso Sonho] (Nosso Sonho).
 
