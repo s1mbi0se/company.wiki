@@ -1,4 +1,4 @@
-Feliz ou infelizmente é muito comum e nítida a diferença entre um dono/empreendedor e um "funcionário tradicional" na forma de pensar e agir dentro de uma empresa.
+Feliz ou infelizmente, é muito comum e nítida a diferença entre um dono/empreendedor e um "funcionário tradicional" na forma de pensar e agir dentro de uma empresa.
 
 Como o nosso sonho é "incentivar e apoiar bons desenvolvedores a empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira", não conseguiríamos conquistá-lo se nossas pessoas pensarem e agirem como "funcionários tradicionais".
 
@@ -35,7 +35,7 @@ Diante disso, apesar de nossa cultura ficar evidente, visando deixar ainda mais 
 |-
 | Função
 | Sempre que é momentaneamente alocado/destinado para resolver um problema/desafio diferente do que foi inicialmente contratado, reclama e fica desmotivado.
-| Entende que se a empresa está momentaneamente destinando-o para resolver algum problema/desafio diferente do que foi inicialmente contratado, é por que a empresa precisa de sua ajuda e acredita em sua capacidade para resolver o problema/desafio. Motiva-se e percebe que se conseguir resolver o problema/desafio, ganhará muita credibilidade e "pontos" dentro da empresa.
+| Entende que se a empresa está momentaneamente destinando-o para resolver algum problema/desafio diferente do que foi inicialmente contratado, é porque a empresa precisa de sua ajuda e acredita em sua capacidade para resolver o problema/desafio. Motiva-se e percebe que se conseguir resolver o problema/desafio, ganhará muita credibilidade e "pontos" dentro da empresa.
 |-
 | Pressão
 | Reclama em trabalhar sob pressão, acredita que as coisas deveriam ser feita em um ritmo mais "tranquilo". 
