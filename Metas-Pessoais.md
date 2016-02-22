@@ -7,7 +7,7 @@ Para ajudar nas definições e desdobramento das metas, disponibilizamos um mode
 [Modelo para Definição e Desdobramento de Metas 2016] ()
 
 **Como definir suas metas e realizar o desdobramento delas:**
-Definir as metas e realizar o desdobramento das ações que precisam ser concluídas para que as metas sejam cumpridas, não é uma tarefa simples e fácil.  
+Definir as metas e realizar o desdobramento das ações que precisam ser concluídas para que as metas sejam cumpridas não é uma tarefa simples e fácil.  
 
 Diante disso, sugerimos a leitura dos seguintes links:
 - https://www.mindtools.com/page6.html
