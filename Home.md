@@ -104,3 +104,6 @@
 
   - Publicidade e Mídia:
     - [Nova Publicidade Digital (DSP, SSP, etc..)] (Nova Publicidade Digital)
+
+  - Outros/Diversos:
+    - [Investimento em Bolsa de Valores] (Investimento em Bolsa de Valores)
