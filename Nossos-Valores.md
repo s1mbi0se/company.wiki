@@ -6,6 +6,7 @@
 - [Pense e aja como dono, não como um funcionário] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário);  
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
+- Seja discreto e humilde, jamais ostente;  
 - "Se deseja chegar onde 99% das pessoas não chegam, precisa fazer algo que 99% das pessoas não fazem"
   - Tenha resiliência e disciplina;  (não existe fraco ou preguiçoso bem sucedido)
   - Trabalhe duro e estude muito;  (não existe medíocre bem sucedido)
