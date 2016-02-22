@@ -4,7 +4,7 @@ Diante disso, criamos a iniciativa chamada de "Minha Saúde, Minha Vida" (ainda 
 
 ## Funcionamento:
 
-A pessoa interessada em participar dessa iniciativa deve inicialmente procurar um médico de su confiança que, através de exames, faça uma avaliação geral de sua saúde, com o objetivo de levantar todos os indicadores importantes e relevantes para analisar o estado da saúde, como: peso, indices de colesterol, dentre inúmeros outros.
+A pessoa interessada em participar dessa iniciativa deve inicialmente procurar um médico de sua confiança que, através de exames, faça uma avaliação geral de sua saúde, com o objetivo de levantar todos os indicadores importantes e relevantes para analisar o estado da saúde, como: peso, indices de colesterol, dentre inúmeros outros.
 
 Com a avaliação em mãos, a pessoa deve estabelecer, em conjunto com a Simbiose, metas claras e prazos para melhorar sua saúde (seus indicadores) durante um determinado período.
 
