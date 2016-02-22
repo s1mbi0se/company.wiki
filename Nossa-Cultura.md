@@ -5,7 +5,7 @@ Diante disso, sugerimos que leia atentamente cada um dos itens abaixo, aproveita
 Nossa cultura está diretamente alinhada com [nossos valores] (nossos valores) quanto empresa.  
 
 ## Cultura de dono
-Nós esperamos que você dê tanto valor para essa empresa quanto seus fundadores dão a ela, mesmo você (ainda) não sendo dono dela.
+Nós esperamos que você dê tanto valor para essa empresa quanto seus fundadores dão a ela, mesmo você que você (ainda) não seja dono dela.
 
 É esperado que você pense, aja e se comporte como o dono dessa empresa, em todos os aspectos.
 
