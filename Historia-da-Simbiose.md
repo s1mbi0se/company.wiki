@@ -8,7 +8,7 @@ Queríamos realmente criar tecnologia, não apenas usá-las, como fazem 99% das 
 
 Acreditávamos, desde o início, na criação de um ecossistema simbiótico de tecnologia e dados, daí vem o nome [Simbiose Ventures] (https://github.com/s1mbi0se/company/wiki/Por-que-Simbiose%3F).
 
-O fato é que, em 2012 (e sinceramente até hoje, 13 de Fevereiro de 2016), não tivemos a oportunidade de conhecer investidores brasileiros com verdadeira competência e knowhow para investimento em empresas que realmente queiram criar tecnologia e não simplesmente copiar algo que já existe "lá fora", os chamados "copycat".
+O fato é que, em 2012 (e sinceramente até hoje, 13 de Fevereiro de 2016), não tivemos a oportunidade de conhecer investidores brasileiros com verdadeira competência e know-how para investimento em empresas que realmente queiram criar tecnologia e não simplesmente copiar algo que já existe "lá fora", os chamados "copycat".
 
 ### Agosto de 2012
 
