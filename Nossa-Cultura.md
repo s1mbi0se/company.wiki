@@ -1,4 +1,4 @@
-A cultura que criamos e mantemos dentro da Simbiose é única e entendemos que não é qualquer pessoa que se adapte a ela.   
+A cultura que criamos e mantemos dentro da Simbiose é única e entendemos que não é qualquer pessoa que se adapta a ela.   
 
 Diante disso, sugerimos que leia atentamente cada um dos itens abaixo, aproveitando para questionar se é esse tipo de empresa que você quer fazer parte.
 
