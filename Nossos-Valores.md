@@ -13,7 +13,7 @@
   - Não dê muito valor para quem disser que algo é impossível de ser feito / realizado;
   - Sonhe grande e não tenha medo do fracasso;  
 - Seja rápido e tenha senso de urgência;  
-- Trabalhe sempre sob pressão; (você só descobre seus novos limites após superar os anteriores)  
+- Trabalhe sempre sob pressão (você só descobre seus novos limites após superar os anteriores);  
 - Jamais vá dormir com com uma pergunta não respondida ou algo engasgado na garganta;  
 - Se inspire na criatividade e alegria de um Brasileiro e o todo o restante (organização, disciplina, etc..) de um Alemão;  
 - Sempre pense em como cortar custos e gastos;  
