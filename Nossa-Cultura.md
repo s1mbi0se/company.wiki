@@ -41,7 +41,7 @@ Portanto, se você busca apenas um lugar para "trabalhar" e ganhar "x mil reais 
 
 ## Cultura sobre forma de trabalho
 Nós temos uma cultura de cobrança muito forte sobre organização, disciplina e cumprimento de metas.  
-Não temos a cultura ou objetivo de ser um lugar "cool to work". Acreditamos que a Simbiose é um lugar pra ganhar aprender, crescer e realizar seus sonhos profissionais. Diante disso, se deseja um lugar "cool to work", jogar videogame, andar de bicicleta, ter almoço grátis, etc... essa empresa não é para você.
+Não temos a cultura ou objetivo de ser um lugar "cool to work". Acreditamos que a Simbiose é um lugar pra ganhar, aprender, crescer e realizar seus sonhos profissionais. Diante disso, se deseja um lugar "cool to work", jogar videogame, andar de bicicleta, ter almoço grátis, etc... essa empresa não é para você.
 
 Todas as pessoas que trabalham conosco são diariamente questionadas sobre sua organização, disciplina e o que estão fazendo para que suas metas sejam atingidas.  
 
@@ -60,7 +60,7 @@ Trabalhamos muito com a mentalidade dos grandes desenvolvedores de projetos Open
 Diante do exposto, se você busca um lugar "tranquilo" para trabalhar, a Simbiose não é o melhor lugar para você.  
 
 ## Cultura sobre gestão
-Os gestores da empresa possuem um bom conhecimento técnico, mas as vezes suas expectativas em relação a algo podem ser irreais ou distorcidas. Diante disso, caberá a você demostrar que o que foi solicitado não pode ser feito no prazo desejado ou imaginado.
+Os gestores da empresa possuem um bom conhecimento técnico, mas as vezes suas expectativas em relação a algo podem ser irreais ou distorcidas. Diante disso, caberá a você demonstrar que o que foi solicitado não pode ser feito no prazo desejado ou imaginado.
 
 Ainda assim, vale lembrar que os gestores dessa empresa pensam e agem de acordo com essa afirmação:  
 "Não sabendo que era impossível, foi lá e fez" Jean Cocteau / Mark Twain
