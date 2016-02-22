@@ -34,7 +34,7 @@ Após aumentar a equipe e reconstruir toda a plataforma DO ZERO, em Julho de  20
 
 Agora sim! A nova plataforma não apenas suportava centenas de bilhões de registros processados, como nos custava apenas alguns Dólares para processar centenas de milhões de dados.
 
-Finalmente, após quase 2 anos de puro investimento e NENHUMA receita, tínhamos algo MUITO valioso e poderoso em nossas mãos, que nos daria a sustentação para todos nossas idéias e projetos futuros.
+Finalmente, após quase 2 anos de puro investimento e NENHUMA receita, tínhamos algo MUITO valioso e poderoso em nossas mãos, que nos daria a sustentação para tados nossas idéias e projetos futuros.
 
 A partir daí, nossa história finalmente começa a ficar bonita.
 
@@ -57,7 +57,7 @@ Entenda mais sobre isso lendo sobre o [Nosso Sonho] (Nosso Sonho).
 
 Ainda em 2015, trabalhamos fortemente na idealização e criação de diversos novos produtos que utilizam nossa plataforma de processamento de dados, bem como todos nossos dados, para prover serviços e produtos que melhorem a vida de empresas e pessoas.
 
-Pelo ponto de vista de equipe, no final do ano, após um grande rigoroso processo de seleção, selecionamos diversar novas pessoas e conseguimos reunir um "dream team", que elevou a Simbiose para outro patamar em termos de maturidade, profissionalismo e forma de trabalho.
+Pelo ponto de vista de equipe, no final do ano, após um grande e rigoroso processo de seleção, selecionamos diversas novas pessoas e conseguimos reunir um "dream team", que elevou a Simbiose para outro patamar em termos de maturidade, profissionalismo e forma de trabalho.
 
 ### Início de 2016
 
