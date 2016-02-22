@@ -9,7 +9,7 @@ Nós esperamos que você dê tanto valor para essa empresa quanto seus fundadore
 
 É esperado que você pense, aja e se comporte como o dono dessa empresa, em todos os aspectos.
 
-Entenda que você será cobrado como se essa empresa fosse sua. Portanto, se você tiver um problema crítico que afete a continuidade da empresa e/ou dos clientes/usuários, esperamos que você não saia da empresa até resolver o problema ou até que te mandemos pra casa. De qualquer maneira, pode ter certeza que você não estará sozinho tentando resolver o problema, os diretores da empresa estarão com você, durante todo empo.
+Entenda que você será cobrado como se essa empresa fosse sua. Portanto, se você tiver um problema crítico que afete a continuidade da empresa e/ou dos clientes/usuários, esperamos que você não saia da empresa até resolver o problema ou até que te mandemos pra casa. De qualquer maneira, pode ter certeza que você não estará sozinho tentando resolver o problema, os diretores da empresa estarão com você, durante todo tempo.
 
 Resumindo: missão dada, missão cumprida, ponto final.
 
