@@ -27,3 +27,4 @@ Cada idéia terá, no máximo, até 30 minutos para ser apresentada, devendo exp
 - Eleven Compelling Startup Pitch Archetypes (with examples from YC companies) - http://www.jasonshen.com/2012/eleven-compelling-startup-pitch-archetypes-with-examples-from-yc-companies/
 - Airbnb: A $1.3 Billion-Dollar Startup's First-Ever Pitch Deck - http://www.businessinsider.com/airbnb-a-13-billion-dollar-startups-first-ever-pitch-deck-2011-9#-1
 - This Is The First Pitch Deck Foursquare Ever Showed Investors - http://www.businessinsider.com/this-is-the-first-pitch-deck-foursquare-ever-showed-investors-2011-12?op=1
+- What I Wish I Knew Before Pitching LinkedIn to VCs - https://www.linkedin.com/pulse/20131015161834-1213-what-i-wish-i-knew-before-pitching-linkedin-to-vcs?_mSplash=1&trk=mp-reader-card
