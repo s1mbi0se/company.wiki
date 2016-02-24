@@ -23,6 +23,10 @@ Isso pode parecer duro e frio para alguns, mas acreditamos que exista um process
 Acreditamos que o vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev reflita muito sobre nossa visão e filosofia de como cuidar de nossas pessoas.  
 [Carlos Brito em Stanford - Hire the Right People] (https://www.youtube.com/watch?v=OSnWnqq23JU)
 
+Além do video acima, também gostamos de uma publicação da Gallup, respeitada empresa Americana de consultoria e pesquisa, que fala sobre satisfação de pessoas nos dias atuais:  
+
+[Employee Satisfaction Doesn't Matter] (http://www.gallup.com/opinion/chairman/171302/employee-satisfaction-doesn-matter.aspx)
+
 Se você não acredita em meritocracia ou acha que meritocracia "depende do caso", a Simbiose não é o melhor lugar para você.  
 
 ## Cultura sobre remuneração e crescimento
