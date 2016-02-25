@@ -24,7 +24,7 @@
   - [Como me candidatar] (Como me candidatar)
   - [Por que trabalhar na Simbiose] (Por que trabalhar na Simbiose)
   - [O que (e quem) nós buscamos (ou não)] (O-que-(e-quem)-nós-buscamos-(ou-não))
-  - [O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho] (O que esperar do primeiro dia, semana, mês e ano de trabalho)
+  - [O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho] (O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho)
   - [Opiniões de quem trabalha ou já trabalhou conosco] (Opiniões de quem trabalha ou já trabalhou conosco)
 
 
