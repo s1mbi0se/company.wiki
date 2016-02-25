@@ -39,4 +39,4 @@ Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para
 O plano de carreira criado pela Simbiose não é fixo/estático, ele dinâmico e está em constante mudança e evolução.  
 Conforme aprendemos em conjunto com a equipe quais são as habilidades e competência que devem ser adicionadas ou removidas do plano para cada estágio e tipo de atribuição, mudamos o plano.  
 
-Sempre que o plano de carreira sofrer qualquer tipo de atualização/evolução, toda a equipe será comunicada e terá a oportunidade de dar sua opinião sobre a mudança.  
+Sempre que o plano de carreira sofrer qualquer tipo de atualização/evolução, toda a equipe será comunicada e terá a oportunidade de expor sua opinião sobre a mudança.  
