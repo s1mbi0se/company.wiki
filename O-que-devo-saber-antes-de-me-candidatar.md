@@ -28,8 +28,7 @@ Portanto, caso sua expectativa de remuneração inicial seja superior ao valor d
 De qualquer maneira, vale ressaltar que essa remuneração inicial é válida apenas para os primeiros 6 meses, considerando que você terá a oportunidade de demonstrar sua capacidade nesse período e crescerá para outras fixas do plano de carreira.  
 
 ### Qual perfil buscamos (ou não)
-- [O que (e quem) nós buscamos] (O%20que%20(e%20quem)%20nós%20buscamos)  
-- [O que (e quem) não queremos] (O%20que%20(e%20quem)%20não%20queremos)  
+Veja [o que (e quem) nós buscamos (ou não)] (O-que-(e-quem)-nós-buscamos-(ou-não)) para cada área da empresa.
 
 
 ### Decisão Final
