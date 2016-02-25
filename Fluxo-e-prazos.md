@@ -1,4 +1,4 @@
-O processo seletivo da Simbiose é simples e relativamente rápido, variando entre 30 e 45 dias corridos.
+O processo de seleção da Simbiose é simples e relativamente rápido, variando entre 30 e 45 dias corridos.
 
 Importante: Por uma questão de respeito, TODAS as pessoas que participam do nosso processo de seleção SEMPRE recebem algum retorno sobre sua evolução ou não para a próxima fase do processo seletivo.
 
