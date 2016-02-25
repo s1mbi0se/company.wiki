@@ -2,7 +2,7 @@ Obrigado por considerar trabalhar conosco e contribuir para realização do [nos
 
 Trabalhar na Simbiose não é nada convencional, visto que temos uma [cultura] (nossa cultura) e [valores] (nossos valores) muito fortes e únicos, que realmente levamos "ao pé da letra".
 
-Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que você deve saber antes de considerar se candidatar.
+Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que você deve saber antes de considerar participar do processo de seleção.
 
 ### Sonho, valores e cultura
 1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem objetivo/interesse em empreender, essa não é a empresa indicada para você;   
