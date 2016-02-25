@@ -1,0 +1,22 @@
+Acreditamos que uma pessoa só consegue realizar seus sonhos e objetivos se for muito organizada, afinal, ninguém consegue chegar a lugar algum se a todo momento esquecer de tarefas e informações importantes que deveriam ser lembradas, o que está diretamente ligado a organização (pessoal e profissional).
+
+Diante disso, criamos a iniciativa "Esqueceu, dançou!", que visa premiar as pessoas mais organizadas da equipe e também respeitosamente "tirar um sarro" momentâneo de quem esquece as coisas por falta de organização.  
+
+## Funcionamento
+
+Sempre que a gestão da Simbiose passar uma tarefa ou transferir algum conhecimento que deva ser anotado pelas pessoas da empresa, pois deverá ser realizada ou lembrada posteriormente em algum momento, caso alguém da equipe esqueça a tarefa ou o conhecimento que foi passado por falta de anotação/organização, a(s) pessoa(s) deve(m) gravar um vídeo dançando uma música escolhida pela própria equipe e, posteriormente, compartilhar o vídeo (ou link do video) APENAS com as pessoas da equipe.
+
+A(s) pessoa(s) que não tiver(em) feito nenhum vídeo ao longo do ano, consequentemente são organizadas e receberão um bônus de R$ 500,00.
+
+Todos os vídeos criados e compartilhados com os membros da equipe devem ser visualizados e compartilhados apenas dentro da empresa.  
+
+**Importante:** Qualquer investimento realizado pela Simbiose como forma de incentivo no colaborador, não terá nenhuma relação com sua remuneração e, portanto, não deverá ser considerada parte integrante da remuneração para os efetivos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário. 
+
+## Participação:
+
+Assim como todas as iniciativas da Simbiose, a participação nessa também é totalmente opcional.  
+Caso a pessoa deseje participar dessa iniciativa, ela de antemão declara estar ciente que o fato de gravar um vídeo dançando é uma mera brincadeira entre os membros da equipe e que isso não tem nenhum intuito de expor ou constranger as pessoas que participam, afinal, a participação é totalmente opcional.  
+
+Caso tenha interesse em participar dessa iniciativa, basta preencher o formulário abaixo e aguardar pelo retorno da diretoria da Simbiose: 
+
+[Formulário para Inscrição na Iniciativa Esqueceu, dançou] ()
