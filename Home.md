@@ -28,12 +28,6 @@
   - [Opiniões de quem trabalha ou já trabalhou conosco] (Opiniões de quem trabalha ou já trabalhou conosco)
 
 
-## Projetos & Produtos Simbiose (Público/Privado)
-  - [Conceito Simbiótico] (Conceito Simbiótico)
-  - [Mercado Foco] (Mercado Foco)
-  - [Lista dos Projetos & Produtos] (Lista dos Projetos & Produtos)
-
-
 ## Projetos e Iniciativas Internas (Público/Privado)
   - [Desafios Simbiose] (Desafios Simbiose)
   - [Workshops Pessoais] (Workshops Pessoais)
@@ -42,7 +36,13 @@
   - [Minha Saúde, Minha Vida] (Minha Saúde, Minha Vida)
   - [Eu também sou dono, porr@!] (Eu também sou dono, porr@!)
   - [Esqueceu, dançou!] (Esqueceu, dançou)
-  
+
+
+## Projetos & Produtos Simbiose (Público/Privado)
+  - [Conceito Simbiótico] (Conceito Simbiótico)
+  - [Mercado Foco] (Mercado Foco)
+  - [Lista dos Projetos & Produtos] (Lista dos Projetos & Produtos)
+
 
 ## Documentos e Procedimentos Internos (Privado)
   - **Operações e Organizações Internas**
