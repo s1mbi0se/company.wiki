@@ -13,7 +13,7 @@ Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que voc
 Se após ler todo esse material você estiver 100% certo de que a Simbiose é para você, siga em frente. Mas se tiver sequer 1% de dúvida, não perca seu tempo.  
 
 ### Regras e Informações de RH
-Após ler tudo sobre nosso sonho, valores e cultura, sugerimos que leia sobre cada uma das regras que temos na empresa, pois assim como acontece com os nossos valores, não seremos flexíveis para mudá-los ou adaptá-los para você:  
+Após ler tudo sobre nosso sonho, valores e cultura, sugerimos que leia sobre cada uma das regras que temos na empresa, pois assim como acontece com os nossos valores, não seremos flexíveis em mudá-los ou adaptá-los para você:  
 - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)  
 - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)  
 - [Horário de Trabalho] (Horário de Trabalho)  
