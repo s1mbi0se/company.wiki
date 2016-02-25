@@ -6,7 +6,9 @@ Diante disso, criamos a iniciativa "Esqueceu, dançou!", que visa premiar as pes
 
 Sempre que a gestão da Simbiose passar uma tarefa ou transferir algum conhecimento que deva ser anotado pelas pessoas da empresa, pois deverá ser realizada ou lembrada posteriormente em algum momento, caso alguém da equipe esqueça a tarefa ou o conhecimento que foi passado por falta de anotação/organização, a(s) pessoa(s) deve(m) gravar um vídeo dançando uma música escolhida pela própria equipe e, posteriormente, compartilhar o vídeo (ou link do video) APENAS com as pessoas da equipe.
 
-A(s) pessoa(s) que não tiver(em) feito nenhum vídeo ao longo do ano, consequentemente são organizadas e receberão um bônus de R$ 500,00.
+Caso a pessoa tenha se inscrito nessa iniciativa e não deseje realizar o vídeo, a mesma será desclassificada e excluída da iniciativa.   
+
+A(s) pessoa(s) que não tiver(em) feito nenhum vídeo ao longo do ano ou a(s) com menor quantidade de vídeos, consequentemente é/são a(s) mais organizada(s) e recebe(m) um bônus de R$ 500,00.
 
 Todos os vídeos criados e compartilhados com os membros da equipe devem ser visualizados e compartilhados apenas dentro da empresa.  
 
