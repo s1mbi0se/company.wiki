@@ -16,7 +16,7 @@ Antes de você se inscrever em nosso processo de seleção pedimos que você est
 3) Assista o filme Whiplash (Em busca da perfeição), pois ele reflete muito sobre a disciplina que seguimos na Simbiose:  
 [Whiplash (Em busca da perfeição)] (http://www.imdb.com/title/tt2582802/)
 
-Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exceção da forma dura e ortodoxa de liderança adotada pelo professor Terence Fletcher (que nós também não apoiamos), repense se a Simbiose é o local ideal para você.   
+Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exceção da forma dura e ortodoxa de liderança adotada pelo professor Terence Fletcher no filme Whiplash (que nós também não apoiamos), repense se a Simbiose é o local ideal para você.   
 
 ### Sonho, valores e cultura
 1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem objetivo/interesse em empreender, essa não é a empresa indicada para você;   
