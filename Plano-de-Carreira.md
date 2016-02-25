@@ -33,3 +33,9 @@ Caso a pessoa não apresente evoluções / melhoras em duas avaliações consecu
 
 **IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, começar de baixo, tendo sua remuneração inicial a primeira faixa do plano de carreira! Ninguém pode iniciar ganhando mais do que estabelece a primeira faixa do plano de carreira, independente de quem seja ou quais competências e qualificações tenha.
 Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira avaliação de desempenho, que acontece religiosamente após 6 meses da data de entrada na empresa.
+
+## Evolução constante
+
+O plano de carreira criado pela Simbiose não é estático, ele está em constante mudança e evolução, conforme aprendemos em conjunto com a equipe quais são as habilidades e competência que devem ser adicionadas ou removidas do plano para cada estágio e tipo de atribuição.  
+
+Sempre que o plano sofrer qualquer tipo de atualização/evolução, toda a equipe será comunicada.
