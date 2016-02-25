@@ -7,6 +7,7 @@
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
 - Seja discreto e humilde, jamais ostente;  
+- Tenha verdadeira paixão por o que faz, ou vá em busca de sua paixão;  
 - "Se deseja chegar onde 99% das pessoas não chegam, precisa fazer algo que 99% das pessoas não fazem"
   - Tenha resiliência e disciplina;  (não existe fraco ou preguiçoso bem sucedido)
   - Trabalhe duro e estude muito;  (não existe medíocre bem sucedido)
