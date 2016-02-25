@@ -47,6 +47,8 @@ De qualquer maneira, vale ressaltar que essa remuneração inicial é válida ap
 ### Qual perfil buscamos (ou não)
 Veja [o que (e quem) nós buscamos (ou não)] (O-que-(e-quem)-nós-buscamos-(ou-não)) para cada área da empresa.
 
+### Fluxos e prazos
+Veja os [fluxos e prazos] (Fluxo-e-prazos) do processo de seleção e tenha certeza que eles estejam de acordo com suas expectativas e necessidades.  
 
 ### Decisão final
 Após ter lido todo o material acima, antes de tomar sua decisão final, sugerimos que leia também as [opiniões das pessoas que trabalham ou que já trabalharam conosco] (Opiniões%20de%20quem%20trabalha%20ou%20já%20trabalhou%20conosco).  
