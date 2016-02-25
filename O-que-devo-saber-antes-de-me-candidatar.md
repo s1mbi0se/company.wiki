@@ -48,7 +48,7 @@ De qualquer maneira, vale ressaltar que essa remuneração inicial é válida ap
 Veja [o que (e quem) nós buscamos (ou não)] (O-que-(e-quem)-nós-buscamos-(ou-não)) para cada área da empresa.
 
 
-### Decisão Final
+### Decisão final
 Após ter lido todo o material acima, antes de tomar sua decisão final, sugerimos que leia também as [opiniões das pessoas que trabalham ou que já trabalharam conosco] (Opiniões%20de%20quem%20trabalha%20ou%20já%20trabalhou%20conosco).  
 
 Por fim, se você realmente acredita que possui o perfil, características e comportamentos das pessoas que buscamos, POR FAVOR candidate-se, pois será muito bem vindo(a) na Simbiose.
