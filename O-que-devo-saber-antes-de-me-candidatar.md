@@ -21,7 +21,7 @@ Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exc
 ### Sonho, valores e cultura
 1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem objetivo/interesse em empreender, essa não é a empresa indicada para você;   
 
-2) Verifique se [nossos valores] (nossos valores) estão 100% alinhados com os seus, pois não seremos flexíveis em mudá-los ou adaptá-los para você;  
+2) Verifique se [nossos valores] (nossos valores) estão 100% alinhados com os seus, pois não seremos flexíveis em mudá-los ou adaptá-los para você ou outras pessoas;  
 
 3) Leia com atenção e cuidado [nossa cultura] (nossa cultura) e realmente leve "ao pé da letra" o que está escrito ali, pois será exatamente isso que você encontrará se decidir trabalhar conosco;  
 
@@ -30,7 +30,7 @@ Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exc
 Se após ler todo esse material você estiver 100% certo de que a Simbiose é para você, siga em frente. Mas se tiver sequer 1% de dúvida, não perca seu tempo.  
 
 ### Regras e Informações de RH
-Após ler tudo sobre nosso sonho, valores e cultura, sugerimos que leia sobre cada uma das regras que temos na empresa, pois assim como acontece com os nossos valores, não seremos flexíveis em mudá-los ou adaptá-los para você:  
+Após ler tudo sobre nosso sonho, valores e cultura, sugerimos que leia sobre cada uma das regras que temos na empresa, pois assim como acontece com os nossos valores, não seremos flexíveis em mudá-los ou adaptá-los para você ou outras pessoas:  
 - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)  
 - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)  
 - [Horário de Trabalho] (Horário de Trabalho)  
