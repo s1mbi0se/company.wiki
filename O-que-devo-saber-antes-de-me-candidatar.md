@@ -8,7 +8,7 @@ Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que voc
 1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem objetivo/interesse em empreender, essa não é a empresa indicada para você;   
 2) Verifique se [nossos valores] (nossos valores) estão 100% alinhados com os seus, pois não seremos flexíveis em mudá-los ou adaptá-los para você;  
 3) Leia com atenção e cuidado [nossa cultura] (nossa cultura) e realmente leve "ao pé da letra" o que está escrito ali, pois será exatamente isso que você encontrará se decidir trabalhar conosco;  
-4) Faça uma sincera autocrítica se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que você será constantemente e fortemente incentivado a pensar e agir como Dono na Simbiose.  
+4) Faça uma autocrítica sincera se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que você será constantemente e fortemente incentivado a pensar e agir como Dono na Simbiose.  
 
 Se após ler todo esse material você estiver 100% certo de que a Simbiose é para você, siga em frente. Mas se tiver sequer 1% de dúvida, não perca seu tempo.  
 
