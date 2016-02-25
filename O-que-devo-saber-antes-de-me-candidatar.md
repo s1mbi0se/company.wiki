@@ -4,10 +4,26 @@ Trabalhar na Simbiose não é nada convencional, visto que temos uma [cultura] (
 
 Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que você deve saber antes de considerar participar do processo de seleção.
 
+### Materiais de estudo
+Antes de você se inscrever em nosso processo de seleção pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
+1) Assista ao vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev, pois ele reflete muito sobre a visão e filosofia de seleção de pessoas que seguimos na Simbiose.  
+[Carlos Brito em Stanford - Hire the Right People] (https://www.youtube.com/watch?v=OSnWnqq23JU)
+
+2) Assista ao vídeo do Sr. Larry Smith sobre por que as pessoas fracassam em suas carreiras:  
+[Why you will fail to have a great career | Larry Smith | TEDxUW] (https://www.youtube.com/watch?v=iKHTawgyKWQ)
+
+3) Assista o filme Whiplash (Em busca da perfeição), pois ele reflete muito sobre a disciplina que seguimos na Simbiose:  
+[Whiplash (Em busca da perfeição)] (http://www.imdb.com/title/tt2582802/)
+
+Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exceção da forma de liderança ortodoxa adotada pelo professor Terence Fletcher (que nós também não apoiamos), repense se a Simbiose é o local ideal para você.   
+
 ### Sonho, valores e cultura
 1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem objetivo/interesse em empreender, essa não é a empresa indicada para você;   
+
 2) Verifique se [nossos valores] (nossos valores) estão 100% alinhados com os seus, pois não seremos flexíveis em mudá-los ou adaptá-los para você;  
+
 3) Leia com atenção e cuidado [nossa cultura] (nossa cultura) e realmente leve "ao pé da letra" o que está escrito ali, pois será exatamente isso que você encontrará se decidir trabalhar conosco;  
+
 4) Faça uma autocrítica sincera se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que é esperado que você pense e aja como Dono na Simbiose, até criar sua própria startup.  
 
 Se após ler todo esse material você estiver 100% certo de que a Simbiose é para você, siga em frente. Mas se tiver sequer 1% de dúvida, não perca seu tempo.  
