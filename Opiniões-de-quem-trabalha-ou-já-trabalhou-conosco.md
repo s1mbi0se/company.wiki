@@ -34,8 +34,8 @@ Juarez
 Rafael
 > A Simbiose é pior que um exército, temos que ter o máximo de disciplina e organização! Todos temos tarefas importantes e por isso sofremos uma pressão muito grande. Tenha noção de que a empresa precisa andar e que todos nela tem que andar no mesmo rítmo, aqui não tem moleza, você VAI ser cobrado, e muito!
 
-PrimeiroNome
-> "aqui vai a opinião..."
+Rafael Francischini
+> Se você não está preparado para assumir uma responsabilidade de "DONO" e lidar com bastante pressão, com certeza aqui não é o seu lugar. Somos cobrados diariamente, mesmo após realizar coisas excepcionais. Na Simbiose não existe aquele comodismo de empresas tradicionais, por que somos empreendedores e não apenas desenvolvedores.
 
 ## Já trabalharam conosco
 
