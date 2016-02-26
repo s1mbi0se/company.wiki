@@ -19,8 +19,8 @@ PrimeiroNome
 
 ### Negativas
 
-PrimeiroNome
-> "aqui vai a opinião..."
+Alan
+>  Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média:   todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável  pelo seu próprio sucesso ou fracasso. 
 
 PrimeiroNome
 > "aqui vai a opinião..."
@@ -49,8 +49,6 @@ PrimeiroNome
 
 ### Negativas
 
-Alan
->  Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média:   todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável  pelo seu próprio sucesso ou fracasso. 
 
 PrimeiroNome
 > "aqui vai a opinião..."
