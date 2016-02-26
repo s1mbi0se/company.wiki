@@ -14,8 +14,8 @@ Matheus
 Juarez
 > "O trabalho é desafiante e desenvolve-se tecnologia própria. A equipe é muito boa, aprende-se muito com os colegas de trabalho. Investe-se muito em aprimoramento: cursos e desafios oferecidos constantemente. Horário flexível."
 
-PrimeiroNome
-> "aqui vai a opinião..."
+Rafael
+> A Simbiose te motiva a se desenvolver tanto profissionalmente quanto pessoalmente. A empresa se importa com o rumo que você vai tomar, não só com seus projetos e prazos. Gosto muito de trabalhar com essa equipe, todas as pessoas na Simbiose além de bons profissionais, são bons amigos.
 
 PrimeiroNome
 > "aqui vai a opinião..."
@@ -31,8 +31,8 @@ Matheus
 Juarez
 > "Trabalho pesado, sempre tem muita coisa para fazer. Você pensa: vou ralar para terminar essa entrega super importante sem a qual a gente não sai do lugar e logo em seguida pega outra ideia super importante sem a qual a gente não sai do lugar. Isso é até interessante de certa forma, mas cria uma pressão de trabalhar além do expediente frequentemente"
 
-PrimeiroNome
-> "aqui vai a opinião..."
+Rafael
+> A Simbiose é pior que um exército, temos que ter o máximo de disciplina e organização! Todos temos tarefas importantes e por isso sofremos uma pressão muito grande. Tenha noção de que a empresa precisa andar e que todos nela tem que andar no mesmo rítmo, aqui não tem moleza, você VAI ser cobrado, e muito!
 
 PrimeiroNome
 > "aqui vai a opinião..."
