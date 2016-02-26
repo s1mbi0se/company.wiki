@@ -22,6 +22,7 @@
   - [O que devo saber antes de me candidatar?] (O que devo saber antes de me candidatar?)
   - [Fluxo e prazos] (Fluxo e prazos)
   - [Como me candidatar] (Como me candidatar)
+  - [Estágio na Simbiose] (Estágio na Simbiose)
   - [Por que trabalhar na Simbiose] (Por que trabalhar na Simbiose)
   - [O que (e quem) nós buscamos (ou não)] (O-que-(e-quem)-nós-buscamos-(ou-não))
   - [O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho] (O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho)
