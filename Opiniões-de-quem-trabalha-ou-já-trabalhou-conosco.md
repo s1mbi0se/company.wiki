@@ -23,6 +23,9 @@ Rafael Francischini
 Maurício
 > A diversidade dos projetos e a intensidade nas horas de trabalho acelera ainda mais no crescimento profissional. Aliado a isso, a Simbiose possui um método de trabalho diferenciado onde você mesmo faz o seu horário, otimizando conforme sua preferência e perfil, permitindo espaços generosos para aprender coisas novas.
 
+Alfredo
+> A Simbiose tem uma grande diversidade de projetos o que dá oportunidade para se trabalhar em diversas áreas técnicas focado em dados. Há uma grande possibilidade de crescimento pessoal, profissional e técnico, aonde é sempre exigido o melhor de você.
+
 ### Negativas
 
 Alan
@@ -41,7 +44,7 @@ Rafael Francischini
 > Se você não está preparado para assumir uma responsabilidade de "DONO" e lidar com bastante pressão, com certeza aqui não é o seu lugar. Somos cobrados diariamente, mesmo após realizar coisas excepcionais. Na Simbiose não existe aquele comodismo de empresas tradicionais, por que somos empreendedores e não apenas desenvolvedores.
 
 Maurício
-> O fato de a maioria dos projetos ainda não terem sido lançados pode passar uma impressão de trabalhar e não ver o resultado, o que exige do profissional alta capacidade de viasualização de todo o cenário em que se está inserido e entender o fluxo de como as coisas devem funcionar.
+> O fato de a maioria dos projetos ainda não terem sido lançados pode passar uma impressão de trabalhar e não ver o resultado, o que exige do profissional alta capacidade de visualização de todo o cenário em que se está inserido e entender o fluxo de como as coisas devem funcionar.
 
 ## Já trabalharam conosco
 
