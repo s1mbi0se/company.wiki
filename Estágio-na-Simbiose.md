@@ -11,7 +11,7 @@ Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20
 ### Remuneração
 Todas nossas vagas de estágio NÃO são remuneradas e não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
 
-Acreditamos que o conhecimento que irá conquistar na Simbiose valha MUITO mais do que qualquer remuneração inicial e que, em pouco tempo lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração, na Simbiose ou em qualquer empresa.
+Acreditamos que o conhecimento que irá conquistar na Simbiose tenha MUITO mais valor do que qualquer remuneração inicial e que, em pouco tempo, lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração inicial, na Simbiose ou em qualquer empresa.
 
 ### Quantidade de horas
 
