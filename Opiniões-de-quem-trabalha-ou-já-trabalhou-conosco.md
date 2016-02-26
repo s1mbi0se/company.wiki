@@ -17,8 +17,8 @@ Juarez
 Rafael
 > A Simbiose te motiva a se desenvolver tanto profissionalmente quanto pessoalmente. A empresa se importa com o rumo que você vai tomar, não só com seus projetos e prazos. Gosto muito de trabalhar com essa equipe, todas as pessoas na Simbiose além de bons profissionais, são bons amigos.
 
-PrimeiroNome
-> "aqui vai a opinião..."
+Rafael Francischini
+> A Simbiose é muito diferente das maiorias das empresas tradicionais de tecnologia, aqui você é preparado para ser um desenvolvedor/empreendedor. Trabalhamos apenas com as tecnologias mais inovadoras do mercado, utilizadas por grandes empresas no mundo e para isso acontecer somos incentivados constantemente a sempre estudar coisas novas. Aprendi muito na Simbiose e continuo aprendendo a cada dia, principalmente a melhorar habilidades como disciplina e organização. Aqui você vai aprender a pensar como DONO !
 
 ### Negativas
 
