@@ -49,6 +49,9 @@ Rafael Francischini
 Maurício
 > O fato de a maioria dos projetos ainda não terem sido lançados pode passar uma impressão de trabalhar e não ver o resultado, o que exige do profissional alta capacidade de visualização de todo o cenário em que se está inserido e entender o fluxo de como as coisas devem funcionar.
 
+Pablo
+> Ter que se doutrinar a seguir um plano de estudos com conteúdos específicos, o qual é traçado no início do ano e deve ser seguido durante o ano todo é bem difícil. Já estudo tantas tecnologias, frameworks e linguagens no meu dia a dia que fica difícil conseguir inserir mais alguma coisa nessa rotina.
+
 ## Já trabalharam conosco
 
 ### Positivas
