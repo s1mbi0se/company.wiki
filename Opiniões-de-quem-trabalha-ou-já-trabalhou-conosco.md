@@ -11,6 +11,9 @@ Alan
 Matheus
 > As pessoas da equipe são extremamente competentes e dispostas a ajudá-lo com as suas dúvidas e dificuldades. O ambiente inspira a evoluir profissionalmente e nunca se acomodar, além de permitir trabalhar desenvolvendo tecnologia de ponta e altamente inovadora. Para mim, a melhor parte é o verdadeiro incentivo ao empreendedorismo, tanto para adquirir conhecimentos teóricos quanto práticos.
 
+Juarez
+> "O trabalho é desafiante e desenvolve-se tecnologia própria. A equipe é muito boa, aprende-se muito com os colegas de trabalho. Investe-se muito em aprimoramento: cursos e desafios oferecidos constantemente. Horário flexível."
+
 PrimeiroNome
 > "aqui vai a opinião..."
 
@@ -24,6 +27,9 @@ Alan
 
 Matheus
 > Somos todos cobrados constantemente pelos nossos resultados e atitudes sem ninguém passando a mão nas nossas cabeças. Por isso, ou você aprende a lidar com esse tipo de pressão ou então vai ser complicado.
+
+Juarez
+> "Trabalho pesado, sempre tem muita coisa para fazer. Você pensa: vou ralar para terminar essa entrega super importante sem a qual a gente não sai do lugar e logo em seguida pega outra ideia super importante sem a qual a gente não sai do lugar. Isso é até interessante de certa forma, mas cria uma pressão de trabalhar além do expediente frequentemente"
 
 PrimeiroNome
 > "aqui vai a opinião..."
