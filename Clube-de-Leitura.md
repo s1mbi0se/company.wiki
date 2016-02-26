@@ -35,7 +35,7 @@ Cada participante poderá levantar pontos de discussão pertinentes ao conteúdo
 
 ## Data e horário:
 
-Toda segunda quarta-feira do mês, de 10h a 10h30.
+Toda segunda quarta-feira do mês, de 17h a 17h30 (horário de Brasília).
 
 ## Participantes:
 
