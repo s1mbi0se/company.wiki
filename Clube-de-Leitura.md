@@ -2,42 +2,42 @@ Decidimos criar um clube de leitura na Simbiose após lermos [esse artigo] (http
 
 ## Funcionamento:
 
-**Frequência de encontros?**
+**Frequência de encontros?**  
 1 vez ao mês.
 
-**Duração dos encontros?**
+**Duração dos encontros?**  
 30 minutos.
 
-**Quem pode participar?**
+**Quem pode participar?**  
 Todos que tiverem interesse.
 
-**Quais são os temas dos livros?**
+**Quais são os temas dos livros?**  
 Livros sobre empreendedorismo, administração de empresas, liderança, atitude e outras soft-skills.
 
-**Como decidir qual livro ler?**
+**Como decidir qual livro ler?**  
 Participantes propõem livros com sua sinopse e cada pessoa vota em um livro. O mais votado será o livro que deverá ser lido naquele mês.
 
-**O que será discutido?**
+**O que será discutido?**  
 Cada participante poderá levantar pontos de discussão pertinentes ao conteúdo do livro e sua aplicação em empresas, bem como suas opiniões. O ambiente deve sempre ser de completa liberdade de expressão em relação às opiniões dos participantes.
 
-**Qual é o papel dos participantes?**
+**Qual é o papel dos participantes?**  
 
 - Ler o livro proposto
 - Engajar em discussões sobre os pontos levantados durante o encontro
 - Utilizar o conhecimento adquirido para evoluir profissionalmente
 
-**Qual é o papel do facilitador?**
+**Qual é o papel do facilitador?**  
 
 - Monitorar tempo de início e fim das reuniões
 - Enviar lembretes aos participantes
 - Encorajar diálogos com todos os participantes
 - Ler completamente o livro proposto e definir possíveis pontos de discussão
 
-## Data e horário:
+## Data e horário:  
 
 Toda segunda quarta-feira do mês, de 17h a 17h30 (horário de Brasília).
 
-## Participantes:
+## Participantes:  
 
 Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos as pessoas que estão participando do Clube de Leitura da Simbiose, bem como o livro que está sendo lido atualmente:
 
