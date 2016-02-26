@@ -19,7 +19,9 @@ Acreditamos que o conhecimento que irá conquistar na Simbiose tenha MUITO mais 
 
 * Se você é um estudando do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis horas diárias, totalizando 30 horas semanais;
 
-Não se candidate ao processo seletivo se você realmente não consegue destinar 4 ou 6 horas do seu dia, sem que isso afete sua vida pessoa ou seus estudos.
+Só se candidate ao processo seletivo se você realmente consegue destinar 4 ou 6 horas do seu dia, todos os dias da semana, sem que isso afete sua vida pessoa ou seus estudos.
+
+De qualquer maneira, a Simbiose possui uma grande flexibilidade nos [horários de trabalho] (Horário%20de%20Trabalho).
 
 ### Inscrição
 
