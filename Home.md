@@ -33,6 +33,7 @@
   - [Workshops Pessoais] (Workshops Pessoais)
   - [Hackathon] (Hackathon)
   - [ULTRA Hackathon] (ULTRA Hackathon)
+  - [Clube de Leitura] (Clube de Leitura)
   - [Minha Saúde, Minha Vida] (Minha Saúde, Minha Vida)
   - [Eu também sou dono, porr@!] (Eu também sou dono, porr@!)
   - [Esqueceu, dançou!] (Esqueceu, dançou)
