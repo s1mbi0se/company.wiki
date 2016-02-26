@@ -4,7 +4,9 @@ De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos es
 
 Nossos estagiários são cobrados e recebem grandes desafios e tarefas da mesma maneira que um profissional extremamente experiente da nossa equipe, justamente para que possam ter a oportunidade de se desenvolverem em um ritmo muito mais acelerado do que em qualquer outro lugar. (Não ache que estamos brincando quando a isso!)
 
-Com exceção da regra sobre horas de trabalho, que possui uma especial para o caso de estágio, todas as demais regras da Simbiose são válidas e também serão aplicadas em caso de estágio. Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20que%20devo%20saber%20antes%20de%20me%20candidatar?) para uma vaga de estágio na Simbiose.
+Com exceção da regra sobre horas de trabalho, que possui uma especial para o caso de estágio, todas as demais regras da Simbiose são válidas e também serão aplicadas em caso de estágio. 
+
+Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20que%20devo%20saber%20antes%20de%20me%20candidatar?) para uma vaga de estágio na Simbiose.
 
 ### Remuneração
 Todas nossas vagas de estágio NÃO são remuneradas e não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
