@@ -26,9 +26,6 @@ Cada participante poderá levantar pontos de discussão pertinentes ao conteúdo
 - Engajar em discussões sobre os pontos levantados durante o encontro
 - Utilizar o conhecimento adquirido para evoluir profissionalmente
 
-**Quem será o responsável pelo grupo?**
-Inicialmente, Matheus Portela
-
 **Qual é o papel do facilitador?**
 
 - Monitorar tempo de início e fim das reuniões
