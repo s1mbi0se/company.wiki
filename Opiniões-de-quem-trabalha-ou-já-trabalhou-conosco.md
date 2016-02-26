@@ -26,6 +26,9 @@ Maurício
 Alfredo
 > A Simbiose tem uma grande diversidade de projetos o que dá oportunidade para se trabalhar em diversas áreas técnicas focado em dados. Há uma grande possibilidade de crescimento pessoal, profissional e técnico, aonde é sempre exigido o melhor de você.
 
+Pablo
+> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
+
 ### Negativas
 
 Alan
