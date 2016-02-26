@@ -1,0 +1,28 @@
+Gostamos muito de trabalhar com pessoas que desejam estagiar conosco por um tempo e, quem sabe, continuar trabalhando conosco após o período de estágio.
+
+De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos estagiários de um forma diferente do que fazemos com as pessoas da nossa equipe que não são estagiários. Isso significa que caso você faça um estágio conosco, não receberá tarefas mais simples e fáceis ou será menos cobrado, simplesmente por ser um estagiário.
+
+Nossos estagiários são cobrados e recebem grandes desafios e tarefas da mesma maneira que um profissional extremamente experiente da nossa equipe, justamente para que possam ter a oportunidade de se desenvolverem em um ritmo muito mais acelerado do que em qualquer outro lugar. (Não ache que estamos brincando quando a isso!)
+
+Com exceção da regra sobre horas de trabalho, que possui uma especial para o caso de estágio, todas as demais regras da Simbiose são válidas e também serão aplicadas em caso de estágio. Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20que%20devo%20saber%20antes%20de%20me%20candidatar?) para uma vaga de estágio na Simbiose.
+
+### Remuneração
+Todas nossas vagas de estágio NÃO são remuneradas e não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
+
+Acreditamos que o conhecimento que irá conquistar na Simbiose valha MUITO mais do que qualquer remuneração inicial e que, em pouco tempo lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração, na Simbiose ou em qualquer empresa.
+
+### Quantidade de horas
+
+* Se você é um estudante de educação especial ou dos anos finais do ensino fundamental, deverá trabalhar quatro horas diárias, totalizando 20 horas semanais;
+
+* Se você é um estudando do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis horas diárias, totalizando 30 horas semanais;
+
+Não se candidate ao processo seletivo se você realmente não consegue destinar 4 ou 6 horas do seu dia, sem que isso afete sua vida pessoa ou seus estudos.
+
+### Inscrição
+
+Caso deseje estagiar conosco, basta seguir os passos descritos na página do link abaixo.
+
+[Como me candidatar] (Como%20me%20candidatar)
+
+Boa sorte!
