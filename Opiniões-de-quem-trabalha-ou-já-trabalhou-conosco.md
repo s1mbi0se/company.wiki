@@ -20,6 +20,9 @@ Rafael
 Rafael Francischini
 > A Simbiose é muito diferente das maiorias das empresas tradicionais de tecnologia, aqui você é preparado para ser um desenvolvedor/empreendedor. Trabalhamos apenas com as tecnologias mais inovadoras do mercado, utilizadas por grandes empresas no mundo e para isso acontecer somos incentivados constantemente a sempre estudar coisas novas. Aprendi muito na Simbiose e continuo aprendendo a cada dia, principalmente a melhorar habilidades como disciplina e organização. Aqui você vai aprender a pensar como DONO !
 
+Maurício
+> A diversidade dos projetos e a intensidade nas horas de trabalho acelera ainda mais no crescimento profissional. Aliado a isso, a Simbiose possui um método de trabalho diferenciado onde você mesmo faz o seu horário, otimizando conforme sua preferência e perfil, permitindo espaços generosos para aprender coisas novas.
+
 ### Negativas
 
 Alan
@@ -36,6 +39,9 @@ Rafael
 
 Rafael Francischini
 > Se você não está preparado para assumir uma responsabilidade de "DONO" e lidar com bastante pressão, com certeza aqui não é o seu lugar. Somos cobrados diariamente, mesmo após realizar coisas excepcionais. Na Simbiose não existe aquele comodismo de empresas tradicionais, por que somos empreendedores e não apenas desenvolvedores.
+
+Maurício
+> O fato de a maioria dos projetos ainda não terem sido lançados pode passar uma impressão de trabalhar e não ver o resultado, o que exige do profissional alta capacidade de viasualização de todo o cenário em que se está inserido e entender o fluxo de como as coisas devem funcionar.
 
 ## Já trabalharam conosco
 
