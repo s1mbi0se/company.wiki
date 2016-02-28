@@ -22,7 +22,7 @@
 - Quem vive de passado é museu. Aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores, não aceite alguém que seja apenas "bom";  
 - Valorize e premie frequentemente os melhores;  
-- Tire da empresa, o quanto antes, qualquer pessoa que não tenha TODOS esses valores;  
+- Tire da empresa, o quanto antes, qualquer pessoa que não tenha algum desses valores;  
 
 
 ***
