@@ -21,4 +21,6 @@ Caso a pessoa deseje participar dessa iniciativa, ela de antemão declara estar 
 
 Caso tenha interesse em participar dessa iniciativa, basta preencher o formulário abaixo e aguardar pelo retorno da diretoria da Simbiose: 
 
-[Formulário para Inscrição na Iniciativa Esqueceu, dançou] ()
+[Formulário para Inscrição na Iniciativa Esqueceu, dançou] (https://docs.google.com/a/simbioseventures.com/forms/d/17_pUcU3DCN10lHzaQ_Xy82GgXwme6Ym3DF7lhSNHXY4/viewform?usp=send_form)
+
+[Lista de Participantes na Iniciativa Esqueceu, dançou] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1fxftI6o-nIR6DDaJKha5Ch2j6rvQOsJHsLx1-hhpm4s/edit?usp=sharing)
