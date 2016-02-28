@@ -14,4 +14,6 @@ Pra cada sugestão realizada, após ser analisada pela diretoria da Simbiose, se
 
 Caso tenha alguma sugestão que possa resultar na redução de custos, aumento de faturamento ou em mudanças na equipe que possam gerar maior produtividade, basta preencher o formulário abaixo e aguardar pelo retorno da diretoria da Simbiose:
 
-[Formulário para Cadastro de Sugestões de Dono] ()
+[Formulário para Cadastro de Sugestões de Dono] (https://docs.google.com/a/simbioseventures.com/forms/d/1NvGhrcnIWYR-IfSVZxGTu0jCHwpdTuEasHmENFr_TU8/viewform?usp=send_form)
+
+[Lista das Sugestões Enviadas (Aprovadas ou Rejeitadas] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/14aL_Sqt4wSvyfhRwI2Kvddgs2J0YrE_KswyBEcrHBH4/edit?usp=sharing)
