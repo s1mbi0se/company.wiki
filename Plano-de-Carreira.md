@@ -7,7 +7,8 @@ Ainda assim, enquanto cada pessoa da nossa equipe aprende, evolui e se prepara p
 ## O plano de carreira
 
 O plano de carreira da Simbiose é público e pode ser acessado através do link abaixo:  
-[Plano de Carreira Simbiose Ventures] ()
+
+[Plano de Carreira Simbiose Ventures] (https://github.com/s1mbi0se/company/blob/master/plano_de_carreira/Plano%20Carreira%20Simbiose%20Oficial.xlsx)
 
 O plano de carreira funciona com base na avaliação e classificação de cada pessoa da equipe de acordo com suas competências/habilidades divididas em dois grandes grupos, sendo um grupo técnico e outro geral.  
 
