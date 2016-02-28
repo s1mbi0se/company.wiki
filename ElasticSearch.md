@@ -8,22 +8,22 @@ Conheça mais sobre como o ElasticSearch funciona e quais suas vantagens acessan
 [https://www.elastic.co/products/elasticsearch] (https://www.elastic.co/products/elasticsearch)
 
 ### Documentação:
-- Introdução:
+- Introdução:  
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/intro.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/intro.html)
 
-- Indexando:
+- Indexando:  
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/index-doc.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/index-doc.html)
 
 - Buscando:
-  - Simples:
+  - Simples:  
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/_retrieving_multiple_documents.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/_retrieving_multiple_documents.html)
-  - Avançado:
+  - Avançado:  
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/structured-search.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/structured-search.html)
 
-- Aggregation:
+- Aggregation:  
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/aggregations.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/aggregations.html)
 
-### Treinamento:
+### Treinamento:  
 Quer aprender sobre o conceito de indexação e busca de dados, leia o livro inteiro começando pelo link abaixo:
 
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/_preface.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/_preface.html)
