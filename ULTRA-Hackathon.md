@@ -55,10 +55,10 @@ No dia seguinte, sexta-feira da terceira semana de Dezembro, cada startup (grupo
 
 Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos as pessoas que estão participando do ULTRA Hackathon:
 
-[Participantes do ULTRA Hackathon] ()
+[Participantes do ULTRA Hackathon] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1hDW5OPsGA7bPFOLS8A-7VlYcQ9C9s-Gx-c3TrX5CB5g/edit?usp=sharing)
 
 ## Participação/Inscrição:
 
 Caso deseje participar do ULTRA Hackathon, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
 
-[Formulário de Inscrição do ULTRA Hackathon] ()
+[Formulário de Inscrição do ULTRA Hackathon] (https://docs.google.com/a/simbioseventures.com/forms/d/1-X5iTuNaK_MS6lhK4SeR2wSJ7jhEmJrHPO24Ua2F-Ys/viewform?usp=send_form)
