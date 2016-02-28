@@ -13,7 +13,7 @@ Antes de você se inscrever em nosso processo de seleção pedimos que você est
 2) Assista ao vídeo do Sr. Larry Smith sobre por que as pessoas fracassam em suas carreiras:  
 [Why you will fail to have a great career | Larry Smith | TEDxUW] (https://www.youtube.com/watch?v=iKHTawgyKWQ)
 
-3) Assista o filme Whiplash (Em busca da perfeição), pois ele reflete muito sobre a disciplina que seguimos na Simbiose:  
+3) Assista ao filme Whiplash (Em busca da perfeição), pois ele reflete muito sobre a disciplina que seguimos na Simbiose:  
 [Whiplash (Em busca da perfeição)] (http://www.imdb.com/title/tt2582802/)
 
 Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exceção da forma dura e ortodoxa de liderança adotada pelo professor Terence Fletcher no filme Whiplash (que nós também não apoiamos), repense se a Simbiose é o local ideal para você.   
