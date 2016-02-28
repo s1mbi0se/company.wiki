@@ -75,7 +75,7 @@
   - [Linguagens] (Linguagens Utilizadas)
   - Armazenamento de Dados
     - SQL/Relacional
-      - [MysQL]
+      - [MysQL] (MysQL)
     - NoSQL
       - [Aerospike] (Aerospike)
       - [ElasticSearch] (ElasticSearch)
