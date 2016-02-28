@@ -26,11 +26,12 @@ Ao final de cada ano, a Simbiose verificará o saldo final das pessoas que criar
 ## Workshops Aprovados Disponíveis:  
 Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos os workshops já realizados, assim como os disponíveis atualmente:
 
-[Lista de Workshops Simbiose] ()
+[Lista de Workshops Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1lokAvYAMml342ABz-D8l6mTl95-e64trDfqignakGoA/edit?usp=sharing)
 
+[Formulário de Inscrição em um Workshop] (https://docs.google.com/a/simbioseventures.com/forms/d/1c-nJUAxQk-TQhrFTKji6nQeAsbMPStGp32OPK8iKnhk/viewform?usp=send_form)
 
 ## Procedimento para organizar um workshop:  
 
 Caso deseje organizar um workshop, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
 
-[Organização de um Novo Workshop] ()
+[Formulário para Organização de um Novo Workshop] (https://docs.google.com/a/simbioseventures.com/forms/d/1J-BoKFat9LvRc-izq4e1TwKNi2Sk9I7a-pmYaGd0O6U/viewform?usp=send_form)
