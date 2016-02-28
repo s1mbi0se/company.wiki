@@ -41,13 +41,13 @@ Toda segunda quarta-feira do mês, de 17h a 17h30 (horário de Brasília).
 
 Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos as pessoas que estão participando do Clube de Leitura da Simbiose, bem como o livro que está sendo lido atualmente:
 
-[Participantes do Clube de Leitura da Simbiose] ()
+[Participantes do Clube de Leitura da Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1MhyTKgonUo6lS1Wpgctkyyi1jmrlhdCS6GxI_nE33fk/edit?usp=sharing)
 
 ## Participação/Inscrição:
 
 Caso deseje participar do Clube de Leitura da Simbiose, basta preencher o formulário abaixo e aparecer no dia e horário marcado para a reunião do grupo:
 
-[Formulário de Inscrição no Clube de Leitura da Simbiose] ()
+[Formulário de Inscrição no Clube de Leitura da Simbiose] (https://docs.google.com/a/simbioseventures.com/forms/d/1Mibi1uRLK2TOhoSWDaKksjYNPjkNOuiRN10RBW61cfU/viewform?usp=send_form)
 
 ## Referências
 
