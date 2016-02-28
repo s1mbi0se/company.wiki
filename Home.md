@@ -72,23 +72,32 @@
 
 
 ## Tecnologias e Conceitos Utilizados (Público)
-  - Linguagens
+  - [Linguagens] (Linguagens Utilizadas)
   - Armazenamento de Dados
-    - SQL-like
-      - MysQL
+    - SQL/Relacional
+      - [MysQL]
     - NoSQL
-      - Aerospike
-      - Cassandra  
-  - Processamento de Dados
-  - Information Retrieval
-  - Machine Learning
-  - Conceitos
+      - [Aerospike] (Aerospike)
+      - [ElasticSearch] (ElasticSearch)
+  - [Processamento de Dados] (Processamento de Dados)
+  - [Information Retrieval] (Information Retrieval)
+  - [Machine Learning] (Machine Learning)
+  - [Container e Orquestração] (Container e Orquestração)
+  - [Linux] (Linux)
 
 
 ## Ferramentas Utilizadas no Dia a Dia (Público)
   - Comunicação
+    - [Voz e texto - Discord] (https://discordapp.com/)
+    - [Compartilhamento de Tela - Screenleap] (http://www.screenleap.com/)
   - Desenvolvimento
-
+    - [PyCharm] (https://www.jetbrains.com/pycharm/)
+    - [Eclipse] (https://eclipse.org/)
+    - [Sublime] (https://www.sublimetext.com/)
+  - Acesso Remoto
+  - Acesso a Banco
+    - [MySQL Workbench] (https://www.mysql.com/products/workbench/)
+    - [Sequelpro (Mac)] (http://www.sequelpro.com/)
 
 ## Leituras e Cursos Recomendados (Público)
   - Empreendedorismo, Gestão e Produtos:
