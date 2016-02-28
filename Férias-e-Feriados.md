@@ -21,4 +21,4 @@ Conforme estabelece a lei, a cada 12 meses de trabalho as pessoas possuem 30 dia
 
 As férias deverão ser previamente agendadas e acordadas com a diretoria da Simbiose, com antecedência mínima de 60 dias.
 
-Para iniciar o processo de agendamento de férias, por favor, siga o [Procedimento de Solicitações para o RH] ().
+Para iniciar o processo de agendamento de férias, por favor, siga o [procedimento de solicitações para o RH] (Procedimento%20para%20Solicitações%20ao%20RH).
