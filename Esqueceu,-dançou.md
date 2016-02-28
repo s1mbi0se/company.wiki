@@ -8,7 +8,7 @@ Sempre que a gestão da Simbiose passar uma tarefa ou transferir algum conhecime
 
 Caso a pessoa tenha se inscrito nessa iniciativa e não deseje realizar o vídeo, a mesma será desclassificada e excluída da iniciativa.   
 
-A(s) pessoa(s) que não tiver(em) feito nenhum vídeo ao longo do ano ou a(s) com menor quantidade de vídeos, consequentemente é/são a(s) mais organizada(s) e recebe(m) um bônus de R$ 500,00.
+A(s) Top 5 pessoa(s) que não tiver(em) feito nenhum vídeo ao longo do ano ou a(s) com menor quantidade de vídeos, consequentemente é/são a(s) mais organizada(s) e recebe(m) um bônus de R$ 500,00 cada.
 
 Todos os vídeos criados e compartilhados com os membros da equipe devem ser visualizados e compartilhados apenas dentro da empresa.  
 
