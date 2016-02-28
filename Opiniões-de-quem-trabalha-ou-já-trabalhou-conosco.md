@@ -1,6 +1,8 @@
 A Simbiose está longe de ser uma empresa perfeita e justamente por isso acreditamos que transparência seja a base para início de qualquer tipo de novo relacionamento.
 
-Diante disso, apresentamos abaixo opiniões positivas e negativas de diversas pessoas que trabalham ou já trabalharam conosco.
+Diante disso, apresentamos abaixo opiniões positivas e "negativas" (pontos de atenção) de diversas pessoas que trabalham ou já trabalharam conosco.
+
+Nosso objetivo é sempre melhorar e resolver qualquer questão que possa resultar em uma opinião "negativa" sobre a Simbiose, mas algumas coisas são simplesmente impossíveis de serem resolvidas (ou realmente não pretendemos resolver), pois fazem parte da [nossa cultura] (nossa cultura) e forma de trabalho.
 
 ## Atualmente trabalham conosco
 ### Positivas
@@ -14,10 +16,10 @@ Matheus
 Juarez
 > "O trabalho é desafiante e desenvolve-se tecnologia própria. A equipe é muito boa, aprende-se muito com os colegas de trabalho. Investe-se muito em aprimoramento: cursos e desafios oferecidos constantemente. Horário flexível."
 
-Rafael
+Rafael T.
 > A Simbiose te motiva a se desenvolver tanto profissionalmente quanto pessoalmente. A empresa se importa com o rumo que você vai tomar, não só com seus projetos e prazos. Gosto muito de trabalhar com essa equipe, todas as pessoas na Simbiose além de bons profissionais, são bons amigos.
 
-Rafael Francischini
+Rafael F.
 > A Simbiose é muito diferente das maiorias das empresas tradicionais de tecnologia, aqui você é preparado para ser um desenvolvedor/empreendedor. Trabalhamos apenas com as tecnologias mais inovadoras do mercado, utilizadas por grandes empresas no mundo e para isso acontecer somos incentivados constantemente a sempre estudar coisas novas. Aprendi muito na Simbiose e continuo aprendendo a cada dia, principalmente a melhorar habilidades como disciplina e organização. Aqui você vai aprender a pensar como DONO !
 
 Maurício
@@ -29,7 +31,7 @@ Alfredo
 Pablo
 > Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
 
-### Negativas
+### Negativas (pontos de atenção)
 
 Alan
 >  Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média:   todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável  pelo seu próprio sucesso ou fracasso. 
@@ -40,10 +42,10 @@ Matheus
 Juarez
 > "Trabalho pesado, sempre tem muita coisa para fazer. Você pensa: vou ralar para terminar essa entrega super importante sem a qual a gente não sai do lugar e logo em seguida pega outra ideia super importante sem a qual a gente não sai do lugar. Isso é até interessante de certa forma, mas cria uma pressão de trabalhar além do expediente frequentemente"
 
-Rafael
-> A Simbiose é pior que um exército, temos que ter o máximo de disciplina e organização! Todos temos tarefas importantes e por isso sofremos uma pressão muito grande. Tenha noção de que a empresa precisa andar e que todos nela tem que andar no mesmo rítmo, aqui não tem moleza, você VAI ser cobrado, e muito!
+Rafael T.
+> A Simbiose é pior que um exército, temos que ter o máximo de disciplina e organização! Todos temos tarefas importantes e por isso sofremos uma pressão muito grande. Tenha noção de que a empresa precisa andar e que todos nela tem que andar no mesmo ritmo, aqui não tem moleza, você VAI ser cobrado, e muito!
 
-Rafael Francischini
+Rafael F.
 > Se você não está preparado para assumir uma responsabilidade de "DONO" e lidar com bastante pressão, com certeza aqui não é o seu lugar. Somos cobrados diariamente, mesmo após realizar coisas excepcionais. Na Simbiose não existe aquele comodismo de empresas tradicionais, por que somos empreendedores e não apenas desenvolvedores.
 
 Maurício
@@ -68,8 +70,7 @@ PrimeiroNome
 PrimeiroNome
 > "aqui vai a opinião..."
 
-### Negativas
-
+### Negativas (pontos de atenção)
 
 PrimeiroNome
 > "aqui vai a opinião..."
