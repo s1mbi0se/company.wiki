@@ -2,7 +2,7 @@ A Simbiose está longe de ser uma empresa perfeita e justamente por isso acredit
 
 Diante disso, apresentamos abaixo opiniões positivas e "negativas" (pontos de atenção) de diversas pessoas que trabalham ou já trabalharam conosco.
 
-Nosso objetivo é sempre melhorar e resolver qualquer questão que possa resultar em uma opinião "negativa" sobre a Simbiose, mas algumas coisas são simplesmente impossíveis de serem resolvidas (ou realmente não pretendemos resolver), pois fazem parte da [nossa cultura] (nossa cultura) e forma de trabalho.
+É importante deixar claro que nosso objetivo é sempre melhorar e resolver qualquer questão que possa resultar em uma opinião "negativa" sobre a Simbiose, mas algumas coisas são simplesmente impossíveis de serem resolvidas (ou realmente não pretendemos resolver), pois fazem parte da [nossa cultura] (nossa cultura) e forma de trabalho.
 
 ## Atualmente trabalham conosco
 ### Positivas
