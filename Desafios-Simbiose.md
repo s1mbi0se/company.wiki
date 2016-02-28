@@ -15,10 +15,10 @@ Importante citar que essa regra só vale nos casos onde o participante pede demi
 
 Através do link abaixo, disponível apenas para pessoas da Simbiose, é possível visualizar todos os desafios já realizados, assim como os desafios disponíveis:
 
-[Desafios Simbiose] ()
+[Lista de Desafios Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1qFqCVYG-fGCyAcjYOU0hlPfcxVAwMHOfZgSwBhVexn0/edit?usp=sharing)
 
 ## Participação/Inscrição:
 
 Caso deseje se inscrever em algum desafio disponível, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
 
-[Formulário de Inscrição para Desafios Simbiose] ()
+[Formulário de Inscrição para Desafios Simbiose] (https://docs.google.com/a/simbioseventures.com/forms/d/1LjZpdMwAR4jq5kwa46XBd_4ktBQ1m5-LopCPEf3WOVM/viewform)
