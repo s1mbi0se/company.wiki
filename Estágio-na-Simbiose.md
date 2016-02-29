@@ -18,7 +18,7 @@ Acreditamos que o conhecimento que irá conquistar na Simbiose tenha MUITO mais 
 
 * Se você é um estudante de educação especial ou dos anos finais do ensino fundamental, deverá trabalhar quatro horas diárias, totalizando 20 horas semanais;
 
-* Se você é um estudando do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis horas diárias, totalizando 30 horas semanais;
+* Se você é um estudante do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis horas diárias, totalizando 30 horas semanais;
 
 Só se candidate ao processo seletivo se você realmente consegue destinar 4 ou 6 horas do seu dia, todos os dias da semana, sem que isso afete sua vida pessoa ou seus estudos.
 
