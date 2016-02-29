@@ -1,11 +1,11 @@
 Gostamos muito de trabalhar com pessoas que desejam estagiar conosco por um tempo e, quem sabe, continuar trabalhando conosco após o período de estágio.
 
-De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos estagiários de um forma diferente do que fazemos com as pessoas da nossa equipe. Isso significa que caso você faça um estágio conosco, não receberá tarefas mais simples e fáceis ou será menos cobrado, simplesmente por ser um estagiário.
+De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos estagiários de uma forma diferente do que fazemos com as pessoas da nossa equipe. Isso significa que caso você faça um estágio conosco, não receberá tarefas mais simples e fáceis ou será menos cobrado, simplesmente por ser um estagiário.
 
 Nossos estagiários também devem seguir a [nossa cultura] (nossa cultura) e são cobrados fortemente, além de receberem grandes desafios técnicos, da mesma maneira que um profissional extremamente experiente da nossa equipe. 
-Isso acontece justamente para que possam se desenvolver em um ritmo muito mais acelerado do que em qualquer outro lugar. (Não ache que estamos brincando quando a isso!)
+Isso acontece justamente para que possam se desenvolver em um ritmo muito mais acelerado do que em qualquer outro lugar. (Não ache que estamos brincando quanto a isso!)
 
-Com exceção da regra sobre horas de trabalho, que possui uma especial para o caso de estágio, todas as demais regras da Simbiose são válidas e também serão aplicadas em caso de estágio. 
+Com exceção da regra sobre horas de trabalho, que possui uma regra especial para o caso de estágio, todas as demais regras da Simbiose são válidas e também serão aplicadas em caso de estágio. 
 
 Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20que%20devo%20saber%20antes%20de%20me%20candidatar?) para uma vaga de estágio na Simbiose.
 
