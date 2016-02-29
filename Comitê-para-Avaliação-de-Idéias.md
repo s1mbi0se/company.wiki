@@ -22,7 +22,7 @@ Cada idéia terá, no máximo, até 30 minutos para ser apresentada, devendo exp
 Use [esse formulário](https://docs.google.com/a/simbioseventures.com/forms/d/1Iw7cv25F6JG5DPosTbaQUII0cojluqFKrfluImU_d2o/viewform) para cadastrar sua ideia e então o responsável pelo comitê agendará a sua apresentação.
 
 ### Data e horário das apresentações
-A apresentações acontecerão quinzenalmente, nas sextas-feiras das 14:00 às 15:00.
+Veja na página [Reuniões Oficiais e Horários](https://github.com/s1mbi0se/company/wiki/Reuni%C3%B5es-Oficiais-e-Hor%C3%A1rios)
 
 ## Leituras recomendadas:
 - How To Create An Early-Stage Pitch Deck For Investors - http://techcrunch.com/2012/01/07/pitchdeck/
