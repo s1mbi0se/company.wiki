@@ -18,6 +18,9 @@ Para a reunião do comitê, o(s) criador(es) da idéia deve(m) apresentá-la uti
 
 Cada idéia terá, no máximo, até 30 minutos para ser apresentada, devendo expor pelo menos todos os itens acima solicitados (na sequência apresentada) e outros específicos que possam fazer sentido para a idéia.
 
+### Cadastro de ideias
+Use [esse formulário](https://docs.google.com/a/simbioseventures.com/forms/d/1Iw7cv25F6JG5DPosTbaQUII0cojluqFKrfluImU_d2o/viewform) para cadastrar sua ideia e então o responsável pelo comitê agendará a sua apresentação.
+
 ## Leituras recomendadas:
 - How To Create An Early-Stage Pitch Deck For Investors - http://techcrunch.com/2012/01/07/pitchdeck/
 - Your Startup's Pitch Needs Only These 10 Slides - http://www.inc.com/larry-kim/your-startup-s-pitch-only-needs-these-10-slides.html
