@@ -7,4 +7,4 @@ Caso tenha interesse em trabalhar conosco, por favor, pedimos que acesse essa p�
 
 Nós SEMPRE respondemos todos as pessoas que desejam trabalhar conosco.
 
-Desculpe, nós não avaliamos nenhum currículo ou mensagem enviada para nós via email ou qualquer outro meio que não seja através dos procedimentos informados.
+Desculpe, mas nós não avaliamos nenhum currículo ou mensagem enviada para nós, via email ou qualquer outro meio, que não seja através dos procedimentos informados.
