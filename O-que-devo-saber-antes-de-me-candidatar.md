@@ -1,16 +1,16 @@
-Obrigado por considerar trabalhar conosco e contribuir para realização do [nosso sonho] (nosso sonho).
+Obrigado por considerar trabalhar conosco e contribuir para a realização do [nosso sonho] (nosso sonho).
 
 Trabalhar na Simbiose não é nada convencional, visto que temos uma [cultura] (nossa cultura) e [valores] (nossos valores) muito fortes e únicos, que realmente levamos "ao pé da letra".
 
 Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que você deve saber antes de considerar participar do processo de seleção.
 
 ### Materiais de estudo
-Antes de você se inscrever em nosso processo de seleção pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
+Antes de você se inscrever em nosso processo de seleção, pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
 
 1) Assista ao vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev, pois ele reflete muito sobre a visão e filosofia de seleção de pessoas que seguimos na Simbiose.  
 [Carlos Brito em Stanford - Hire the Right People] (https://www.youtube.com/watch?v=OSnWnqq23JU)
 
-2) Assista ao vídeo do Sr. Larry Smith sobre por que as pessoas fracassam em suas carreiras:  
+2) Assista ao vídeo do Sr. Larry Smith sobre porque as pessoas fracassam em suas carreiras:  
 [Why you will fail to have a great career | Larry Smith | TEDxUW] (https://www.youtube.com/watch?v=iKHTawgyKWQ)
 
 3) Assista ao filme Whiplash (Em busca da perfeição), pois ele reflete muito sobre a disciplina que seguimos na Simbiose:  
@@ -25,7 +25,7 @@ Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exc
 
 3) Leia com atenção e cuidado [nossa cultura] (nossa cultura) e realmente leve "ao pé da letra" o que está escrito ali, pois será exatamente isso que você encontrará se decidir trabalhar conosco;  
 
-4) Faça uma autocrítica sincera se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que é esperado que você pense e aja como Dono na Simbiose, até criar sua própria startup.  
+4) Faça uma autocrítica sincera se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que o esperado que você pense e aja como Dono na Simbiose, até criar sua própria startup.  
 
 Se após ler todo esse material você estiver 100% certo de que a Simbiose é para você, siga em frente. Mas se tiver sequer 1% de dúvida, não perca seu tempo.  
 
@@ -42,7 +42,7 @@ Após ler tudo sobre nosso sonho, valores e cultura, sugerimos que leia sobre ca
 Atente-se principalmente ao fato de que TODAS as pessoas que entram na empresa [começam recebendo a remuneração equivalente a primeira faixa do nosso plano de carreira] (https://github.com/s1mbi0se/company/wiki/Plano%20de%20Carreira#funcionamento-do-plano-de-carreira) (por volta de R$ 1.300,00), independente se você atualmente recebe muito mais que isso.  
 Portanto, caso sua expectativa de remuneração inicial seja superior ao valor da primeira faixa do plano de carreira, não perca tempo se candidatando, pois essa questão/valor não é "negociável".
 
-De qualquer maneira, vale ressaltar que essa remuneração inicial é válida apenas para os primeiros 6 meses, considerando que você terá a oportunidade de demonstrar sua capacidade nesse curto período e crescerá para outras fixas do plano de carreira após a primeira revisão.  
+De qualquer maneira, vale ressaltar que essa remuneração inicial é válida apenas para os primeiros 6 meses, considerando que você terá a oportunidade de demonstrar sua capacidade nesse curto período e poderá crescer para outras faixas do plano de carreira, após a primeira revisão.  
 
 ### Qual perfil buscamos (ou não)
 Veja [o que (e quem) nós buscamos (ou não)] (O-que-(e-quem)-nós-buscamos-(ou-não)) para cada área da empresa.
