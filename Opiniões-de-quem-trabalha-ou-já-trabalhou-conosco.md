@@ -58,25 +58,8 @@ Pablo
 
 ### Positivas
 
-PrimeiroNome
-> "aqui vai a opinião..."
-
-PrimeiroNome
-> "aqui vai a opinião..."
-
-PrimeiroNome
-> "aqui vai a opinião..."
-
-PrimeiroNome
-> "aqui vai a opinião..."
+Em breve...
 
 ### Negativas (pontos de atenção)
 
-PrimeiroNome
-> "aqui vai a opinião..."
-
-PrimeiroNome
-> "aqui vai a opinião..."
-
-PrimeiroNome
-> "aqui vai a opinião..."
+Em breve...
