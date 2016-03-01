@@ -14,4 +14,4 @@ Diante disso, alguns dos projetos/produtos que criamos consistem em:
 
 Não existem projetos/produtos na Simbiose que sejam completamente isolados, isso é, que não se beneficiem ou contribuam de alguma maneira com outro(s) projeto(s).
 
-Como as possibilidades de empreendedorismo utilizando dados/informações são imensas, acreditamos que esse ambiente/ecossistema simbiótico seja propício para criação de novos produtos e serviços por nossa equipe (empreendedores). 
+Como as possibilidades de empreendedorismo utilizando dados/informações são imensas, acreditamos que esse ambiente/ecossistema simbiótico seja propício para a criação de novos produtos e serviços por nossa equipe (empreendedores). 
