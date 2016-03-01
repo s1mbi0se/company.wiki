@@ -11,18 +11,18 @@ Semanalmente revisamos todas as novas inscrições e avisamos as pessoas que pas
 
 ### 3) Teste prático de habilidades/competências específicas (técnicas)
 Prazo: em até 10 dias após analisarmos suas respostas;  
-Lhe enviaremos um teste prático visando avaliar suas habilidades/competências técnicas, relacionadas ao seu dia a dia de trabalho.  
+Nós lhe enviaremos um teste prático, visando avaliar suas habilidades/competências técnicas, relacionadas ao seu dia a dia de trabalho.  
 Exemplo: se você for um desenvolvedor, lhe enviaremos um teste prático de desenvolvimento.  
 
 **Importante:** apesar de realizarmos um teste que visa avaliar suas habilidades/competências técnicas, para nós é muito mais importante o perfil, características e comportamentos das pessoas do que o nível de conhecimento técnico. 
 
 ### 4) Bate-papo informal
 Prazo: agendado em até 10 dias após recebemos o resultado do teste;  
-Após receber o resultado do seu teste, agendaremos um bate-papo virtual informal (usando Skype ou Hangout), para que possamos nos conhecer melhor.
+Após receber o resultado do seu teste, agendaremos um bate-papo virtual informal (usando Skype ou Hangout), geralmente realizado com a área de RH, para que possamos nos conhecer melhor.
 
 ### 5) Bate-papo com CEO
 Prazo: agendado em até 10 dias após o primeiro bate-papo;
-Por fim, agendaremos uma conversa entre você e nosso CEO, para que possam decidir em conjunto se a Simbiose é a empresa mais adequado para você.
+Por fim, agendaremos uma conversa entre você e nosso CEO, para que possam decidir em conjunto, se a Simbiose é a empresa mais adequado para você.
 
 ### 6) Contratação
 Prazo: resposta em até 5 dias após a conversa com o CEO;  
