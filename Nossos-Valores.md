@@ -1,13 +1,13 @@
 
 ## Valores imutáveis da nossa constituição
 
-- Quem manda na empresa são nossos clientes/usuários;  
-- Um serviço ou produto "muito bom" não é suficiente para nossos clientes/usuários;
+- Quem manda na empresa são nossos clientes/ usuários;  
+- Um serviço ou produto "muito bom" não é suficiente para nossos clientes/ usuários;
 - [Pense e aja como dono, não como um funcionário] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário);  
 - Faça o bem, sempre;
 - Diga a verdade, sempre, doa a quem doer; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
 - Seja discreto e humilde, jamais ostente;  
-- Tenha verdadeira paixão por o que faz, ou vá em busca de sua paixão;  
+- Tenha verdadeira paixão pelo que faz, ou vá em busca de sua paixão;  
 - "Se deseja chegar onde 99% das pessoas não chegam, precisa fazer algo que 99% das pessoas não fazem"
   - Tenha resiliência e disciplina;  (não existe fraco ou preguiçoso bem sucedido)
   - Trabalhe duro e estude muito;  (não existe medíocre bem sucedido)
@@ -16,10 +16,10 @@
   - Sonhe grande e não tenha medo do fracasso;  
 - Seja rápido e tenha senso de urgência;  
 - Trabalhe sempre sob pressão (você só descobre seus novos limites após superar os anteriores);  
-- Jamais vá dormir com com uma pergunta não respondida ou algo engasgado na garganta;  
-- Se inspire na criatividade e alegria de um Brasileiro e o todo o restante (organização, disciplina, etc..) de um Alemão;  
+- Jamais vá dormir com uma pergunta não respondida ou algo engasgado na garganta;  
+- Se inspire na criatividade e alegria de um brasileiro e todo o restante (organização, disciplina, etc..) de um alemão;  
 - Sempre pense em como cortar custos e gastos;  
-- Quem vive de passado é museu. Aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
+- "Quem vive de passado é museu". Aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores, não aceite alguém que seja apenas "bom";  
 - Valorize e premie frequentemente os melhores;  
 - Tire da empresa, o quanto antes, qualquer pessoa que não tenha algum desses valores;  
