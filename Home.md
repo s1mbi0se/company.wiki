@@ -68,7 +68,7 @@
     - [Avaliações de Desempenho] (Avaliações de Desempenho)
     - [Procedimento para entrada de uma nova pessoa na equipe] (Procedimento para entrada de uma nova pessoa)
     - [Procedimento para saída de uma pessoa da equipe] (Procedimento para saída de uma pessoa)
-    - [Procedimento para Solicitações ao RH] (Procedimento para Solicitações ao RH)
+    - [Procedimento para Solicitações o RH] (Procedimento para Solicitações o RH)
 
 
 ## Tecnologias e Conceitos Utilizados (Público)
