@@ -24,6 +24,6 @@ Conheça mais sobre como o ElasticSearch funciona e quais suas vantagens acessan
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/aggregations.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/aggregations.html)
 
 ### Treinamento:  
-Quer aprender sobre o conceito de indexação e busca de dados, leia o livro inteiro começando pelo link abaixo:
+Se quiser aprender sobre o conceito de indexação e busca de dados, leia o livro inteiro, começando pelo link abaixo:
 
 [https://www.elastic.co/guide/en/elasticsearch/guide/current/_preface.html] (https://www.elastic.co/guide/en/elasticsearch/guide/current/_preface.html)
