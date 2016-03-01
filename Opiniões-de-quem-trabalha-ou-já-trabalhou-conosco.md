@@ -1,4 +1,4 @@
-A Simbiose está longe de ser uma empresa perfeita e justamente por isso acreditamos que transparência seja a base para início de qualquer tipo de novo relacionamento.
+A Simbiose está longe de ser uma empresa perfeita e justamente por isso, acreditamos que transparência seja a base para o início de qualquer tipo de novo relacionamento.
 
 Diante disso, apresentamos abaixo opiniões positivas e "negativas" (pontos de atenção) de diversas pessoas que trabalham ou já trabalharam conosco.
 
