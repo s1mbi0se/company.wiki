@@ -6,7 +6,7 @@ O plano da Simbiose sempre foi muito arrojado, muito mais difícil e complexo qu
 
 Queríamos realmente criar tecnologia, não apenas usá-las, como fazem 99% das empresas brasileiras.  
 
-Acreditávamos, desde o início, na criação de um ecossistema simbiótico de tecnologia e dados, daí vem o nome [Simbiose Ventures] (https://github.com/s1mbi0se/company/wiki/Por-que-Simbiose%3F).
+Acreditávamos, desde o início, na criação de um ecossistema simbiótico de tecnologia e dados. (em decorrência disso veio o nome [Simbiose Ventures] )(https://github.com/s1mbi0se/company/wiki/Por-que-Simbiose%3F).
 
 O fato é que, em 2012 (e sinceramente até hoje, 13 de Fevereiro de 2016), não tivemos a oportunidade de conhecer investidores brasileiros com verdadeira competência e know-how para investimento em empresas que realmente queiram criar tecnologia e não simplesmente copiar algo que já existe "lá fora", os chamados "copycat".
 
@@ -26,15 +26,15 @@ Como definitivamente NÃO era esperado, em Dezembro de 2013 tivemos todas as pro
 
 Ao invés de simplesmente desistir do sonho, dobramos nosso investimento e contratamos ainda mais pessoas para nos ajudar a reconstruir DO ZERO tudo o que havíamos feito durante 1 ano inteiro.
 
-Por incrível que pareça, pensamos: ainda bem que não havíamos conseguido investidores brasileiros para o nosso sonho, pois quando se cria uma NOVA tecnologia, algo que nunca foi feito antes por ninguém, as vezes infelizmente não é possível prever prazos e os resultados e, até hoje, não conhecemos investidores brasileiros preparados para lidar com esse tipo de desafio / situação.
+Por incrível que pareça, pensamos: "ainda bem que não havíamos conseguido investidores brasileiros para o nosso sonho, pois quando se cria uma NOVA tecnologia, algo que nunca foi feito antes por ninguém, as vezes, infelizmente não é possível prever prazos e resultados". E, até hoje, não conhecemos investidores brasileiros preparados para lidar com esse tipo de desafio/ situação.
 
 ### Julho de 2014
 
-Após aumentar a equipe e reconstruir toda a plataforma DO ZERO, em Julho de  2014 finalizamos a nova e refeita plataforma e colocamos pra rodar!
+Após aumentar a equipe e reconstruir toda a plataforma DO ZERO, em julho de 2014 finalizamos a nova e refeita plataforma e colocamos pra rodar!
 
-Agora sim! A nova plataforma não apenas suportava centenas de bilhões de registros processados, como nos custava apenas alguns Dólares para processar centenas de milhões de dados.
+Agora sim! A nova plataforma não apenas suportava centenas de bilhões de registros processados, como nos custava apenas alguns dólares para processar centenas de milhões de dados.
 
-Finalmente, após quase 2 anos de puro investimento e NENHUMA receita, tínhamos algo MUITO valioso e poderoso em nossas mãos, que nos daria a sustentação para tados nossas idéias e projetos futuros.
+Finalmente, após quase 2 anos de puro investimento e NENHUMA receita, tínhamos algo MUITO valioso e poderoso em nossas mãos, que nos daria sustentação para todas as nossas ideias e projetos futuros.
 
 A partir daí, nossa história finalmente começa a ficar bonita.
 
