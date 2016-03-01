@@ -50,7 +50,7 @@
   - **Operações e Organizações Internas**
     - [Reuniões Oficiais e Horários] (Reuniões Oficiais e Horários)
     - [Comitê para Avaliação de Arquitetura] (Comitê para Avaliação de Arquitetura)
-    - [Comitê para Avaliação de Idéias] (Comitê para Avaliação de Idéias)
+    - [Comitê para Avaliação de Ideias] (Comitê para Avaliação de Ideias)
   - **Tecnologia**
     - Infraestrutura
       - [Nossa Infraestrutura] (Nossa Infraestrutura)
