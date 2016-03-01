@@ -1,22 +1,22 @@
-O comitê para avaliação de idéias tem como objetivo analisar, questionar e dar sugestões para as idéias de produtos e projetos (startups) criadas por pessoas da Simbiose.
+O comitê para avaliação de ideias tem como objetivo analisar, questionar e dar sugestões para as ideias de produtos e projetos (startups) criadas por pessoas da Simbiose.
 
-Esse comitê foi criado para que todas as pessoas da Simbiose possam expor e validar suas idéias, bem como receber críticas e sugestões, visando identificar o potencial de cada uma delas.
+Esse comitê foi criado para que todas as pessoas da Simbiose possam expor e validar suas ideias, bem como receber críticas e sugestões, visando identificar o potencial de cada uma delas.
 
-Para a reunião do comitê, o(s) criador(es) da idéia deve(m) apresentá-la utilizando o conteúdo e sequência estabelecidos abaixo:  
+Para a reunião do comitê, o(s) criador(es) da ideia deve(m) apresentá-la utilizando o conteúdo e sequência estabelecidos abaixo:  
 
-0) Descreva sobre o que se trata sua idéia em apenas uma frase (elevator pitch);  
-1) Qual o(s) problema(s) que sua idéia deseja resolver?  
-2) Como sua idéia resolve esse(s) problema(s)?  
-3) Como e quanto você ganha de dinheiro quando sua idéia resolve o(s) problema(s)?  
+0) Descreva sobre o que se trata sua ideia em apenas uma frase (elevator pitch);  
+1) Qual(ais) o(s) problema(s) que sua ideia deseja resolver?  
+2) Como sua ideia resolve esse(s) problema(s)?  
+3) Como e quanto você ganha de dinheiro quando sua ideia resolve o(s) problema(s)?  
 4) Qual o perfil das pessoas/empresas que possuem esse problema?  
-5) Qual o tamanho da oportunidade/mercado que sua idéia pretende resolver?  
-6) Por que você é a pessoa mais indicada para criar a idéia que resolve esse problema? O que você conhece sobre esse problema?  
-7) Por que as pessoas/empresas usariam sua idéia para resolver o(s) problema(s) e não outras opções?  
-8) Como fará para que todas as pessoas que possuem o(s) problema(s) conheçam sua idéia?   
+5) Qual o tamanho da oportunidade/mercado que sua ideia pretende resolver?  
+6) Por que você é a pessoa mais indicada para criar a ideia que resolve esse problema? O que você conhece sobre esse problema?  
+7) Por que as pessoas/empresas usariam sua ideia para resolver o(s) problema(s) e não outras opções?  
+8) Como fará para que todas as pessoas que possuem o(s) problema(s) conheçam sua ideia?   
 9) Quais são os riscos envolvidos em tentar resolver esse problema?  
-10) Quais recursos você precisa para criar essa idéia, humanos e financeiros?  
+10) Quais recursos você precisa para criar essa ideia, humanos e financeiros?  
 
-Cada idéia terá, no máximo, até 30 minutos para ser apresentada, devendo expor pelo menos todos os itens acima solicitados (na sequência apresentada) e outros específicos que possam fazer sentido para a idéia.
+Cada ideia terá, no máximo, até 30 minutos para ser apresentada, devendo expor pelo menos todos os itens acima solicitados (na sequência apresentada) e outros específicos que possam fazer sentido para a ideia.
 
 ### Cadastro de ideias
 Use [esse formulário](https://docs.google.com/a/simbioseventures.com/forms/d/1Iw7cv25F6JG5DPosTbaQUII0cojluqFKrfluImU_d2o/viewform) para cadastrar sua ideia e então o responsável pelo comitê agendará a sua apresentação.
