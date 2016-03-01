@@ -1,9 +1,9 @@
-Além de tudo que já descrevemos em [nossos valores] (nossos valores) e [nossa cultura] (nossa cultura), relacionamos abaixo alguns itens específicos que demonstram o perfil de pessoas que buscamos (ou não), para cada área da empresa.
+Além de tudo que já descrevemos em [nossos valores] (nossos valores) e [nossa cultura] (nossa cultura), relacionamos abaixo, alguns itens específicos que demonstram o perfil de pessoas que buscamos (ou não), para cada área da empresa.
 
 ### Desenvolvimento
 Que tipo de profissionais estamos buscando:  
 - Que desenvolvam por puro prazer e que, por consequência, recebam um bom dinheiro em contrapartida!  
-- Que queriam criar sua própria startup em um prazo não tão distante;  
+- Que queiram criar sua própria startup em um prazo não tão distante;  
 
 Que tipo de profissionais não queremos:
 - Que não tenham projetos pessoais em paralelo;  
