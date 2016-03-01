@@ -3,7 +3,7 @@ Por trabalharmos com uma equipe totalmente distribuída, fica inviável seguirmo
 
 Diante disso, na Simbiose só seguimos os feriados nacionais e estaduais.
 
-Portanto, caso você more e trabalhe em Salvador e hoje seja feriado no estado de São Paulo, você deverá trabalhar normalmente, mesmo que as pessoas do estado de São Paulo estejam descansando.  
+Exemplo: se você mora e trabalha em Salvador e hoje é feriado apenas no estado de São Paulo, você deverá trabalhar normalmente, mesmo que as pessoas do estado de São Paulo estejam descansando.  
 
 Você pode visualizar todos os feriados que seguimos na Simbiose através do calendário oficial abaixo.
 
@@ -17,7 +17,7 @@ Você pode visualizar todos os feriados que seguimos na Simbiose através do cal
 * Férias Coletivas: É comum darmos férias coletivas para todas as pessoas que trabalham conosco nas últimas semanas de cada ano. Esses dias não trabalhados serão descontadas do pagamento de cada pessoa no mês em questão ou então das férias, a exclusivo critério da Simbiose.
 
 ## Férias na Simbiose
-Conforme estabelece a lei, a cada 12 meses de trabalho as pessoas possuem 30 dias de férias ou o saldo restante considerando todos os descontos referentes aos dias não trabalhados em decorrência de folgas (pontos facultativos) ou férias coletivas.
+Conforme estabelece a lei, a cada 12 meses trabalhados, a pessoa possui 30 dias de férias ou o saldo de dias restantes, considerando todos os descontos referentes aos dias não trabalhados em decorrência de folgas (pontos facultativos) ou férias coletivas.
 
 As férias deverão ser previamente agendadas e acordadas com a diretoria da Simbiose, com antecedência mínima de 60 dias.
 
