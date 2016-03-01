@@ -1,9 +1,9 @@
 Gostamos muito de trabalhar com pessoas que desejam estagiar conosco por um tempo e, quem sabe, continuar trabalhando conosco após o período de estágio.
 
-De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos estagiários de uma forma diferente do que fazemos com as pessoas da nossa equipe. Isso significa que caso você faça um estágio conosco, não receberá tarefas mais simples e fáceis ou será menos cobrado, simplesmente por ser um estagiário.
+De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos estagiários de forma diferente do que fazemos com as pessoas da nossa equipe. Isso significa que, caso você faça um estágio conosco, não receberá tarefas mais simples e fáceis ou será menos cobrado, por ser um estagiário.
 
 Nossos estagiários também devem seguir a [nossa cultura] (nossa cultura) e são cobrados fortemente, além de receberem grandes desafios técnicos, da mesma maneira que um profissional extremamente experiente da nossa equipe. 
-Isso acontece justamente para que possam se desenvolver em um ritmo muito mais acelerado do que em qualquer outro lugar. (Não ache que estamos brincando quanto a isso!)
+Isso acontece justamente para que possam se desenvolver e aprender em um ritmo muito mais acelerado do que em qualquer outro lugar. (Não ache que estamos brincando quanto a isso!)
 
 Com exceção da regra sobre horas de trabalho, que possui uma regra especial para o caso de estágio, todas as demais regras da Simbiose são válidas e também serão aplicadas em caso de estágio. 
 
@@ -12,15 +12,15 @@ Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20
 ### Remuneração
 Todas nossas vagas de estágio NÃO são remuneradas e não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
 
-Acreditamos que o conhecimento que irá conquistar na Simbiose tenha MUITO mais valor do que qualquer remuneração inicial e que, em pouco tempo, lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração inicial, na Simbiose ou em qualquer empresa.
+Acreditamos que o conhecimento que irá adquirir na Simbiose seja muito mais valioso do que qualquer remuneração inicial e que, em pouco tempo, lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração inicial, na Simbiose ou em qualquer empresa.
 
 ### Quantidade de horas
 
-* Se você é um estudante de educação especial ou dos anos finais do ensino fundamental, deverá trabalhar quatro horas diárias, totalizando 20 horas semanais;
+* Se você é um estudante de educação especial ou dos anos finais do ensino fundamental, deverá trabalhar quatro (4) horas diárias, totalizando vinte (20) horas semanais;
 
-* Se você é um estudante do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis horas diárias, totalizando 30 horas semanais;
+* Se você é um estudante do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis (6) horas diárias, totalizando trinta (30) horas semanais;
 
-Só se candidate ao processo seletivo se você realmente consegue destinar 4 ou 6 horas do seu dia, todos os dias da semana, sem que isso afete sua vida pessoa ou seus estudos.
+Só se candidate ao processo seletivo se você realmente consegue destinar quatro (4) ou seis (6) horas do seu dia, todos os dias da semana, sem que isso afete sua vida pessoal ou seus estudos.
 
 De qualquer maneira, a Simbiose possui uma grande flexibilidade nos [horários de trabalho] (Horário%20de%20Trabalho).
 
