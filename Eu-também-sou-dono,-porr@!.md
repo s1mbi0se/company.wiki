@@ -8,7 +8,7 @@ Pra cada sugestão realizada, após ser analisada pela diretoria da Simbiose, se
 1) No pagamento pontual de um bônus no valor de R$ 250,00;  
 2) No pagamento mensal de 25% do valor obtido com a receita ou economia gerada, pelo período de 12 meses após a implementação da sugestão;  
 
-**Importante:** Qualquer investimento realizado pela Simbiose como forma de incentivo no colaborador, não terá nenhuma relação com sua remuneração e, portanto, não deverá ser considerada parte integrante da remuneração para os efetivos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário. 
+**Importante:** Qualquer investimento realizado pela Simbiose como forma de incentivo no colaborador, não terá nenhuma relação com sua remuneração e, portanto, não deverá ser considerada parte integrante da remuneração para os efeitos de impostos, encargos e obrigações da empresa relacionadas a legislação trabalhista, como férias e 13º salário. 
 
 ## Participação:
 
