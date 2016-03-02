@@ -13,7 +13,7 @@ Dessa maneira, ninguém mais pode falar que o estágio não é remunerado e aind
 
 Att,"
 
-Achamos a idéia do Jorge EXCELENTE, diante disso, resolvemos mudar completamente nosso programa de estágio, como descrito na parte [Remuneração] (https://github.com/s1mbi0se/company/wiki/Est%C3%A1gio%20na%20Simbiose#remunera%C3%A7%C3%A3o), logo abaixo.
+Achamos a ideia do Jorge EXCELENTE, diante disso, resolvemos mudar completamente nosso programa de estágio, como descrito na parte [Remuneração] (https://github.com/s1mbi0se/company/wiki/Est%C3%A1gio%20na%20Simbiose#remunera%C3%A7%C3%A3o), logo abaixo.
 
 -----
 
