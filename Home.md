@@ -12,6 +12,7 @@
     - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)
     - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)
     - [Horário de Trabalho] (Horário de Trabalho)
+    - [Participação nos Lucros, Resultados e Sucessos da Simbiose] (Participação nos Lucros, Resultados e Sucessos da Simbiose)
     - [Plano de Carreira] (Plano de Carreira)
     - [Metas Pessoais] (Metas Pessoais)
     - [Férias e Feriados] (Férias e Feriados)
