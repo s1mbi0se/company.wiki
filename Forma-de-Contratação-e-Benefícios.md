@@ -1,12 +1,16 @@
 ## Forma de contratação
-Infelizmente, a única forma legal de uma empresa contratar uma pessoa no Brasil é através do regime CLT. Qualquer outra forma, por mais amigável ou legalmente amparada que seja, é ilegal perante a lei.
+Infelizmente, apesar de diversas empresas de tecnologia frequentemente utilizarem outras formas de contratação, a única forma realmente legal de uma empresa contratar uma pessoa no Brasil é através do regime CLT. Qualquer outra forma, por mais amigável ou legalmente amparada que seja, é ilegal perante a lei.
 
 Diante disso, mesmo sendo contra nosso desejo/vontade, pois acreditamos que o governo administra muito mal o dinheiro que destinamos ao pagamento de impostos e encargos, nossa única forma de contratação atualmente é CLT.
 
 ## Benefícios
-Acreditamos que o fornecimento de benefícios como Vale Refeição, Vale Transporte, Assistência Médica e Odontológica, dentre outros, são totalmente contra a [nossa cultura] (nossa cultura) e o [nosso sonho] (nosso sonho), pois não incentivam em nada as pessoas a empreender ou correrem atrás de seus objetivos e sonhos, ao contrário, na nossa visão, só as torna mais acomodadas e conformadas.
+Acreditamos que o fornecimento de benefícios como Vale Refeição, Vale Transporte, Assistência Médica e Odontológica, dentre outros, são totalmente contra a [nossa cultura] (nossa cultura) e o [nosso sonho] (nosso sonho), pois não incentivam em nada as pessoas a empreender ou correrem atrás de seus objetivos e sonhos, ao contrário, na nossa visão, só as torna mais acomodadas e conformadas. 
 
-Nossa visão é que um empreendedor de verdade prefere ganhar seu próprio dinheiro e depois decidir como e onde irá investi-lo.
+Obviamente isso não está nem um pouco relacionado ao valor em si, pois para uma empresa que se propõe a ter um [plano de carreira] (Plano%20de%20Carreira) tão agressivo e claro como o nosso, não seriam algumas centenas de reais por pessoa que afetaria nosso orçamento.
+
+Nossa visão é que um empreendedor de verdade prefere ganhar seu próprio dinheiro e depois decidir como e onde irá investi-lo. E como queremos trabalhar apenas como empreendedores e não com "funcionários tradicionais", utilizamos essa ausência de benefícios como forma de selecionar as pessoas que são realmente adequadas a nossa cultura e objetivos.
+
+Se prefere uma empresa que decida por você onde e como é melhor investir o SEU dinheiro, a Simbiose não é para você.
 
 Diante disso, não fornecemos e não forneceremos quaisquer benefícios para quem trabalha conosco, com exceção dos itens listados abaixo.
 
