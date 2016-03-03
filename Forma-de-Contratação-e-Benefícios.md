@@ -8,7 +8,7 @@ Acreditamos que o fornecimento de benefícios como Vale Refeição, Vale Transpo
 
 Obviamente isso não está nem um pouco relacionado ao valor em si, pois para uma empresa que se propõe a ter um [plano de carreira] (Plano%20de%20Carreira) tão agressivo e claro como o nosso, não seriam algumas centenas de reais por pessoa que afetaria nosso orçamento.
 
-Nossa visão é que um empreendedor de verdade prefere ganhar seu próprio dinheiro e depois decidir como e onde irá investi-lo. E como queremos trabalhar apenas como empreendedores e não com "funcionários tradicionais", utilizamos essa ausência de benefícios como forma de selecionar as pessoas que são realmente adequadas a nossa cultura e objetivos.
+Nossa visão é que um empreendedor de verdade prefere ganhar seu próprio dinheiro e depois decidir como e onde irá investi-lo. Como queremos trabalhar apenas com empreendedores e não com "funcionários tradicionais", propositalmente utilizamos essa "ausência de benefícios tradicionais" como forma de selecionar as pessoas que são realmente adequadas a nossa cultura e objetivos, afinal, um "funcionário tradicional" normalmente achará isso um "absurdo".
 
 Se prefere uma empresa que decida por você onde e como é melhor investir o SEU dinheiro, a Simbiose não é para você.
 
