@@ -59,9 +59,9 @@ Pablo
 ### Positivas
 
 Arthur
-> A Simbiose é uma empresa onde você vai crescer - profissional, pessoal e tecnicamente - muito. Temos todo o apoio e incentivo necessários a ser sempre mais, a realizar mais. Os desafios são inúmeros e a transparência e sinceridade da empresa, quanto a seus objetivos, visões e valores, é excepcional. Aqui, trabalhamos na fronteira entre o possível e o impossível.
+> A Simbiose é um lugar singular no quesito desenvolvimento pessoal e profissional, especialmente o primeiro. Lá você terá grandes oportunidades de crescer e será fortemente estimulado e cobrado por isso. Alguns exemplos: a empresa paga cursos, libera para conferencias, exige plano de metas (pessoais e técnicos) semestral, exige uma autocrítica semanal, exige um estudo semanal de desenvolvimento pessoal, entre outros.
 
 ### Negativas (pontos de atenção)
 
 Arthur
-> Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média: todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável pelo seu próprio sucesso ou fracasso.
+> Parte da cultura é estimular e extrair 110+% dos empreendedores (não se usa a palavra funcionário), então é relativamente comum/esperado se sobrecarregar. Mesmo que você esteja conseguindo cumprir os prazos acordados, logo o nível esperado vai subir e o ciclo se repete. Não é para todo mundo, pois literalmente não existe zona de conforto.
