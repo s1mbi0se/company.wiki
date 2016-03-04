@@ -4,8 +4,10 @@ Trabalhar na Simbiose não é nada convencional, visto que temos uma [cultura] (
 
 Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que você deve saber antes de considerar participar do processo de seleção.
 
+**Importante:** Não perca tempo se inscrevendo no processo ANTES de ter lido e cumprido com as etapas descritas abaixo, pois sua inscrição certamente NÃO será aprovada para a próxima fase.  
+
 ### Materiais de estudo
-Antes de você se inscrever em nosso processo de seleção, pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo. Não perca tempo se inscrevendo sem ter cumprido com as etapas abaixo, pois sua inscrição NÃO será aprovada.   
+Antes de você se inscrever em nosso processo de seleção, pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
 
 1) Assista ao vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev, pois ele reflete muito sobre a visão e filosofia de seleção de pessoas que seguimos na Simbiose.  
 [Carlos Brito em Stanford - Hire the Right People] (https://www.youtube.com/watch?v=OSnWnqq23JU)
