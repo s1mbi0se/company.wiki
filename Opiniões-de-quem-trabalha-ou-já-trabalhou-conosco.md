@@ -8,7 +8,7 @@ Diante disso, apresentamos abaixo opiniões positivas e "negativas" (pontos de a
 ### Positivas
 
 Alan
-> A Simbiose é uma empresa onde você vai crescer - profissional, pessoal e tecnicamente - muito. Temos todo o apoio e incentivo necessários a ser sempre mais, a realizar mais. Os desafios são inúmeros e a transparência e sinceridade da empresa, quanto a seus objetivos, visões e valores, é excepcional. Aqui, trabalhamos na fronteira entre o possível e o impossível.
+> A Simbiose é uma empresa onde você vai crescer - profissional, pessoal e tecnicamente - muito. Temos todo o apoio e incentivo necessários a ser sempre mais, a realizar mais. Os desafios são inúmeros e a transparência e sinceridade da empresa, quanto a seus objetivos, visões e valores, é excepcional. Aqui, trabalhamos na fronteira entre o possível e o impossível. 
 
 Matheus
 > As pessoas da equipe são extremamente competentes e dispostas a ajudá-lo com as suas dúvidas e dificuldades. O ambiente inspira a evoluir profissionalmente e nunca se acomodar, além de permitir trabalhar desenvolvendo tecnologia de ponta e altamente inovadora. Para mim, a melhor parte é o verdadeiro incentivo ao empreendedorismo, tanto para adquirir conhecimentos teóricos quanto práticos.
@@ -58,8 +58,10 @@ Pablo
 
 ### Positivas
 
-Em breve...
+Arthur
+> A Simbiose é uma empresa onde você vai crescer - profissional, pessoal e tecnicamente - muito. Temos todo o apoio e incentivo necessários a ser sempre mais, a realizar mais. Os desafios são inúmeros e a transparência e sinceridade da empresa, quanto a seus objetivos, visões e valores, é excepcional. Aqui, trabalhamos na fronteira entre o possível e o impossível.
 
 ### Negativas (pontos de atenção)
 
-Em breve...
+Arthur
+> Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média: todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável pelo seu próprio sucesso ou fracasso.
