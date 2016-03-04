@@ -11,7 +11,7 @@ Nós esperamos que você dê tanto valor para essa empresa quanto seus fundadore
 
 Veja as [diferenças na forma de pensar entre um dono e um funcionário] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário), de acordo com nossa visão e opinião.
 
-Entenda que você será cobrado como se essa empresa fosse sua. Portanto, se você tiver um problema crítico que afete a continuidade da empresa e/ou dos clientes/ usuários, esperamos que você não saia da empresa até resolver o problema ou até que te mandemos pra casa. De qualquer maneira, pode ter certeza que você não estará sozinho tentando resolver o problema, os diretores da empresa estarão com você, durante todo tempo.
+Entenda que você será cobrado como se essa empresa fosse sua. Portanto, se você tiver um problema crítico que afete a continuidade da empresa e/ou dos clientes/ usuários, esperamos que você não saia da empresa até resolver o problema ou até que te mandemos pra casa. De qualquer maneira, pode ter certeza que você não estará sozinho tentando resolver o problema, os diretores da empresa estarão sempre com você, durante todo tempo.
 
 Resumindo: "missão dada, missão cumprida, ponto final!"
 
