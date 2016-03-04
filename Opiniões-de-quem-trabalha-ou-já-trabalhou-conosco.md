@@ -31,7 +31,7 @@ Alfredo
 Pablo
 > Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
 
-### Negativas (pontos de atenção)
+### "Negativas" (pontos de atenção)
 
 Alan
 >  Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média:   todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável  pelo seu próprio sucesso ou fracasso. 
@@ -61,7 +61,7 @@ Pablo
 Arthur
 > A Simbiose é um lugar singular no quesito desenvolvimento pessoal e profissional, especialmente o primeiro. Lá você terá grandes oportunidades de crescer e será fortemente estimulado e cobrado por isso. Alguns exemplos: a empresa paga cursos, libera para conferencias, exige plano de metas (pessoais e técnicos) semestral, exige uma autocrítica semanal, exige um estudo semanal de desenvolvimento pessoal, entre outros.
 
-### Negativas (pontos de atenção)
+### "Negativas" (pontos de atenção)
 
 Arthur
 > Parte da cultura é estimular e extrair 110+% dos empreendedores (não se usa a palavra funcionário), então é relativamente comum/esperado se sobrecarregar. Mesmo que você esteja conseguindo cumprir os prazos acordados, logo o nível esperado vai subir e o ciclo se repete. Não é para todo mundo, pois literalmente não existe zona de conforto.
