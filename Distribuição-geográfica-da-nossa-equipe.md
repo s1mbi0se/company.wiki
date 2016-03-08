@@ -1,4 +1,4 @@
-Desde a fundação da Simbiose, sempre acreditamos e incentivamos o trabalho remoto (home office), por acreditarmos que uma empresa não pode "perder" pessoas boas simplesmente pelo fato delas não trabalharem na mesma cidade ou estado.
+Desde a fundação da Simbiose, sempre acreditamos e incentivamos o trabalho remoto (home office), por pensarmos que uma empresa não pode "perder" pessoas boas pelo simples fato delas não trabalharem na mesma cidade ou estado onde a empresa está localizada.
 
 Além disso, geralmente quem trabalha remotamente (home office) tem muito mais qualidade e equilíbrio de vida/profissional.
 
