@@ -6,17 +6,18 @@
   - [Nossa Cultura] (Nossa Cultura)
     - [Diferenças na Forma de Pensar entre um Dono e um Funcionário] (Diferenças na Forma de Pensar entre um Dono e um Funcionário)
   - [Estrutura Organizacional] (Estrutura Organizacional)
-  - [Como nossas pessoas são avaliadas] (Como nossas pessoas são avaliadas)
   - [Fale conosco] (Fale conosco)
   - **RH**
     - [Regras do Trabalho Remoto] (Regras do Trabalho Remoto)
     - [Forma de Contratação e Benefícios] (Forma de Contratação e Benefícios)
     - [Horário de Trabalho] (Horário de Trabalho)
     - [Participação nos Lucros, Resultados e Sucessos da Simbiose] (Participação nos Lucros, Resultados e Sucessos da Simbiose)
+    - [Como nossas pessoas são avaliadas] (Como nossas pessoas são avaliadas)
     - [Plano de Carreira] (Plano de Carreira)
     - [Metas Pessoais] (Metas Pessoais)
     - [Férias e Feriados] (Férias e Feriados)
     - [Regras para Investimento em Cursos e Treinamentos] (Regras para Investimento em Cursos e Treinamentos)
+    - [Distribuição geográfica da nossa equipe] (Distribuição geográfica da nossa equipe)
   
 
 ## Processo de Seleção e Contratação (Público)
