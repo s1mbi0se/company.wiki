@@ -18,6 +18,9 @@ Resumindo: "missão dada, missão cumprida, ponto final!"
 ## Cultura sobre pessoas
 Acreditamos totalmente em meritocracia, considerando que as pessoas partam da mesma base e tenham as mesmas condições para crescimento e demonstração de suas capacidades e competências.  
 
+> Meritocracy: a system in which the talented are chosen and moved ahead on the basis of their achievement.   
+Merriam-Webster Dictionary
+
 Por conta disso, sempre trabalhamos e nos preocupamos em possibilitar que todas as nossas pessoas tenham o mesmo ponto de partida e as mesmas condições para crescimento.  
 
 Isso pode parecer duro e frio para alguns, mas acreditamos que exista um processo de [seleção natural] (https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural) para todas as pessoas que contratamos, onde somente as pessoas mais alinhadas com [nossos valores] (nossos valores) permanecem e perpetuam dentro da empresa.  
