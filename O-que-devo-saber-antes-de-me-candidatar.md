@@ -27,7 +27,7 @@ Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exc
 
 3) Leia com atenção e cuidado [nossa cultura] (nossa cultura) e realmente leve "ao pé da letra" o que está escrito ali, pois será exatamente isso que você encontrará se decidir trabalhar conosco;  
 
-4) Faça uma autocrítica sincera se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que o esperado que você pense e aja como Dono na Simbiose, até criar sua própria startup.  
+4) Faça uma autocrítica sincera se você [pensa como Dono ou como "Funcionário"] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário). Saiba que é esperado que você pense e aja como Dono na Simbiose, até criar sua própria startup.  
 
 Se após ler todo esse material você estiver 100% certo de que a Simbiose é para você, siga em frente. Mas se tiver sequer 1% de dúvida, não perca seu tempo.  
 
