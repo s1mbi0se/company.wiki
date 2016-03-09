@@ -1,9 +1,14 @@
 Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http://techcrunch.com/2016/02/21/how-to-use-a-book-club-to-turn-your-startup-into-a-learning-machine/), onde possamos discutir e trocar ideias sobre as visões e conceitos apresentados nos livros escolhidos pelo grupo.
 
+## Histórico de leituras:
+
+* Livro atual: [O Poder do Hábito](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
+* Livro do próximo mês: [De Zero a Um](http://www.amazon.com.br/De-zero-aprender-empreendedorismo-Sil%C3%ADcio-ebook/dp/B00O7ZN5KQ)
+
 ## Funcionamento:
 
 **Frequência de encontros?**  
-Uma vez ao mês.
+Duas vezes ao mês.
 
 **Duração dos encontros?**  
 30 minutos.
@@ -35,7 +40,7 @@ Cada participante poderá levantar pontos de discussão pertinentes ao conteúdo
 
 ## Data e horário:  
 
-Na quarta-feira da segunda semana do mês, de 19h30 as 20h00 (horário de Brasília).
+Na quarta-feira da segunda e da última semana do mês, de 19h30 as 20h00 (horário de Brasília). No primeiro encontro, discutiremos cerca de 50% do livro e no último, o restante.
 
 ## Participantes:  
 
@@ -49,7 +54,7 @@ Caso deseje participar do Clube de Leitura da Simbiose, basta preencher o formul
 
 [Formulário de Inscrição no Clube de Leitura da Simbiose] (https://docs.google.com/a/simbioseventures.com/forms/d/1Mibi1uRLK2TOhoSWDaKksjYNPjkNOuiRN10RBW61cfU/viewform?usp=send_form)
 
-## Referências
+## Referências:
 
 - [How to use a book club to turn your startup into a learning machine](http://techcrunch.com/2016/02/21/how-to-use-a-book-club-to-turn-your-startup-into-a-learning-machine/)
 - [Why start a reading book?](http://www.fastcompany.com/bookclub/group.html)
