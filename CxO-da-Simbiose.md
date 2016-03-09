@@ -10,6 +10,6 @@ Periodicamente fazemos o "rotacionamento" (Job Rotation) das pessoas entre as po
 
 ### CHO (Chief Happy Officer)
 **Missão:** Garantir que a Simbiose faça tudo o que pode para ter um bom e equilibrado ambiente de trabalho;  
-**Itens Avaliados:** nível de satisfação individual de todos da equipe, nível de satisfação geral da empresa, nível de alinhamento individual e geral com os valores da empresa, avaliação das iniciativas existentes e idealização de novas, avaliação sobre possíveis sobrecargas das pessoas e equipe;  
+**Itens Avaliados:** nível de satisfação individual e da equipe, nível de satisfação geral da empresa, nível de alinhamento individual e geral com os valores da empresa, avaliação das iniciativas existentes e idealização de novas, avaliação sobre possíveis sobrecargas das pessoas e equipe;  
 **Hierarquia:** Todos da equipe podem e devem "abrir seu coração" para o CHO;  
 **Autonomia:** O CHO tem autonomia para conversar com todas as pessoas da empresa sobre os itens avaliados e propor ações e mudanças para a diretoria da Simbiose.  
