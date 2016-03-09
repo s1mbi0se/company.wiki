@@ -8,7 +8,7 @@ Periodicamente fazemos o "rotacionamento" (Job Rotation) das pessoas entre as po
 **Hierarquia:** Todos da equipe devem submeter seus projetos/produtos à avaliação do CQO;  
 **Autonomia:** O CQO pode reprovar um projeto e impedir que ele seja lançado ou tenha continuidade, caso o nível de qualidade esteja abaixo do esperado.  
 
-### CHO (Chief Happy Officer)
+### CHO (Chief Happiness Officer)
 **Missão:** Garantir que a Simbiose faça tudo o que pode para ter um bom e equilibrado ambiente de trabalho;  
 **Itens Avaliados:** nível de satisfação individual e da equipe, nível de satisfação geral da empresa, nível de alinhamento individual e geral com os valores da empresa, avaliação das iniciativas existentes e idealização de novas, avaliação sobre possíveis sobrecargas das pessoas e equipe;  
 **Hierarquia:** Todos da equipe podem e devem "abrir seu coração" para o CHO;  
