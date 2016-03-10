@@ -48,6 +48,12 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 
 [Participantes do Clube de Leitura da Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1MhyTKgonUo6lS1Wpgctkyyi1jmrlhdCS6GxI_nE33fk/edit?usp=sharing)
 
+## Registro de leitura:
+
+Para incentivar todos do clube a manterem suas leituras em dia, criamos o sistema de registro de leitura. Ao início ou final do dia, o participante deve inserir a última página ou a porcentagem do livro lida. Assim, podemos sempre visualizar o nosso progresso na leitura e incentivar os outros participantes a manterem suas metas.
+
+[Registro de Leitura](https://docs.google.com/a/openmail.com.br/spreadsheets/d/1E0jMohj1YGvJ143fc0jde2k7esMaYb49NXULVqHNxuY/edit?usp=sharing)
+
 ## Participação/Inscrição:
 
 Caso deseje participar do Clube de Leitura da Simbiose, basta preencher o formulário abaixo e estar presente virtualmente no dia e horário marcado para a reunião do grupo:
