@@ -2,8 +2,8 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 
 ## Histórico de leituras:
 
-* Livro atual: [O Poder do Hábito](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
-* Livro do próximo mês: [De Zero a Um](http://www.amazon.com.br/De-zero-aprender-empreendedorismo-Sil%C3%ADcio-ebook/dp/B00O7ZN5KQ)
+* Livro atual: [O Poder do Hábito (Charles Duhigg)](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
+* Livro do próximo mês: [De Zero a Um (Peter Thiel e Blake Masters)](http://www.amazon.com.br/De-zero-aprender-empreendedorismo-Sil%C3%ADcio-ebook/dp/B00O7ZN5KQ)
 
 ## Funcionamento:
 
