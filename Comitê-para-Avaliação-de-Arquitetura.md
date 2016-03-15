@@ -12,3 +12,6 @@ Para a reunião do comitê, o(s) líder(es) do novo projeto deve(m):
 7) Apresentar quais são as métricas que serão utilizadas para monitorar o funcionamento e disponibilidade do projeto;  
 
 Cada projeto terá, no máximo, até 30 minutos para apresentar e expor todos os itens acima solicitados e outros específicos que possam fazer sentido para o projeto.
+
+
+Link da Agenda: https://docs.google.com/spreadsheets/d/1R1DG4okUPbg52ABRHI1v7q_09wSUqQ_IJ5WMA0zKBX4/edit#gid=0
