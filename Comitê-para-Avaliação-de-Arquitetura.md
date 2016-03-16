@@ -15,7 +15,7 @@ Esse comitê foi criado para que todos os padrões de arquitetura, qualidade e r
 9. Não permitir que pessoas enviem links ou textos enquanto outras estejam apresentando. Só anotar e deixar para o final.
 10. Prepare-se e treine para a apresentação.
 
-Para a reunião do comitê, o(s) líder(es) do novo projeto deve(m):  
+**Para a reunião do comitê, o(s) líder(es) do novo projeto deve(m):  **
 
 1. Apresentar quais são os fluxos sistêmicos realizados pelo novo produto ou projeto que será criado;  
 2. Apresentar quais são os componentes individuais dos fluxos sistêmicos e suas respectivas responsabilidades e objetivos dentro do fluxo;  
