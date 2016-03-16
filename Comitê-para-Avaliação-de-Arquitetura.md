@@ -2,7 +2,7 @@ O comitê para avaliação de arquitetura tem como objetivo analisar, questionar
 
 Esse comitê foi criado para que todos os padrões de arquitetura, qualidade e reaproveitamento de código e fluxos sistêmicos já criados pela Simbiose, sejam mantidos em projetos futuros.
 
-**Premissas básicas da Reunião:**
+**Regras básicas da Reunião:**
 
 1. Sempre colocar toda e qualquer documentação na wiki, não em Google Docs ou outros;
 2. Sempre criar os fluxos e descrever seus respectivos objetivos, preferencialmente com fluxograma visual;
