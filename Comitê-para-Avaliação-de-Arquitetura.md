@@ -6,12 +6,12 @@ Esse comitê foi criado para que todos os padrões de arquitetura, qualidade e r
 
 1. Sempre colocar toda e qualquer documentação na wiki, não em Google Docs ou outros;
 2. Sempre criar os fluxos e descrever seus respectivos objetivos, preferencialmente com fluxograma visual;
-3. Sempre apresentar usando algo visual que deverá ser seguido por todos;
-4. Sempre gravar as apresentações (audio e vídeo);
-5. Sempre organizar quem é que fala em cada momento e/ou responde cada tipo de pergunta;
-6. Ser objetivo e se manter nos tópicos principais, deixar dúvidas, críticas e sugestões mais genéricas para o tempo de discussão;
+3. Sempre apresentar usando algo visual que deverá ser seguido por todos durante a apresentação;
+4. Sempre gravar as apresentações em audio e vídeo e colocá-la no repositório do projeto;
+5. Sempre organizar quem é que fala em cada momento/fase da apresentação e/ou responde cada tipo de pergunta;
+6. Ser objetivo e se manter nos tópicos principais (listados abaixo), deixar dúvidas, críticas e sugestões mais genéricas para o tempo de discussão;
 7. Deixar pelo menos 10 minutos dos 30 para discussões, ao final.
-8. Cumprir rigorosamente o tempo! Se não terminou de apresentar, não irá publicar.
+8. Cumprir rigorosamente o tempo! Se não terminou de apresentar, não irá publicar projeto em produção.
 9. Não permitir que pessoas enviem links ou textos enquanto outras estejam apresentando. Só anotar e deixar para o final.
 10. Prepare-se e treine para a apresentação.
 
