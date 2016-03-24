@@ -2,7 +2,7 @@
 <!-- MarkdownTOC autolink=true bracket=round depth=4 -->
 
 - [Regras atuais](#regras-atuais)
-    - [Branching e versionamento](#branching-e-versionamento)
+    - [Versioning e Branching](#versioning-e-branching)
         - [Padronização](#padronização)
         - [Ferramenta git flow](#ferramenta-git-flow)
             - [Nota sobre a inicialização](#nota-sobre-a-inicialização)
@@ -21,14 +21,14 @@ Como consequência das regras serem usadas para melhor o trabalho, qualidade e c
 
 Todos os padrões devem ser seguidos conforme orientado em cada um, para qualquer dúvida, sinta-se a vontade para fazer perguntas no chat da empresa ou enviando e-mail para: maximiliano AT simbioseventures DOT com
 
-## Branching e versionamento
+## Versioning e Branching
 
 O modelo que devemos usar para desenvolver nossos projetos e organizar os repositórios é o Git Flow.  
 
 O modelo Git Flow é descrito em detalhes nesse link, é necessário ler e entender ele por completo:  
 http://nvie.com/posts/a-successful-git-branching-model/
 
-Para auxiliar a seguir esse modelo, iremos usar a ferramento git flow, segue um guia rápido para instalação e uso dessa ferramenta:  
+Para auxiliar a seguir esse modelo, iremos usar a ferramenta git flow, segue um guia rápido para instalação e uso dessa ferramenta:  
 http://danielkummer.github.io/git-flow-cheatsheet/index.pt_BR.html
 
 Descrição mais detalhada da ferramenta:  
@@ -54,7 +54,7 @@ Ao iniciar o git flow com o comando `git flow init` (ver link anterior), ele mes
 
 # Pautas Futuras
 - Organização de tarefas (trello, asana, pivotal, etc)
-- Estimação de tarefas (dificuldade e tempo)
+- Planejamento de tarefas (dificuldade e tempo)
 - Padrão de documentação
 - Padronização de código (nas várias linguagens)
 
