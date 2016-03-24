@@ -1,4 +1,4 @@
-# Table of Contents
+# Índice
 <!-- MarkdownTOC autolink=true bracket=round depth=4 -->
 
 - [Regras atuais](#regras-atuais)
