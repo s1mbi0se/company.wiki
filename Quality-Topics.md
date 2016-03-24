@@ -6,6 +6,7 @@
         - [Padronização](#padronização)
         - [Ferramenta git flow](#ferramenta-git-flow)
             - [Nota sobre a inicialização](#nota-sobre-a-inicialização)
+            - [GUI](#gui)
 - [Pautas Futuras](#pautas-futuras)
 - [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
@@ -50,6 +51,9 @@ Embora não seja obrigatório, é sugerido que se use a ferramenta `git flow` pa
 Ao iniciar o git flow com o comando `git flow init` (ver link anterior), ele mesmo já sugere os padrões discutidos acima. Para não ter que apertar `enter` ou digitar cada padrão, use o comando a seguir, o que vai garantir que usará nossos padrões:  
 
 `git flow init -d`
+
+#### GUI
+Uma sugestão de ferramenta de GUI para o Git Flow é o http://www.gitkraken.com/
 
 
 # Pautas Futuras
