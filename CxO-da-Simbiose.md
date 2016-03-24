@@ -7,6 +7,7 @@ Periodicamente fazemos o "rotacionamento" (Job Rotation) das pessoas entre as po
 **Itens Avaliados:** qualidade do código, estruturação do projeto, quantidade e qualidade de testes nos códigos, quantidade e qualidade da documentação dos códigos e do projeto;  
 **Hierarquia:** Todos da equipe devem submeter seus projetos/produtos à avaliação do CQO;  
 **Autonomia:** O CQO pode reprovar um projeto e impedir que ele seja lançado ou tenha continuidade, caso o nível de qualidade esteja abaixo do esperado.  
+**Tópicos**: [[Quality Topics]]
 
 ### CHO (Chief Happiness Officer)
 **Missão:** Garantir que a Simbiose faça tudo o que pode para ter um bom e equilibrado ambiente de trabalho;  
