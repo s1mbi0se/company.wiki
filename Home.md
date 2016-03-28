@@ -53,6 +53,7 @@
     - [Reuniões Oficiais e Horários] (Reuniões Oficiais e Horários)
     - [Comitê para Avaliação de Arquitetura] (Comitê para Avaliação de Arquitetura)
     - [Comitê para Avaliação de Ideias] (Comitê para Avaliação de Ideias)
+    - [Comitê para Análise e Crescimento de Produtos] (Comitê-para-Análise-e-Crescimento-de-Produtos)
   - **Tecnologia**
     - Infraestrutura
       - [Nossa Infraestrutura] (Nossa Infraestrutura)
