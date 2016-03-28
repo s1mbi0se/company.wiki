@@ -9,4 +9,4 @@ Por conta disso, temos apenas algumas reuniões oficiais agendadas, onde todos d
 
 * **Reunião do [Comitê para Avaliação de Ideias] (Comitê%20para%20Avaliação%20de%20Ideias):** Reunião quinzenal, que acontece na sexta-feira, das 14:00 as 15:00, onde qualquer pessoa da equipe pode expor suas ideias de projetos / produtos (empreendedorismo) para que sejam analisadas por um grupo de pessoas, em conjunto com a diretoria da Simbiose.  
 
-* **Reunião do [Comitê para Avaliação e Crescimento de Produtos] ():** Reunião semanal, que acontece toda quinta-feira, das 14:00 as 15:00, onde discutimos o status de cada um dos projetos da empresa, bem como traçamos estratégias e ações para acelerar o crescimento dos mesmos.
+* **Reunião do [Comitê para Avaliação e Crescimento de Produtos] (Comitê-para-Análise-e-Crescimento-de-Produtos):** Reunião semanal, que acontece toda quinta-feira, das 14:00 as 15:00, onde discutimos o status de cada um dos projetos da empresa, bem como traçamos estratégias e ações para acelerar o crescimento dos mesmos.
