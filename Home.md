@@ -92,7 +92,7 @@
 ## Ferramentas Utilizadas no Dia a Dia (Público)
   - Comunicação
     - [Voz e texto - Discord] (https://discordapp.com/)
-    - [Compartilhamento de Tela - Screenleap] (http://www.screenleap.com/)
+    - [Compartilhamento de Tela - Appear.in] (https://appear.in/)
   - Desenvolvimento
     - [PyCharm] (https://www.jetbrains.com/pycharm/)
     - [Eclipse] (https://eclipse.org/)
