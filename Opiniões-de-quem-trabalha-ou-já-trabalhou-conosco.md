@@ -57,6 +57,7 @@ Arthur
 
 Pablo
 > Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
+
 ### "Negativas" (pontos de atenção)
 
 Arthur
