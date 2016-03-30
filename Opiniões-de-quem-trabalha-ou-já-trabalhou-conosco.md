@@ -28,9 +28,6 @@ Maurício
 Alfredo
 > A Simbiose tem uma grande diversidade de projetos o que dá oportunidade para se trabalhar em diversas áreas técnicas focado em dados. Há uma grande possibilidade de crescimento pessoal, profissional e técnico, aonde é sempre exigido o melhor de você.
 
-Pablo
-> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
-
 ### "Negativas" (pontos de atenção)
 
 Alan
@@ -51,9 +48,6 @@ Rafael F.
 Maurício
 > O fato de a maioria dos projetos ainda não terem sido lançados pode passar uma impressão de trabalhar e não ver o resultado, o que exige do profissional alta capacidade de visualização de todo o cenário em que se está inserido e entender o fluxo de como as coisas devem funcionar.
 
-Pablo
-> Ter que se doutrinar a seguir um plano de estudos com conteúdos específicos, o qual é traçado no início do ano e deve ser seguido durante o ano todo é bem difícil. Já estudo tantas tecnologias, frameworks e linguagens no meu dia a dia que fica difícil conseguir inserir mais alguma coisa nessa rotina.
-
 ## Já trabalharam conosco
 
 ### Positivas
@@ -61,7 +55,12 @@ Pablo
 Arthur
 > A Simbiose é um lugar singular no quesito desenvolvimento pessoal e profissional, especialmente o primeiro. Lá você terá grandes oportunidades de crescer e será fortemente estimulado e cobrado por isso. Alguns exemplos: a empresa paga cursos, libera para conferencias, exige plano de metas (pessoais e técnicos) semestral, exige uma autocrítica semanal, exige um estudo semanal de desenvolvimento pessoal, entre outros.
 
+Pablo
+> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
 ### "Negativas" (pontos de atenção)
 
 Arthur
 > Parte da cultura é estimular e extrair 110+% dos empreendedores (não se usa a palavra funcionário), então é relativamente comum/esperado se sobrecarregar. Mesmo que você esteja conseguindo cumprir os prazos acordados, logo o nível esperado vai subir e o ciclo se repete. Não é para todo mundo, pois literalmente não existe zona de conforto.
+
+Pablo
+> Ter que se doutrinar a seguir um plano de estudos com conteúdos específicos, o qual é traçado no início do ano e deve ser seguido durante o ano todo é bem difícil. Já estudo tantas tecnologias, frameworks e linguagens no meu dia a dia que fica difícil conseguir inserir mais alguma coisa nessa rotina.
