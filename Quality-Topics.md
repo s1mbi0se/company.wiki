@@ -172,7 +172,6 @@ O Software usado para desenhar as imagens acima foi o Skitch:
 https://evernote.com/intl/pt-br/skitch/
 
 # Pautas Futuras
-- Organização de tarefas (trello, asana, pivotal, etc)
 - Planejamento de tarefas (dificuldade e tempo)
 - Padrão de documentação
 - Padronização de código (nas várias linguagens)
