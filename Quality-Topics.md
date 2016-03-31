@@ -10,8 +10,8 @@
             - [GUI](#gui)
     - [Organização de tarefas](#organização-de-tarefas)
         - [Listas](#listas)
-        - [Tipos de tarefas e etiquetas](#tipos-de-tarefas-e-etiquetas)
             - [Lista bônus](#lista-bônus)
+        - [Tipos de tarefas e etiquetas](#tipos-de-tarefas-e-etiquetas)
         - [Ordem, prioridade e versão](#ordem-prioridade-e-versão)
         - [Detalhe de uma tarefa](#detalhe-de-uma-tarefa)
         - [Exemplo de fluxo de uma versão](#exemplo-de-fluxo-de-uma-versão)
@@ -85,8 +85,14 @@ A imagem abaixo ilustra as listas ou colunas que usamos para a nossa estrutura.
 - **Done - Develop:** Contem tarefas que foram finalizadas e se encontram no branch `develop` (vide Git Flow), ou seja, ainda não foram lançadas em uma versão
 - **Done - Master:** Contem tarefas que foram finalizadas e se encontram no branch `master`, ou seja, já foram lançadas em uma versão
 
-O fluxo das tarefas devem seguir a seguinte ordem:
+O fluxo das tarefas devem seguir a seguinte ordem:  
 Backlog -> In Progress -> Done - Develop - Done - Master
+
+#### Lista bônus
+
+A lista "Icebox" serve para armazenar idéias e pensamentos de funcionalidades futuras do produto, que PODEM ou NÃO entrar no "Backlog", para aí sim, vir a serem executadas. É interessante sempre que alguma idéia surgir, coloca-la no "Icebox", assim ela não será "perdida".
+
+[[images/quality-topics/Board_lists2.png]]
 
 ### Tipos de tarefas e etiquetas
 Para melhor ilustrar o que cada tarefa é, vamos usar um conjunto padronizado de cores. A imagem abaixo mostra tarefas cadastradas com uma etiqueta associada, uma etiqueta é representada por uma cor.
@@ -102,13 +108,6 @@ Significado das etiquetas:
 - **BUG:** Um defeito existente no produto que precisa ser corrigido.
 - **DOC:** Uma parte da documentação que precisa ser escrita na wiki.
 - **CHORE:** Uma tarefa pontual, não necessariamente ligado ao código, por exemplo: Configuração de um servidor, criação do Dockerfile, cadastro de SSL no domínio.
-
-#### Lista bônus
-
-A lista "Icebox" serve para armazenar idéias e pensamentos de funcionalidades futuras do produto, que PODEM ou NÃO entrar no "Backlog", para aí sim, vir a serem executadas. É interessante sempre que alguma idéia surgir, coloca-la no "Icebox", assim ela não será "perdida".
-
-[[images/quality-topics/Board_lists2.png]]
-
 
 ### Ordem, prioridade e versão
 
