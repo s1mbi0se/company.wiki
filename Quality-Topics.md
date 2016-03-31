@@ -1,12 +1,21 @@
-# Índice
+# Table of Contents
 <!-- MarkdownTOC autolink=true bracket=round depth=4 -->
 
 - [Regras atuais](#regras-atuais)
     - [Versioning e Branching](#versioning-e-branching)
-        - [Padronização](#padronização)
+        - [Padronização dos nomes dos branches](#padronização-dos-nomes-dos-branches)
+        - [Padronização de arquivo da release](#padronização-de-arquivo-da-release)
         - [Ferramenta git flow](#ferramenta-git-flow)
             - [Nota sobre a inicialização](#nota-sobre-a-inicialização)
             - [GUI](#gui)
+    - [Organização de tarefas](#organização-de-tarefas)
+        - [Listas](#listas)
+        - [Tipos de tarefas e etiquetas](#tipos-de-tarefas-e-etiquetas)
+            - [Lista bônus](#lista-bônus)
+        - [Ordem, prioridade e versão](#ordem-prioridade-e-versão)
+        - [Detalhe de uma tarefa](#detalhe-de-uma-tarefa)
+        - [Exemplo de fluxo de uma versão](#exemplo-de-fluxo-de-uma-versão)
+        - [Software](#software)
 - [Pautas Futuras](#pautas-futuras)
 - [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
@@ -35,7 +44,7 @@ http://danielkummer.github.io/git-flow-cheatsheet/index.pt_BR.html
 Descrição mais detalhada da ferramenta:  
 https://github.com/nvie/gitflow
 
-### Padronização
+### Padronização dos nomes dos branches
 Para manter a organização dos repositórios de forma consistentes entre todos os projetos, devemos aplicar o padrão seguinte (o mesmo sugerido pelo git flow):
 
 - **Production releases branch:** `master`
@@ -43,6 +52,11 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Feature branches:** `feature/nome-da-feature`
 - **Release branches:** `release/x.x.x`
 - **Hotfix branches:** `hotfix/nome-do-bug`
+
+### Padronização de arquivo da release
+Todo repositório deve ter em sua raiz um arquivo chamada `CHANGELOG.md`, esse arquivo vai conter... continua
+
+No Git Flow existe um passo que é a criação da release. Na criação da release, é criado um branch `release/x.x.x`. Nesse momen
 
 ### Ferramenta git flow 
 Embora não seja obrigatório, é sugerido que se use a ferramenta `git flow` para gerenciar o trabalho no repositório, pois ela disponibiliza alguns comandos para diminuir o "trabalho braçal" que o modelo impõe.
@@ -55,6 +69,106 @@ Ao iniciar o git flow com o comando `git flow init` (ver link anterior), ele mes
 #### GUI
 Uma sugestão de ferramenta de GUI para o Git Flow é o http://www.gitkraken.com/
 
+## Organização de tarefas
+Para padronizar a organização de tarefas e evitar que ao início de um projeto cada time tenha que pensar num modo próprio, vamos descrever nesse tópico uma estrutura de organização de tarefas para aumentar a produtividade e se encaixar com o modelo do Git Flow. Para isso, usaremos o Trello, que conta com boa parte das funcionalides que precisamos para que o desenvolvimento seja fluido.
+
+
+### Listas
+A imagem abaixo ilustra as listas ou colunas que usamos para a nossa estrutura.
+
+[[images/quality-topics/Board_lists1.png]]
+
+- **Backlog:** Contem todas as tarefas a serem feitas.
+- **In Progress:** Contem todas as tarefas sendo feitas atualmente.
+- **Done - Develop:** Contem tarefas que foram finalizadas e se encontram no branch `develop` (vide Git Flow), ou seja, ainda não foram lançadas em uma versão
+- **Done - Master:** Contem tarefas que foram finalizadas e se encontram no branch `master`, ou seja, já foram lançadas em uma versão
+
+O fluxo das tarefas devem seguir a seguinte ordem:
+Backlog -> In Progress -> Done - Develop - Done - Master
+
+### Tipos de tarefas e etiquetas
+Para melhor ilustrar o que cada tarefa é, vamos usar um conjunto padronizado de cores. A imagem abaixo mostra tarefas cadastradas com uma etiqueta associada, uma etiqueta é representada por uma cor.
+
+[[images/quality-topics/Tasks_board.png]]
+
+Significado das etiquetas:
+
+[[images/quality-topics/Tags.png]]
+
+- **FEATURE:** Representa uma nova funcionalidade a ser adicionada ao produto.
+- **RELEASE:** Representa uma versão específica, não é uma tarefa a ser feita, mas um marco a ser alcançado (mais detalhes sobre seu uso a seguir).
+- **BUG:** Um defeito existente no produto que precisa ser corrigido.
+- **DOC:** Uma parte da documentação que precisa ser escrita na wiki.
+- **CHORE:** Uma tarefa pontual, não necessariamente ligado ao código, por exemplo: Configuração de um servidor, criação do Dockerfile, cadastro de SSL no domínio.
+
+#### Lista bônus
+
+A lista "Icebox" serve para armazenar idéias e pensamentos de funcionalidades futuras do produto, que PODEM ou NÃO entrar no "Backlog", para aí sim, vir a serem executadas. É interessante sempre que alguma idéia surgir, coloca-la no "Icebox", assim ela não será "perdida".
+
+[[images/quality-topics/Board_lists2.png]]
+
+
+### Ordem, prioridade e versão
+
+A ordem em que as tarefas estão dispostas devem representar a prioridade em que devem ser executadas, conforme a seta vermelha da imagem:
+
+[[images/quality-topics/Tasks_priority1.png]]
+
+Mais especificamente, as tarefas devem ser feitas tendo como meta alcançar a próxima versão. Conforme a seta verde da imagem:
+
+[[images/quality-topics/Tasks_priority2.png]]
+
+Logo, na imagem de exemplo, você não deveria começar a fazer a "Feature 3" se todas as tarefas antes da "Versão 0.1" não tiverem sido concluídas e chegado até o "Done - Master".
+
+Imagem para ser usada como exemplo nas dúvidas abaixo:
+[[images/quality-topics/Tasks_priority3.png]]
+
+**Dúvida:** Como vou saber em qual versão está a tarefa que estou fazendo?  
+**Resposta:** Seguindo o exemplo da imagem acima: Se existem features na lista "In Progress" e a "Versão 0.1" está no "Backlog", isso quer dizer a "Versão 0.1" ainda não foi lançada e que você está trabalhando nela.
+
+**Dúvida:** E se todas as tarefas da "Versão 0.1" já estiverem alocadas, não posso pegar uma seguinte?  
+**Resposta:** Pode sim, só tenha em mente que você estará fazendo algo de uma versão futura, e portanto ela não poderá ser colocada em "Done - Develop" e "Done - Master" até que as tarefas da "Versão 0.1" tenham sido lançadas.
+
+### Detalhe de uma tarefa
+O Trello já conta com diversas funcionalidades que podemos usar para trabalhar melhor com uma tarefa. Confira a imagem:
+
+[[images/quality-topics/Task_detail.png]]
+
+Você pode (e deve) fornecer o máximo de detalhes possível sobre a tarefa na descrição, para auxiliar outros desenvolvedores e você mesmo no futuro.
+
+A tarefa também conta com a opção de:
+
+- Adicionar checklists
+- Data de entrega
+- Membros que fazem parte da tarefa
+- Comentários e menções entre os membros da equipe
+- Anexação de arquivos
+
+### Exemplo de fluxo de uma versão
+
+**Passo 1:** Tarefas "Feature 1" e "Feature 2" passam da lista "Backlog" para "In Progress" e começam a serem executadas.
+
+[[images/quality-topics/Task_flow_1.png]]
+
+**Passo 2:** Tarefas "Feature 1" e "Feature 2" são finalizadas e passam da lista "In Progress" para "Done - Develop". Tarefa "Documentação Instalação" passa da lista "Backlog" para "In Progress" e começa a serem executadas.
+
+[[images/quality-topics/Task_flow_2.png]]
+
+**Passo 3:** Tarefa "Documentação Instalação" é finalizada e passa da lista "In Progress" para "Done - Develop"
+
+[[images/quality-topics/Task_flow_3.png]]
+
+**Passo 4:** Como todas as tarefas da "Versão 0.1" foram finalizadas (já estão no branch `develop`, elas passam da lista "Done - Develop" para "Done - Master", e a tarefa RELEASE "Versão 0.1" passa do "Backlog" para o "Done - Master". Isso deve ser feito em conjunto com a ferramente de lançamento de versão do Git Flow. E assim, oficialmente a "Versão 0.1" está finalizada e lançada. Detalhe: A versão passa a ficar na parte superior da lista "Done - Master" para deixar claro que é a mais recente.
+
+[[images/quality-topics/Task_flow_4.png]]
+
+**Outro fluxo:** Nessa imagem os passos são pulados direto para o último, para exemplificar uma nova versão lançada. Dessa vez, a "Versão 0.5" é a mais nova, e para ser alcançada foram feitas as tarefas "Feature 3" e "Feature 4", evidentemente tendo passado por todo o fluxo normal.
+
+[[images/quality-topics/Task_flow_5.png]]
+
+### Software
+O Software usado para desenhar as imagens acima foi o Skitch:  
+https://evernote.com/intl/pt-br/skitch/
 
 # Pautas Futuras
 - Organização de tarefas (trello, asana, pivotal, etc)
