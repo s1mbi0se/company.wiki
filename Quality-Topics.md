@@ -70,8 +70,10 @@ Ao iniciar o git flow com o comando `git flow init` (ver link anterior), ele mes
 Uma sugestão de ferramenta de GUI para o Git Flow é o http://www.gitkraken.com/
 
 ## Organização de tarefas
+
 Para padronizar a organização de tarefas e evitar que ao início de um projeto cada time tenha que pensar num modo próprio, vamos descrever nesse tópico uma estrutura de organização de tarefas para aumentar a produtividade e se encaixar com o modelo do Git Flow. Para isso, usaremos o Trello, que conta com boa parte das funcionalides que precisamos para que o desenvolvimento seja fluido.
 
+OBS: O fluxo e o formato das listas foi em sua maior parte inspirado no PivotalTracker, um ótimo gerenciador de tarefas de projetos tecnológicos. Que utiliza um fluxo rígido, focado e bem estruturado.
 
 ### Listas
 A imagem abaixo ilustra as listas ou colunas que usamos para a nossa estrutura.
