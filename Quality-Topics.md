@@ -16,6 +16,12 @@
         - [Detalhe de uma tarefa](#detalhe-de-uma-tarefa)
         - [Exemplo de fluxo de uma versão](#exemplo-de-fluxo-de-uma-versão)
         - [Software](#software)
+    - [Padrões de API](#padrões-de-api)
+        - [Padrões de status HTTP](#padrões-de-status-http)
+        - [Mensagem de retorno de sucesso](#mensagem-de-retorno-de-sucesso)
+        - [Mensagem de retorno de erro](#mensagem-de-retorno-de-erro)
+            - [Especificação](#especificação)
+            - [Exemplos](#exemplos)
 - [Pautas Futuras](#pautas-futuras)
 - [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
@@ -170,6 +176,103 @@ A tarefa também conta com a opção de:
 ### Software
 O Software usado para desenhar as imagens acima foi o Skitch:  
 https://evernote.com/intl/pt-br/skitch/
+
+## Padrões de API
+Nesta seção serão descritos diversos padrões para uso de APIs.  
+**Motivação:** Conformidade entre todos os projetos da Simbiose, tendo como consequência um conhecimento coletivo sobre o assunto. Se a pessoa sabe como funciona a API de um produto, consequentemente já sabe como funciona todos os outros.
+
+### Padrões de status HTTP
+Independe dos padrões internos de mensagem de retorno de API (descritos abaixo), sua aplicação deve seguir a risca os padrões de status de requisições HTTP. Ou seja, se um link não foi encontrado, status deve ser `404`, se a requisição teve sucesso, deve ser `200`, e assim por diante.
+
+Segue uma lista de referência para se estudar os status HTTP:
+
+- https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
+- https://httpstatuses.com/
+- http://falcon.readthedocs.org/en/latest/api/status.html
+ 
+
+### Mensagem de retorno de sucesso
+A mensagem de retorno de uma chamada a API deve ser sempre um `JSON`.  
+As chaves e valores retornadas nesse `JSON` são totalmente dependentes de cada aplicação.
+
+### Mensagem de retorno de erro
+A mensagem de retorno de uma chamada a API - quando resulta em erro - deve ter um formato específico.
+
+O formato foi inspirado em diversos formatos usado no mercado, em especial ao formato do twitter: https://dev.twitter.com/overview/api/response-codes
+
+#### Especificação
+O retorno deve ser um `JSON` com a chave `errors` contendo uma lista de `objects` (ou `dict`, `hashtable`, etc, depende da linguagem).  
+
+Cada `dict` da lista deve possuir as chaves: `message` e `code` obrigatoriamente.
+
+Os valores de `code` e `message` são dependentes de cada aplicação. Apesar disso, alguns valores podem ser definidos para serem usados como padrão em algumas situações comuns a todos os projetos, como por exemplo erros de autenticação e autorização.
+
+As chaves `more_info` e `reference` são opcionais.
+
+O valor de `more_info` pode ser de qualquer tipo (`string`, `JSON`), e deve conter informações que deixem mais claro o erro, por exemplo: para qual entidade ou id de objeto aconteceu aquele erro.
+
+O valor de `reference` deve ser um link para a documentação da API com uma descrição mais detalhada do erro e possíveis soluções.
+
+**Resumo:**  
+
+- `code`: Obrigatório. Inteiro. Faixa de valores: 0 a 99.
+- `message`: Obrigatório. String. Tamanho máximo: 200 caracteres.
+- `more_info`: Opcional. Qualquer objeto (`string`, `JSON`, etc).
+- `reference`: Opcional. String. Tamanho máximo: 200 caracteres.
+
+#### Exemplos
+
+*Somente com chaves obrigatórias.*
+
+```json
+{
+    "errors":
+        [{
+            "message": "Missing token",
+            "code": 10
+        }]
+}
+```
+
+*Com chaves opcionais*
+
+```json
+{
+    "errors":
+        [{
+            "message": "Sorry, that page does not exist",
+            "code": 30,
+            "more_info": {"resource_id": 42},
+            "reference": "http://product.site/doc/api/errors/30"
+        }]
+}
+```
+
+*Com múltiplos erros*
+```json
+{
+    "errors":
+        [{
+            "message": "Sorry, that page does not exist",
+            "code": 30,
+            "more_info": {"resource_id": 40},
+            "reference": "http://product.site/doc/api/errors/30"
+        },
+        {
+            "message": "Sorry, that page does not exist",
+            "code": 30,
+            "more_info": {"resource_id": 41},
+            "reference": "http://product.site/doc/api/errors/30"
+        }
+        ,{
+            "message": "Sorry, that page does not exist",
+            "code": 30,
+            "more_info": {"resource_id": 42},
+            "reference": "http://product.site/doc/api/errors/30"
+        }]
+}
+```
+
 
 # Pautas Futuras
 - Planejamento de tarefas (dificuldade e tempo)
