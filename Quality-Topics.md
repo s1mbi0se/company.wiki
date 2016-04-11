@@ -281,5 +281,5 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
 
 # Pautas sugeridas pela equipe
 
-- Exemplo 1
+- Portela: Colocar bibliotecas que podem ser reutilizadas em outros projetos em um repositório comum ou disponibilizar como pacotes em um pip da Simbiose
 
