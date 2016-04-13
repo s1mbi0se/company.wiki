@@ -44,12 +44,6 @@ Cada participante poderá levantar pontos de discussão pertinentes ao conteúdo
 
 Na quarta-feira da segunda e da última semana do mês, de 19h30 as 20h00 (horário de Brasília). No primeiro encontro, discutiremos cerca de 50% do livro e no último, o restante.
 
-## Participantes:  
-
-Através do link abaixo (disponível apenas para pessoas da Simbiose), é possível visualizar todos as pessoas que estão participando do Clube de Leitura da Simbiose, bem como o livro que está sendo lido atualmente:
-
-[Participantes do Clube de Leitura da Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1MhyTKgonUo6lS1Wpgctkyyi1jmrlhdCS6GxI_nE33fk/edit?usp=sharing)
-
 ## Registro de leitura:
 
 Para incentivar todos do clube a manterem suas leituras em dia, criamos o sistema de registro de leitura. Ao início ou final do dia, o participante deve inserir a última página ou a porcentagem do livro lida. Assim, podemos sempre visualizar o nosso progresso na leitura e incentivar os outros participantes a manterem suas metas.
@@ -61,6 +55,12 @@ Para incentivar todos do clube a manterem suas leituras em dia, criamos o sistem
 Caso deseje participar do Clube de Leitura da Simbiose, basta preencher o formulário abaixo e estar presente virtualmente no dia e horário marcado para a reunião do grupo:
 
 [Formulário de Inscrição no Clube de Leitura da Simbiose] (https://docs.google.com/a/simbioseventures.com/forms/d/1Mibi1uRLK2TOhoSWDaKksjYNPjkNOuiRN10RBW61cfU/viewform?usp=send_form)
+
+## Participantes:  
+
+Através do link abaixo (disponível apenas para pessoas da Simbiose), é possível visualizar todos as pessoas que estão participando do Clube de Leitura da Simbiose, bem como o livro que está sendo lido atualmente:
+
+[Participantes do Clube de Leitura da Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1MhyTKgonUo6lS1Wpgctkyyi1jmrlhdCS6GxI_nE33fk/edit?usp=sharing)
 
 ## Referências:
 
