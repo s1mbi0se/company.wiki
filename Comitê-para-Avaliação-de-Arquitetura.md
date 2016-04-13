@@ -17,6 +17,7 @@ Esse comitê foi criado para que todos os padrões de arquitetura, qualidade e r
 
 **Para a reunião do comitê, o(s) líder(es) do novo projeto deve(m):**
 
+0. Introdução do projeto, principais componentes e conceitos importantes do projeto.
 1. Apresentar quais são os fluxos sistêmicos realizados pelo novo produto ou projeto que será criado;  
 2. Apresentar quais são os componentes individuais dos fluxos sistêmicos e suas respectivas responsabilidades e objetivos dentro do fluxo;  
 3. Demonstrar que o projeto não apresenta nenhum "[single point of failure] (https://en.wikipedia.org/wiki/Single_point_of_failure)" na arquitetura;  
