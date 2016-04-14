@@ -4,7 +4,6 @@
 - [Regras atuais](#regras-atuais)
     - [Versioning e Branching](#versioning-e-branching)
         - [Padronização dos nomes dos branches](#padronização-dos-nomes-dos-branches)
-        - [Padronização de arquivo da release](#padronização-de-arquivo-da-release)
         - [Ferramenta git flow](#ferramenta-git-flow)
             - [Nota sobre a inicialização](#nota-sobre-a-inicialização)
             - [GUI](#gui)
@@ -58,11 +57,6 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Feature branches:** `feature/nome-da-feature`
 - **Release branches:** `release/x.x.x`
 - **Hotfix branches:** `hotfix/nome-do-bug`
-
-### Padronização de arquivo da release
-Todo repositório deve ter em sua raiz um arquivo chamada `CHANGELOG.md`, esse arquivo vai conter... continua
-
-No Git Flow existe um passo que é a criação da release. Na criação da release, é criado um branch `release/x.x.x`. Nesse momen
 
 ### Ferramenta git flow 
 Embora não seja obrigatório, é sugerido que se use a ferramenta `git flow` para gerenciar o trabalho no repositório, pois ela disponibiliza alguns comandos para diminuir o "trabalho braçal" que o modelo impõe.
