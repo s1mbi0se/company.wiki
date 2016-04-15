@@ -9,11 +9,8 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 
 ## Funcionamento:
 
-**Frequência de encontros?**  
-Duas vezes ao mês.
-
-**Duração dos encontros?**  
-30 minutos.
+**Dias e horários do encontro?**  
+Na quinta-feira da segunda e da última semana do mês, de 19h30 as 20h00 (horário de Brasília). No primeiro encontro, discutiremos acerca da primeira metade do livro e no último, o restante.
 
 **Quem pode participar?**  
 Todos que tiverem interesse.
@@ -39,10 +36,6 @@ Cada participante poderá levantar pontos de discussão pertinentes ao conteúdo
 - Enviar lembretes aos participantes;
 - Encorajar diálogos com todos os participantes;
 - Ler completamente o livro proposto e definir possíveis pontos de discussão.
-
-## Data e horário:  
-
-Na quarta-feira da segunda e da última semana do mês, de 19h30 as 20h00 (horário de Brasília). No primeiro encontro, discutiremos cerca de 50% do livro e no último, o restante.
 
 ## Registro de leitura:
 
