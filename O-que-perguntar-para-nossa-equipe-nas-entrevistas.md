@@ -1,6 +1,6 @@
 Participar de um processo de seleção em empresas é praticamente o mesmo que participar de um ["speed dating"] (https://en.wikipedia.org/wiki/Speed_dating), onde você precisa em alguns poucos minutos obter informações importantes sobre aquela pessoa que possui interesse em conhecer melhor ou namorar. Para nós, entrar em uma nova empresa é como começar um novo namoro.
 
-Diante disso, para lhe ajudar a tomar a decisão certa, preparamos algumas perguntas que acreditamos ser pertinentes e interessantes para você nos perguntar durante nosso "speed dating", o que te possibilitará ter mais certeza se somos ou não a empresa ideal para você. Se você tem contato com alguém da nossa equipe atual, sugerimos que também faça essas mesmas perguntas a essa(s) pessoa(s).
+Diante disso, para lhe ajudar a tomar a decisão certa, preparamos algumas perguntas que acreditamos ser pertinentes e interessantes para você nos perguntar durante nosso "speed dating", o que te possibilitará ter mais certeza se somos ou não a empresa ideal para você. Se você tem contato com alguém da nossa equipe atual, sugerimos que também faça essas perguntas para ele/ela.
 
 Assim como no "speed dating", você provavelmente não terá tempo suficiente para fazer todas as perguntas abaixo, portanto é fundamental que você selecione umas 3 ou 5 que são realmente importantes para você.
 
