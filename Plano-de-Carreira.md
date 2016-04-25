@@ -1,8 +1,8 @@
-Como descrito em detalhes na página que explica sobre nossa [cultura de remuneração e crescimento] (https://github.com/s1mbi0se/company/wiki/Nossa%20Cultura#cultura-sobre-remunera%C3%A7%C3%A3o-e-crescimento), [nosso sonho] (nosso sonho) é "incentivar e apoiar bons desenvolvedores a empreender, para que eles possam, através de dados e tecnologia, gerar um impacto positivo na vida de milhares de pessoas e empresas, conquistando consequentemente sua independência financeira".
+Como descrito em detalhes na página que explica sobre nossa [cultura de remuneração e crescimento] (https://github.com/s1mbi0se/company/wiki/Nossa%20Cultura#cultura-sobre-remunera%C3%A7%C3%A3o-e-crescimento), [nosso sonho] (nosso sonho) é "trabalhar com brasileiros incríveis na criação de empresas bilionárias, que melhorem a vida de pessoas e empresas, através de inteligência de dados".
 
 Ainda assim, enquanto cada pessoa da nossa equipe aprende, evolui e se prepara para empreender e lançar suas próprias iniciativas, criamos um plano de carreira que serve como base para o crescimento da remuneração dentro da empresa.
 
-É muito importante ressaltar que não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "independência financeira" e, consequentemente, a concretização do [nosso sonho] (nosso sonho).
+É muito importante ressaltar que não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "criação de empresas bilionárias" e, consequentemente, a concretização do [nosso sonho] (nosso sonho).
 
 ## O plano de carreira
 
