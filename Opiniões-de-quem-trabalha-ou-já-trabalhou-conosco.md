@@ -58,6 +58,13 @@ Arthur
 Pablo
 > Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
 
+Pablo
+> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
+
+Alfredo
+> Acho que o melhor ponto da Simbiose são as pessoas, pessoal muito bom, disposto a te ajudar, compartilhar conhecimento. Apesar de um ambiente bem corrido, isso te faz evoluir bastante. Além de te permitir tomar decisões, evoluir o seu lado de "líder".
+
+
 ### "Negativas" (pontos de atenção)
 
 Arthur
@@ -65,3 +72,6 @@ Arthur
 
 Pablo
 > Ter que se doutrinar a seguir um plano de estudos com conteúdos específicos, o qual é traçado no início do ano e deve ser seguido durante o ano todo é bem difícil. Já estudo tantas tecnologias, frameworks e linguagens no meu dia a dia que fica difícil conseguir inserir mais alguma coisa nessa rotina.
+
+Alfredo
+> Possui uma cultura de empreendedorismo muito forte, aonde todos devem seguir, mesmo você fazendo o seu trabalho. Me senti muitas vezes saindo do foco de ter meu trabalho feito para pensar em empreendedorismo e outras coisas do gênero. Além de algumas vezes me sentir sobrecarregado, mas isso em todo lugar tem.
