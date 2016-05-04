@@ -274,6 +274,5 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
 - Padronização de código (nas várias linguagens)
 
 # Pautas sugeridas pela equipe
-
-- Portela: Colocar bibliotecas que podem ser reutilizadas em outros projetos em um repositório comum ou disponibilizar como pacotes em um pip da Simbiose
+- 
 
