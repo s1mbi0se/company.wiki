@@ -372,5 +372,4 @@ Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recurso
 
 # Pautas sugeridas pela equipe
 - Padronização dos containers Docker (Décio)
-- 
 
