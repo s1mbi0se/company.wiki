@@ -21,6 +21,12 @@
         - [Mensagem de retorno de erro](#mensagem-de-retorno-de-erro)
             - [Especificação](#especificação)
             - [Exemplos](#exemplos)
+- [Informações confidênciais e/ou sensíveis](#informações-confidênciais-eou-sensíveis)
+- [Arquivo de configuração](#arquivo-de-configuração)
+    - [Descrição e motivação](#descrição-e-motivação)
+    - [Formato do arquivo](#formato-do-arquivo)
+    - [Arquivo sample](#arquivo-sample)
+    - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
 - [Pautas Futuras](#pautas-futuras)
 - [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
@@ -267,6 +273,97 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
 }
 ```
 
+# Informações confidênciais e/ou sensíveis
+
+**Regra obrigatória e não negociável:** Informações confidênciais não devem em hipótese alguma serem commitadas ou adicionadas ao repositório. 
+
+Tipos de informações confidênciais ou sensíveis:
+
+- Usuário e senha de bancos e serviços (ex: usuário e senha de um banco SQL)
+- Endereços IP de bancos e serviços (ex: IP de um banco SQL)
+- Chaves de APIs e serviços (ex: chave de acesso a uma API de envio de e-mail)
+
+Essas informações devem ficar em um arquivo de configuração não commitado (padrão descrito a seguir). 
+
+Esse arquivo de configuração vai ficar na máquina dos desenvolvedores contendo informações de serviços teste, mas não de produção. O arquivo que contém informações de produção deve ficar nos servidores de produção.
+
+# Arquivo de configuração
+
+## Descrição e motivação
+O arquivo de configuração serve para armazenar qualquer informação que depende do ambiente onde a aplicação é executada. 
+
+Por exemplo: nos ambientes de desenvolvimento, teste, staging e em produção os dados de acesso a um banco de dados são diferentes. 
+- Em **produção** os dados são "reais" e o banco roda o tempo todo, não devendo ser usado para testes.
+- Em **desenvolvimento** os dados são inseridos pelo programador em um banco rodando em sua máquina. 
+- Em **teste** os dados são mais voláteis, sendo criados e apagados a medida que os testes automatizados são executados. 
+
+Para que essa orquestra toque sem conflitar uns ambientes com os outros, é importante utilizar recursos diferentes, e que requerem portanto, acessos diferentes.
+
+## Formato do arquivo
+Para propósitos de padronização, o formato que deve ser usado para configuração é o `JSON`.
+
+## Arquivo sample
+Apesar do arquivo com dados reais não ser colocado no repositório, deve ser colocado um arquivo de exemplo com dados pré-preenchidos para funcionar em um ambiente de desenvolvimento.
+
+Exemplo de arquivo: `config.json.sample`
+
+```json
+{
+    "backend_api_address" : "http://localhost:8080",
+    "service_xyz_key": "a0b1c2d3",
+    "database": {
+        "host": "127.0.0.1",
+        "port": 3306,
+        "database": "project_db",
+        "user": "root",
+        "password": "1234",
+        "sqlalchemy_driver": "mysql+mysqldb",
+    },
+    "aerospike": {
+        "hosts": [
+            ["0.0.0.0", 3000]
+        ],
+        "namespace": "test",
+    }
+}
+```
+
+Ao iniciar o desenvolvimento de um projeto, o primeiro passo é copiar o arquivo de exemplo e criar um arquivo de configuração novo:
+
+`$ cp config.json.sample config.json`
+
+O `config.json` **não** deve ser versionado e já pode ficar configurado no `.gitignore`.
+
+## Acesso às configurações dentro do projeto
+
+Para acessar as configurações definidas no arquivo, primeiramente você deve colocar o caminho do arquivo em uma variável de ambiente, exemplo:
+
+`$ export PROJECTX_CONFIG=/path/to/config.json`
+
+Então, em um arquivo da aplicação você deve carregar o arquivo de configuração:
+
+*(preferêncialmente em um `__init__.py`, somente no start da aplicação)*
+
+```python
+import json
+import os
+
+CONFIG_FILE = os.environ.get('PROJECTX_CONFIG', 'config.json')
+with open(CONFIG_FILE) as file_pointer:
+    config = json.load(file_pointer)
+```
+
+Para acessar as configurações, basta utilizar a variável `config` como um `dict` comum. Você normalmente vai acessa-la importando através de outros módulos. Exemplo:
+
+```python
+from myproject import config
+
+service = ExternalService(config.get("service_xyz_key"))
+
+aerospike_client = aerospike.client(config.get('aerospike')).connect()
+```
+
+Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recursos utilizados em cada ambiente diferente.
 
 # Pautas Futuras
 - Planejamento de tarefas (dificuldade e tempo)
@@ -274,5 +371,6 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
 - Padronização de código (nas várias linguagens)
 
 # Pautas sugeridas pela equipe
+- Padronização dos containers Docker (Décio)
 - 
 
