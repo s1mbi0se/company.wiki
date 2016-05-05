@@ -342,7 +342,7 @@ Para acessar as configurações definidas no arquivo, primeiramente você deve c
 
 Então, em um arquivo da aplicação você deve carregar o arquivo de configuração:
 
-*(preferêncialmente em um `__init__.py`, somente no start da aplicação)*
+*(preferencialmente em um `__init__.py`, somente no start da aplicação)*
 
 ```python
 import json
