@@ -21,7 +21,7 @@
         - [Mensagem de retorno de erro](#mensagem-de-retorno-de-erro)
             - [Especificação](#especificação)
             - [Exemplos](#exemplos)
-- [Informações confidênciais e/ou sensíveis](#informações-confidênciais-eou-sensíveis)
+- [Informações confidenciais e/ou sensíveis](#informações-confidenciais-eou-sensíveis)
 - [Arquivo de configuração](#arquivo-de-configuração)
     - [Descrição e motivação](#descrição-e-motivação)
     - [Formato do arquivo](#formato-do-arquivo)
@@ -273,11 +273,11 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
 }
 ```
 
-# Informações confidênciais e/ou sensíveis
+# Informações confidenciais e/ou sensíveis
 
-**Regra obrigatória e não negociável:** Informações confidênciais não devem em hipótese alguma serem commitadas ou adicionadas ao repositório. 
+**Regra obrigatória e não negociável:** Informações confidenciais não devem em hipótese alguma serem commitadas ou adicionadas ao repositório. 
 
-Tipos de informações confidênciais ou sensíveis:
+Tipos de informações confidenciais ou sensíveis:
 
 - Usuário e senha de bancos e serviços (ex: usuário e senha de um banco SQL)
 - Endereços IP de bancos e serviços (ex: IP de um banco SQL)
