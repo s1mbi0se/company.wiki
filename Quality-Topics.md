@@ -7,6 +7,11 @@
         - [Ferramenta git flow](#ferramenta-git-flow)
             - [Nota sobre a inicialização](#nota-sobre-a-inicialização)
             - [GUI](#gui)
+    - [Code Review](#code-review)
+        - [Processo](#processo)
+        - [Quantidade de reviewers](#quantidade-de-reviewers)
+        - [O que avaliar em um Code Review](#o-que-avaliar-em-um-code-review)
+        - [Referências:](#referências)
     - [Organização de tarefas](#organização-de-tarefas)
         - [Listas](#listas)
             - [Lista bônus](#lista-bônus)
@@ -74,6 +79,57 @@ Ao iniciar o git flow com o comando `git flow init` (ver link anterior), ele mes
 
 #### GUI
 Uma sugestão de ferramenta de GUI para o Git Flow é o http://www.gitkraken.com/
+
+## Code Review
+
+O Code Review é o processo em que integrantes do time revisam o código feito "a olho nu", em busca de falhas na qualidade, padronização, bugs ou mesmo erro na lógica da feature implementada. 
+
+É algo importantíssimo para assegurar a qualidade e padronização do código e prevenir erros antes mesmo deles chegarem no branch de desenvolvimento, e consequentemente em produção.
+
+### Processo
+Adotaremos o seguinte processo: 
+
+1. Ao finalizar uma `feature` ou `hotfix`, antes de dar o `git flow feature finish xxx` você deve fazer `push` do seu `branch` (se ainda não o fez), e no github criar um Pull Request (Chamarei de PR daqui pra frente). 
+    - Dica: Se não sabe como criar um PR, veja esse link: https://help.github.com/articles/using-pull-requests/.
+2. O PR deve ser do `branch` que você acabou de desenvolver para o branch `develop`.
+3. Tendo criado o PR, repasse o link para os outros integrantes do projeto para que eles possam fazer o Review.
+4. Cada integrante deve revisar o código e fazer comentários acerca de possíveis falhas, sempre marcando o dono do código na linha em que encontrou a falha (isso pode ser feito digitando o `@` e procurando pelo nome do usuário do github). Todo esse processo deve ser feito na própria página do PR, facilitando tanto a leitura do código quanto os comentários direcionados ao dono.
+5. Ao termino do review - caso tenha encontrado algum erro - o reviewer deve comunicar seu colega, e pedir que ele verifique os comentários e corrija os erros, e que depois o comunique para que ele possa revisar novamente.
+6. O dono do código deve fazer correções em seu `branch` e dar um `push`, o PR será modificado automática, bastanto os reviewers acessarem a página de novo para ver as modificações.
+7. Caso, após as modificações, o reviewer encontrar mais erros, execute novamente o passo 5 e 6.
+8. Em caso de não existir mais nenhum erro no PR, o reviewer comunica ao dono que o código está OK e que ele pode finalizar sua `feature` ou `hotfix`. Para isso, basta que o dono do PR continue o seu `git flow` normalmente, o PR vai ser finalizado automaticamente quando o dono fizer `push` do branch `develop` modificado. Importante: Não fazer merge ou fechar o PR manualmente, pois pode atrapalhar o `flow`.
+
+### Quantidade de reviewers
+Conforme vimos no passo 8 da lista anterior, somente após o "OK" do reviewer é que o dono do branch pode finalizar sua feature.
+
+Mas quantos reviewers é necessário? Só um basta?
+
+Em times pequenos de 2 a 3 pessoas, estipulamos que o "OK" de 1 reviewer é suficiente.
+
+Em times de 4 ou mais integrantes é ideal que pelo menos 2 pessoas façam o code review.
+
+### O que avaliar em um Code Review
+Existe uma série de coisas que deve-se avaliar durante o review. Sem entrar em muitos detalhes, listo abaixo os tópicos que você deve prestar atenção:
+
+- **Padronização/Código Idiomático:** O código está fora do padrão estabelecido na empresa ou na linguagem escolhida? Ex: O código python fere princípios do PEP8?
+- **Nome**: Os nomes das funções, variáveis, etc são claros o suficiente e denotam sua utilidade? Os nomes seguem as convenções adotadas? Ex: CamelCase para javascript e java, snake_case para python.
+- **Testes do código novo:** O código acompanha testes apropriados? Ainda mais se a função é complexa e requer um cuidado especial nos valores de retorno. Ex: Uma função que faz diversos cálculos complexos deve acompanhar testes unitários para conferir se retorna os valores corretos para diversas entradas diferentes.
+- **Testes atualizados:** Se já existiam testes para o código que foi modificado, eles foram atualizados para se adequar ao novo código? Ou permaneceram os mesmos e agora podem não passar?
+- **Comentários inúteis:** Existem comentários inúteis que não deveriam estar ali?
+- **Comentários atualizados:** O código mudou mas o comentário não mudou e portanto não faz mais sentido?
+- **Performance**: O código apresenta claramente falhas de performance? Ou seja, poderia facilmente ser alterado para ser mais otimizado? (Esclarecendo: Não falo para otimizar prematuramente, mas também para não usar coisas que claramente poderiam ser substituidas facilmente e apresentar ganho de velocidade).
+- **Typos**: Um nome de variável/método/classe que está errado e claramente vai quebrar o código, mas de alguma maneira passou desapercebido.
+- **Bugs**: Algum código que por não ter sido bem testado ou ser obscuro passou desapercebido ao desenvolvedor, mas que o reviewer só ao olhar já identifica que aquilo vai gerar um erro.
+- **Erros silênciosos**: O código apresenta erros silênciosos? Ou seja, erros que não levantam exceção nem retornam mensagem para o usuário. É mesmo algo bom que esse erro em particular seja silêncioso?
+- **Código morto**: Por causa de um refactor, algum código deixou de ser usado e seria melhor remover?
+- **Documentação**: Caso exista uma documentação para uma funcionalidade do produto ou mesmo do código interno, ela foi atualizada de acordo com o novo código? 
+
+### Referências:
+- https://blogs.msdn.microsoft.com/cdndevs/2014/05/07/what-should-i-be-looking-for-during-code-reviews/
+- http://www.cio.com/article/2431554/developer/what-to-look-for-in-a-code-review.html
+- http://mikehadlow.blogspot.com.br/2009/05/what-i-look-for-in-code-review.html
+- http://blog.jetbrains.com/upsource/2015/07/23/what-to-look-for-in-a-code-review/
+- Livro grátis: https://leanpub.com/whattolookforinacodereview
 
 ## Organização de tarefas
 
