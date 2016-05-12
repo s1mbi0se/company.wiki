@@ -21,12 +21,12 @@
         - [Mensagem de retorno de erro](#mensagem-de-retorno-de-erro)
             - [Especificação](#especificação)
             - [Exemplos](#exemplos)
-- [Informações confidenciais e/ou sensíveis](#informações-confidenciais-eou-sensíveis)
-- [Arquivo de configuração](#arquivo-de-configuração)
-    - [Descrição e motivação](#descrição-e-motivação)
-    - [Formato do arquivo](#formato-do-arquivo)
-    - [Arquivo sample](#arquivo-sample)
-    - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
+    - [Informações confidenciais e/ou sensíveis](#informações-confidenciais-eou-sensíveis)
+    - [Arquivo de configuração](#arquivo-de-configuração)
+        - [Descrição e motivação](#descrição-e-motivação)
+        - [Formato do arquivo](#formato-do-arquivo)
+        - [Arquivo sample](#arquivo-sample)
+        - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
 - [Pautas Futuras](#pautas-futuras)
 - [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
@@ -273,7 +273,7 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
 }
 ```
 
-# Informações confidenciais e/ou sensíveis
+## Informações confidenciais e/ou sensíveis
 
 **Regra obrigatória e não negociável:** Informações confidenciais não devem em hipótese alguma serem commitadas ou adicionadas ao repositório. 
 
@@ -287,9 +287,9 @@ Essas informações devem ficar em um arquivo de configuração não commitado (
 
 Esse arquivo de configuração vai ficar na máquina dos desenvolvedores contendo informações de serviços teste, mas não de produção. O arquivo que contém informações de produção deve ficar nos servidores de produção.
 
-# Arquivo de configuração
+## Arquivo de configuração
 
-## Descrição e motivação
+### Descrição e motivação
 O arquivo de configuração serve para armazenar qualquer informação que depende do ambiente onde a aplicação é executada. 
 
 Por exemplo: nos ambientes de desenvolvimento, teste, staging e em produção os dados de acesso a um banco de dados são diferentes. 
@@ -299,10 +299,10 @@ Por exemplo: nos ambientes de desenvolvimento, teste, staging e em produção os
 
 Para que essa orquestra toque sem conflitar uns ambientes com os outros, é importante utilizar recursos diferentes, e que requerem portanto, acessos diferentes.
 
-## Formato do arquivo
+### Formato do arquivo
 Para propósitos de padronização, o formato que deve ser usado para configuração é o `JSON`.
 
-## Arquivo sample
+### Arquivo sample
 Apesar do arquivo com dados reais não ser colocado no repositório, deve ser colocado um arquivo de exemplo com dados pré-preenchidos para funcionar em um ambiente de desenvolvimento.
 
 Exemplo de arquivo: `config.json.sample`
@@ -334,7 +334,7 @@ Ao iniciar o desenvolvimento de um projeto, o primeiro passo é copiar o arquivo
 
 O `config.json` **não** deve ser versionado e já pode ficar configurado no `.gitignore`.
 
-## Acesso às configurações dentro do projeto
+### Acesso às configurações dentro do projeto
 
 Para acessar as configurações definidas no arquivo, primeiramente você deve colocar o caminho do arquivo em uma variável de ambiente, exemplo:
 
