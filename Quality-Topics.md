@@ -11,7 +11,7 @@
         - [Processo](#processo)
         - [Quantidade de reviewers](#quantidade-de-reviewers)
         - [O que avaliar em um Code Review](#o-que-avaliar-em-um-code-review)
-        - [Referências:](#referências)
+        - [Referências](#referências)
     - [Organização de tarefas](#organização-de-tarefas)
         - [Listas](#listas)
             - [Lista bônus](#lista-bônus)
@@ -124,7 +124,7 @@ Existe uma série de coisas que deve-se avaliar durante o review. Sem entrar em 
 - **Código morto**: Por causa de um refactor, algum código deixou de ser usado e seria melhor remover?
 - **Documentação**: Caso exista uma documentação para uma funcionalidade do produto ou mesmo do código interno, ela foi atualizada de acordo com o novo código? 
 
-### Referências:
+### Referências
 - https://blogs.msdn.microsoft.com/cdndevs/2014/05/07/what-should-i-be-looking-for-during-code-reviews/
 - http://www.cio.com/article/2431554/developer/what-to-look-for-in-a-code-review.html
 - http://mikehadlow.blogspot.com.br/2009/05/what-i-look-for-in-code-review.html
