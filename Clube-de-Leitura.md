@@ -60,3 +60,17 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 - [How to use a book club to turn your startup into a learning machine](http://techcrunch.com/2016/02/21/how-to-use-a-book-club-to-turn-your-startup-into-a-learning-machine/)
 - [Why start a reading book?](http://www.fastcompany.com/bookclub/group.html)
 - [10 tips on starting and running a successful book club](http://www.readinggroupchoices.com/reading-groups/advice-tips/10-tips-on-starting-and-running-a-book-club)
+
+## Sugestões de livros:
+* ~~Zero to One~~
+* ~~Poder do Hábito~~
+* The Lean Startup
+* The Startup Playbook
+* The Lean Enterprise
+* Gorilla Mindset Control
+* Focus: The Hidden Driver Excellence
+* What Customers Want Outcome Driven Breakthrough
+* Pai Rico, Pai Pobre
+* Crossing the Chasm
+* Como Fazer Amigos e Influenciar Pessoas
+* Purple Cow
