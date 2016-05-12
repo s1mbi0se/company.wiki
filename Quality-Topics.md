@@ -95,7 +95,7 @@ Adotaremos o seguinte processo:
 3. Tendo criado o PR, repasse o link para os outros integrantes do projeto para que eles possam fazer o Review.
 4. Cada integrante deve revisar o código e fazer comentários acerca de possíveis falhas, sempre marcando o dono do código na linha em que encontrou a falha (isso pode ser feito digitando o `@` e procurando pelo nome do usuário do github). Todo esse processo deve ser feito na própria página do PR, facilitando tanto a leitura do código quanto os comentários direcionados ao dono.
 5. Ao termino do review - caso tenha encontrado algum erro - o reviewer deve comunicar seu colega, e pedir que ele verifique os comentários e corrija os erros, e que depois o comunique para que ele possa revisar novamente.
-6. O dono do código deve fazer correções em seu `branch` e dar um `push`, o PR será modificado automática, bastanto os reviewers acessarem a página de novo para ver as modificações.
+6. O dono do código deve fazer correções em seu `branch` e dar um `push`, o PR será modificado automaticamente, bastando os reviewers acessarem a página de novo para ver as modificações.
 7. Caso, após as modificações, o reviewer encontrar mais erros, execute novamente o passo 5 e 6.
 8. Em caso de não existir mais nenhum erro no PR, o reviewer comunica ao dono que o código está OK e que ele pode finalizar sua `feature` ou `hotfix`. Para isso, basta que o dono do PR continue o seu `git flow` normalmente, o PR vai ser finalizado automaticamente quando o dono fizer `push` do branch `develop` modificado. Importante: Não fazer merge ou fechar o PR manualmente, pois pode atrapalhar o `flow`.
 
