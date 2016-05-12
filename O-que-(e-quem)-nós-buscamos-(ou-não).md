@@ -8,7 +8,7 @@ Que tipo de profissionais estamos buscando:
 Que tipo de profissionais NÃO queremos:
 - Que não tenham projetos pessoais em paralelo;  
 - Que não acreditem em meritocracia;  
-- Que sejam acomodados e sempre esperem que uma empresa invista em seu desenvolvimento técnico;  
+- Que sejam acomodados e sempre esperem que uma empresa invista em seu desenvolvimento profissional, ao invés de buscar evoluir por conta própria;  
 - Que sua prioridade de vida atual (e para os próximos 2 anos) seja ter uma "vida tranquila" (leia-se, trabalhar e estudar apenas 8 horas por dia);  
 - Que não passem algum tempo programando no final de semana por puro prazer;  
 - Que não tenham o mínimo de disciplina e organização (somos bem exigentes com isso);  
@@ -25,7 +25,7 @@ Que tipo de profissionais estamos buscando:
 Que tipo de profissionais NÃO queremos:
 - Que não tenham participado ou criado algum tipo de negócio ou projeto próprio (que resultou em sucesso ou fracasso);  
 - Que não acreditem em meritocracia;  
-- Que sejam acomodados e sempre esperem que uma empresa invista em seu desenvolvimento profissional;  
+- Que sejam acomodados e sempre esperem que uma empresa invista em seu desenvolvimento profissional, ao invés de buscar evoluir por conta própria;  
 - Que sua prioridade de vida atual (e para os próximos 2 anos) seja ter uma "vida tranquila" (leia-se, trabalhar e estudar apenas 8 horas por dia);  
 - Que não tenham lido livros sobre criação e gestão de produtos;  
 - Que não tenham o mínimo de disciplina e organização (somos bem exigentes com isso);  
