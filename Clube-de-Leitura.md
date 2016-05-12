@@ -76,3 +76,5 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * Purple Cow
 * Fast and Slow
 * O Andar de um Bêbado
+* Outliers
+* The Tipping Point
