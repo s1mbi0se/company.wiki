@@ -74,3 +74,5 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * Crossing the Chasm
 * Como Fazer Amigos e Influenciar Pessoas
 * Purple Cow
+* Fast and Slow
+* O Andar de um Bêbado
