@@ -79,3 +79,6 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * O Andar de um Bêbado
 * Outliers
 * The Tipping Point
+* Hooked
+* Fooled by Randomness
+* Startup Growth Engines
