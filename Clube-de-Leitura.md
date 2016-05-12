@@ -65,7 +65,7 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 ## Sugestões de livros:
 * ~~Zero to One~~
 * ~~Poder do Hábito~~
-* The Lean Startup
+* ~~The Lean Startup~~
 * The Startup Playbook
 * The Lean Enterprise
 * Gorilla Mindset Control
