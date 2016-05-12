@@ -3,6 +3,8 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 ## Histórico de leituras:
 
 * Livro atual: [A Startup Enxuta (Eric Ries)](https://www.amazon.com.br/Startup-Enxuta-Eric-Ries/dp/8581780040/)
+  * Primeiro encontro: até o final do capítulo 6
+  * Segundo encontro: restante do livro
 * Livro do próximo mês: [Como Fazer Amigos e Influenciar Pessoas (Dale Carnegie)](http://www.amazon.com/COMO-FAZER-AMIGOS-INFLUENCIAR-PESSOAS/dp/8504004864)
 * Livros lidos:
   * Março-Abril 2016: [O Poder do Hábito (Charles Duhigg)](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
