@@ -129,6 +129,7 @@ Existe uma série de coisas que deve-se avaliar durante o review. Sem entrar em 
 - http://www.cio.com/article/2431554/developer/what-to-look-for-in-a-code-review.html
 - http://mikehadlow.blogspot.com.br/2009/05/what-i-look-for-in-code-review.html
 - http://blog.jetbrains.com/upsource/2015/07/23/what-to-look-for-in-a-code-review/
+- http://blog.fullstory.com/2016/04/code-reviews-arent-just-for-catching-bugs/
 - Livro grátis: https://leanpub.com/whattolookforinacodereview
 
 ## Organização de tarefas
