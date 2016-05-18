@@ -1,22 +1,3 @@
-### Atualizado em 02/03/2016 com as seguintes modificações:
-
-Inicialmente o programa de estágio na Simbiose era NÃO remunerado. Como isso tende a mudar em decorrência do [PROJETO DE LEI DO SENADO nº 424, de 2012] (http://www25.senado.leg.br/web/atividade/materias/-/materia/109147) e também em decorrência da excelente sugestão que recebemos (abaixo), decidimos mudar nosso programa de estágio para REMUNERADO.
-
-**Sugestão que recebemos via email do Jorge S.:**  
-"Boa noite Gabriel,
-
-Se me permite, em decorrência das reações que vi na lista de Python e no Facebook, gostaria de fazer lhe uma sugestão.
-
-Ao invés de simplesmente fazer um estágio 100% não remunerado, por quê você não paga uma ajuda de custo mensal de uns R$ 200,00, o que é mais que suficiente para pagar a internet, conta de luz e ainda sobrar um pouco e, ao final do estágio, caso o estagiário ache que não tenha valido a pena ficar na Simbiose, dá um bônus para ele.
-
-Dessa maneira, ninguém mais pode falar que o estágio não é remunerado e ainda assim você conseguirá selecionar o tipo de pessoas que estão buscando.
-
-Att,"
-
-Achamos a ideia do Jorge EXCELENTE, diante disso, resolvemos mudar completamente nosso programa de estágio, como descrito na parte [Remuneração] (https://github.com/s1mbi0se/company/wiki/Est%C3%A1gio%20na%20Simbiose#remunera%C3%A7%C3%A3o), logo abaixo.
-
------
-
 Gostamos muito de trabalhar com pessoas que desejam estagiar conosco por um tempo e, quem sabe, continuar trabalhando conosco após o período de estágio.
 
 De qualquer maneira, é muito importante deixar claro que nós NÃO lideramos estagiários de forma diferente do que fazemos com as pessoas da nossa equipe. Isso significa que, caso você faça um estágio conosco, não receberá tarefas mais simples e fáceis ou será menos cobrado, por ser um estagiário.
@@ -29,15 +10,15 @@ Com exceção da regra sobre horas de trabalho, que possui uma regra especial pa
 Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20que%20devo%20saber%20antes%20de%20me%20candidatar?) para uma vaga de estágio na Simbiose.
 
 ### Remuneração
-Todas nossas vagas de estágio agora SÃO remuneradas, mas não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
+Todas nossas vagas de estágio são remuneradas, mas não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
 
 Mensalmente pagamos R$ 200,00 como uma "ajuda de custos" aos nossos estagiários, apenas para que possam cobrir custos como internet, energia elétrica, etc..
 
 Nosso programa de estágio terá duração máxima de 6 (seis) meses e, se ao final do período o estagiário acreditar que o conhecimento e aprendizado obtido na Simbiose não tenha valido a pena, receberá uma bonificação única de R$ 5.000.00 e deixará de trabalhar conosco.
 
-Agora, caso ele acredite que tenha valido a pena sim, será automaticamente contratado pela Simbiose com o valor inicial equivalente a primeira faixa do nosso [plano de carreira] (Plano%20de%20Carreira) (aproximadamente R$ 1.300,00).
+Agora, caso ele acredite que tenha valido a pena, será automaticamente contratado pela Simbiose com o valor inicial equivalente a primeira faixa do nosso [plano de carreira] (Plano%20de%20Carreira) (aproximadamente R$ 1.300,00).
 
-Isso significa que, ao final dos 6 (seis) meses, caso decida sair da empresa, ele terá recebido o equivalente a R$ 1.033,00 por mês, que em nossa opinião é equivalente a uma excelente remuneração para alguém que está estagiando.
+Isso significa que, ao final dos 6 (seis) meses, caso decida sair da empresa, ele terá recebido o equivalente a R$ 1.033,00 por mês, que em nossa opinião é equivalente a uma excelente remuneração para alguém que está iniciando / estagiando.
 
 Acreditamos que o conhecimento que irá adquirir na Simbiose seja muito mais valioso do que qualquer remuneração inicial e que, em pouco tempo, lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração inicial, na Simbiose ou em qualquer empresa.
 
