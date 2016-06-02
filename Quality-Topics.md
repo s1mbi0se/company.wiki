@@ -15,7 +15,7 @@
     - [Code Styling Guide](#code-styling-guide)
         - [Python](#python)
         - [Javascript](#javascript)
-    - [Princípios de desenvolvimento de web apps: 12-Factor Apps](#princípios-de-desenvolvimento-de-web-apps-12-factor-apps)
+    - [Princípios de desenvolvimento: 12-Factor Apps](#princípios-de-desenvolvimento-12-factor-apps)
     - [Organização de tarefas](#organização-de-tarefas)
         - [Listas](#listas)
             - [Lista bônus](#lista-bônus)
@@ -157,7 +157,7 @@ O estilo de código mais conhecido do javascript é o [JSLint](http://www.jslint
 
 Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
 
-## Princípios de desenvolvimento de web apps: 12-Factor Apps
+## Princípios de desenvolvimento: 12-Factor Apps
 
 O nosso cenário de aplicações atual é em sua maioria composto por stateless web apps. O que isso quer dizer? Que são normalmente apps de sites ou api (entregues como SaaS), que não devem depender de estado (dados são armazenados externamente) e que podem ser escalados com facilidade. 
 
