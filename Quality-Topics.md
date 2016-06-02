@@ -152,6 +152,8 @@ O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/
 
 Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
 
+A IDE PyCharm já vem com recursos para indicação de erros de padrão no código.
+
 ### Javascript
 O estilo de código mais conhecido do javascript é o [JSLint](http://www.jslint.com/help.html). 
 
