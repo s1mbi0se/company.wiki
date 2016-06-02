@@ -475,8 +475,10 @@ Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recurso
 # Pautas Futuras
 - Planejamento de tarefas (dificuldade e tempo)
 - Padrão de documentação
-- Padronização de código (nas várias linguagens)
+- Padrão para arquivo de [changelog](http://semver.org/)
 
 # Pautas sugeridas pela equipe
-- Padronização dos containers Docker (Décio)
+- Produtividade
+- Padronização dos containers Docker
+- Recomendações sobre commits (mensagens e tamanhos)
 
