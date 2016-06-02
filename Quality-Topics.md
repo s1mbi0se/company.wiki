@@ -12,6 +12,9 @@
         - [Quantidade de reviewers](#quantidade-de-reviewers)
         - [O que avaliar em um Code Review](#o-que-avaliar-em-um-code-review)
         - [Referências](#referências)
+    - [Code Styling Guide](#code-styling-guide)
+        - [Python](#python)
+        - [Javascript](#javascript)
     - [Organização de tarefas](#organização-de-tarefas)
         - [Listas](#listas)
             - [Lista bônus](#lista-bônus)
@@ -131,6 +134,28 @@ Existe uma série de coisas que deve-se avaliar durante o review. Sem entrar em 
 - http://blog.jetbrains.com/upsource/2015/07/23/what-to-look-for-in-a-code-review/
 - http://blog.fullstory.com/2016/04/code-reviews-arent-just-for-catching-bugs/
 - Livro grátis: https://leanpub.com/whattolookforinacodereview
+
+## Code Styling Guide
+O estilo de código é algo muito importante para a qualidade da empresa, pois ele define padrões que todos devem adotar quando programam em linguages específicas, criando um senso de unidade entre todos os projetos e facilitando enormemente o entendimento de qualquer indivíduo sobre qualquer código da empresa.
+
+Estilos de código apresentam regras sobre documentação, espaçamento, definição de nomes, etc.
+
+Usar esses padrões é MÍNIMO que se espera de alguém programando nessas linguages, mas não quer dizer que somente usa-los é suficiente para garantir que seu código está bom.
+
+Para ajudar a manter o estilo correto, os editores contam com funcionalidades e plugins que marcam e avisam quando o código não está em conformidade com eles.
+
+Abaixo listamos padrões universais de estilo para linguagens específicas. E plugins que podem ajudar a mante-las.
+
+### Python
+O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/dev/peps/pep-0008/). 
+
+Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
+
+### Javascript
+O estilo de código mais conhecido do javascript é o [JSLint](http://www.jslint.com/help.html). 
+
+Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
+
 
 ## Organização de tarefas
 
