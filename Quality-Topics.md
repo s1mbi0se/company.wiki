@@ -159,9 +159,16 @@ Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.c
 
 ## Princípios de desenvolvimento: 12-Factor Apps
 
-O nosso cenário de aplicações atual é em sua maioria composto por stateless web apps. O que isso quer dizer? Que são normalmente apps de sites ou api (entregues como SaaS), que não devem depender de estado (dados são armazenados externamente) e que podem ser escalados com facilidade. 
+Na era moderna, software é comumente entregue como um serviço: denominados web apps, ou software-como-serviço. A aplicação doze-fatores é uma metodologia para construir softwares-como-serviço que:
 
-Para facilitar o desenvolvimento desse tipo de apps, o Heroku criou os princípios chamados de 12-Factor Apps. Inicialmente pensado para desenvolvimento focado no deploy em Heroku, esses princípios tem sido aclamados e adotados universalmente. A seguir listamos um resumo dos princípios:
+- Usam formatos declarativos para automatizar a configuração inicial, minimizar tempo e custo para novos desenvolvedores participarem do projeto;
+- Tem um contrato claro com o sistema operacional que o suporta, oferecendo portabilidade máxima entre ambientes que o executem;
+- São adequados para implantação em modernas plataformas em nuvem, evitando a necessidade por servidores e administração do sistema;
+- Minimizam a divergência entre desenvolvimento e produção, permitindo a implantação contínua para máxima agilidade;
+- E podem escalar sem significativas mudanças em ferramentas, arquiteturas, ou práticas de desenvolvimento.
+- A metodologia doze-fatores pode ser aplicada a aplicações escritas em qualquer linguagem de programação, e que utilizem qualquer combinação de serviços de suportes (banco de dados, filas, cache de memória, etc).
+
+A seguir listamos um resumo dos princípios:
 
 1. **Base de Código:** Uma base de código com rastreamento utilizando controle de revisão, muitos deploys
 2. **Dependências:** Declare e isole as dependências
@@ -176,7 +183,7 @@ Para facilitar o desenvolvimento desse tipo de apps, o Heroku criou os princípi
 11. **Logs:** Trate logs como fluxo de eventos
 12. **Processos de Admin:** Executar tarefas de administração/gerenciamento como processos pontuais
 
-Para entender com mais detalhes sobre o 12-factor apps por favor leia esse artigo:
+Tudo que foi dito acima foi um resumo do artigo a seguir, **leia todo o artigo** para ter compreensão total sobre o assunto:
 - http://12factor.net/pt_br/
 
 Esse outro artigo explica de forma geral e menos técnica (ainda assim é mais importante ler o anterior):
