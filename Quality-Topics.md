@@ -141,7 +141,7 @@ O estilo de código é algo muito importante para a qualidade da empresa, pois e
 
 Estilos de código apresentam regras sobre documentação, espaçamento, definição de nomes, etc.
 
-Usar esses padrões é MÍNIMO que se espera de alguém programando nessas linguages, mas não quer dizer que somente usa-los é suficiente para garantir que seu código está bom.
+Usar esses padrões é o MÍNIMO que se espera de alguém programando nessas linguagens, mas não quer dizer que somente usa-los é suficiente para garantir que seu código está bom.
 
 Para ajudar a manter o estilo correto, os editores contam com funcionalidades e plugins que marcam e avisam quando o código não está em conformidade com eles.
 
