@@ -145,7 +145,7 @@ Usar esses padrões é o MÍNIMO que se espera de alguém programando nessas lin
 
 Para ajudar a manter o estilo correto, os editores contam com funcionalidades e plugins que marcam e avisam quando o código não está em conformidade com eles.
 
-Abaixo listamos padrões universais de estilo para linguagens específicas. E plugins que podem ajudar a mante-las.
+Abaixo listamos padrões universais de estilo para linguagens específicas. E plugins que podem ajudar a mantê-las.
 
 ### Python
 O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/dev/peps/pep-0008/). 
