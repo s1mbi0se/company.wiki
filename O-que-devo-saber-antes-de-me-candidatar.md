@@ -1,10 +1,10 @@
 Obrigado por considerar trabalhar conosco e contribuir para a realização do [nosso sonho] (nosso sonho).
 
-Trabalhar na Simbiose não é nada convencional, visto que temos uma [cultura] (nossa cultura) e [valores] (nossos valores) muito fortes e únicos, que realmente levamos "ao pé da letra".
+Trabalhar na Simbiose não é NADA convencional, visto que temos uma [cultura] (nossa cultura) e [valores] (nossos valores) muito fortes e únicos, que realmente levamos "ao pé da letra".
 
 Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que você deve saber antes de considerar participar do processo de seleção.
 
-**Importante:** Não perca tempo se inscrevendo no processo ANTES de ter lido e cumprido com as etapas descritas abaixo, pois sua inscrição certamente NÃO será aprovada para a próxima fase.  
+**Importante:** Não perca tempo se inscrevendo no processo ANTES de ter lido e cumprido com as etapas descritas abaixo, pois sua inscrição certamente NÃO será considerada para a próxima fase.  
 
 ### Materiais de estudo
 Antes de você se inscrever em nosso processo de seleção, pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
@@ -21,7 +21,7 @@ Antes de você se inscrever em nosso processo de seleção, pedimos que você es
 Se você não concorda com algo que viu ou ouviu nesses materiais acima, com exceção da forma dura e ortodoxa de liderança adotada pelo professor Terence Fletcher no filme Whiplash (que nós também não apoiamos), repense se a Simbiose é o local ideal para você.   
 
 ### Sonho, valores e cultura
-1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem objetivo/interesse em empreender, essa não é a empresa indicada para você;   
+1) Entenda [nosso sonho] (nosso sonho) e verifique se realmente é isso que você busca para sua vida. Se você não tem CERTEZA de seu objetivo/interesse em empreender, essa não é a empresa indicada para você;   
 
 2) Verifique se [nossos valores] (nossos valores) estão 100% alinhados com os seus, pois não seremos flexíveis em mudá-los ou adaptá-los para você ou outras pessoas;  
 
