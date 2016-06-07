@@ -3,7 +3,7 @@ Caso deseje falar conosco a respeito do conteúdo dessa página no Github ou sob
 hello@simbioseventures.com
 
 ## Quer trabalhar conosco?
-Caso tenha interesse em trabalhar conosco, por favor, pedimos que acesse essa página e siga os procedimentos indicados.
+Caso tenha interesse em trabalhar conosco, por favor, pedimos que [acesse essa página] (O%20que%20devo%20saber%20antes%20de%20me%20candidatar) e siga os procedimentos indicados.
 
 Nós SEMPRE respondemos todos as pessoas que desejam trabalhar conosco.
 
