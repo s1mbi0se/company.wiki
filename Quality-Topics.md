@@ -15,6 +15,12 @@
     - [Code Styling Guide](#code-styling-guide)
         - [Python](#python)
         - [Javascript](#javascript)
+    - [Boas práticas de programação](#boas-práticas-de-programação)
+        - [Nomes](#nomes)
+        - [Espaçamento](#espaçamento)
+        - [Estruturas de controle](#estruturas-de-controle)
+        - [Variáveis globais](#variáveis-globais)
+        - [Idioma e padronização](#idioma-e-padronização)
     - [Princípios de desenvolvimento: 12-Factor Apps](#princípios-de-desenvolvimento-12-factor-apps)
     - [Organização de tarefas](#organização-de-tarefas)
         - [Listas](#listas)
@@ -158,6 +164,149 @@ A IDE PyCharm já vem com recursos para indicação de erros de padrão no códi
 O estilo de código mais conhecido do javascript é o [JSLint](http://www.jslint.com/help.html). 
 
 Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
+
+## Boas práticas de programação
+O principal propósito das linguagens de programação é fazer a comunicação entre humanos e máquinas. É fácil escrever código que a máquina entende, não é tão trivial escrever código que humanos entendem.
+
+O propósito dessa seção é ilustrar boas práticas de programação que deixam o código mais legivel, aumentando a facilidade de entede-lo e mantê-lo no futuro. Não é suficiente fazer um código que a máquina entende, já que 75% do tempo de trabalho de um programador é ler código, é imprescindível que o código seja organizado e fácil de entender e alterar. 
+
+Estas são práticas para se adotar além dos padrões de linguagens já indicados na seção anterior.
+
+Todas as situações abaixo seriam interpretadas e compiladas corretamente por computadores, mas iremos marcar umas como BOA e outras como RUIM.
+
+### Nomes
+Para o significado dos nomes, como regra geral, é bom adotar o formato:
+- Variáveis e classes são substantivos
+- Funções e métodos são verbos
+
+O nome de uma variável deve descrever o que a variável representa de forma clara e não ambígua.
+
+Adote nomes que revelem a intenção da função.
+
+```python
+# RUIM
+send_http_data()
+
+# BOM
+post_twitter_status()
+```
+
+SEMPRE coloque nomes descritivos em funções, variáveis, classes, módulos, pacotes, etc. 
+ 
+
+EVITE abreviações a todo custo.
+
+```python
+# RUIM
+x = ['cat', 'dog']
+for i in x:
+    i.spk()
+
+# BOM
+animals = ['cat', 'dog']
+for animal in animals:
+    animal.speak()
+```
+
+Respeite o padrão de nomes da linguagem de forma consistente, não misture estilos de programação. Ex: variáveis em python se escrevem com snake_case e em Java com camelCase.
+
+```python
+# RUIM
+QtyOfCats = 4
+quantt_OF_Dogs = 2
+
+# BOM
+quantity_of_cats = 4
+quantity_of_dogs = 2
+```
+
+### Espaçamento
+SEMPRE use espaço após `,`, `:` e entre operadores como `+`, `-`, `*`, etc.
+
+```python
+# RUIM
+some_list = [1,2,3]
+some_dict = {'key1':1, 'key2':2}
+expression = var1+var2 -var3* var4
+
+# BOM
+some_list = [1, 2, 3]
+some_dict = {'key1': 1, 'key2': 2}
+expression = var1 + var2 - var3 * var4
+```
+
+### Estruturas de controle
+A "lógica" inversa dificulta o entendimento grandemente. Dê preferênca a testar pela "verdade" primeiro, e não no `else`.
+
+```python
+# RUIM
+if not ready:
+    do_something_else()
+else:
+    do_something()
+
+# BOM
+if ready:
+    do_something()
+else:
+    do_something_else()
+```
+
+Evite código muito nested ao fazer validações e retornos no início da lógica. Isso também ajuda a separar o entendimento do que é a parte principal do código e o que são validações, verificações ou coisas que não tem a ver como fluxo principal da função. 
+Isso pode parecer contraditório com o exemplo anterior, mas são situações diferentes.
+
+```python
+# RUIM
+def do_something():
+    if ready():
+        # This is the really important part of the code
+        # It's the core of "do_something()"
+        # Do a lot of stuff
+        # Do a lot of stuff
+        # Do a lot of stuff
+        return something
+    else:
+        # This is just some validation
+        return not_valid
+
+# BOM
+def do_something():
+    if not ready:
+        # This is just some validation
+        return not_valid
+
+    # This is the really important part of the code
+    # It's the core of "do_something()"
+    # Do a lot of stuff
+    # Do a lot of stuff
+    # Do a lot of stuff
+    return something
+```
+
+### Variáveis globais
+Regra geral: Não use, a não ser que seja realmente o único jeito de fazer ou que fazer de outra maneira aumentaria muito a complexidade ou mesmo teria que ser feito através de gambiarra.
+
+Regra especial para Javascript: Nessa linguagem as vezes é mais difícil fugir do uso de variáveis globais. Como maneira de limitar o dano causado por isso, utilize uma única variável global chamada `GLOBALS`, que deve ser um objeto, e coloque nela quais outras variáveis que você precisaria usar globalmente.
+
+```javascript
+// RUIM
+GLOBAL_VARIABLE_A = 'something a'
+globalVariableB = 'something b'
+
+console.log(GLOBAL_VARIABLE_A);
+
+// BOM
+GLOBALS = {
+    'variable_a': 'something a',
+    'variable_b': 'something b',
+}
+console.log(GLOBALS.variable_a);
+```
+
+
+### Idioma e padronização
+Se o código está todo em um idioma (ex: inglês), ao alterar ou adicionar novo código, mantenha o idioma padrão, isso vale para tudo, deste comentários até parâmetros API.
+
 
 ## Princípios de desenvolvimento: 12-Factor Apps
 
@@ -491,4 +640,3 @@ Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recurso
 - Produtividade
 - Padronização dos containers Docker
 - Recomendações sobre commits (mensagens e tamanhos)
-
