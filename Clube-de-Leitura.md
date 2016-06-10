@@ -2,13 +2,17 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 
 ## Histórico de leituras:
 
-* Livro atual: [A Startup Enxuta (Eric Ries)](https://www.amazon.com.br/Startup-Enxuta-Eric-Ries/dp/8581780040/)
-  * Primeiro encontro: até o final do capítulo 6
-  * Segundo encontro: restante do livro
-* Livro do próximo mês: [Como Fazer Amigos e Influenciar Pessoas (Dale Carnegie)](http://www.amazon.com/COMO-FAZER-AMIGOS-INFLUENCIAR-PESSOAS/dp/8504004864)
+* Livro atual: [Como Fazer Amigos e Influenciar Pessoas (Dale Carnegie)](http://www.amazon.com/COMO-FAZER-AMIGOS-INFLUENCIAR-PESSOAS/dp/8504004864)
+  * Primeiro encontro: partes 1 e 2
+  * Segundo encontro: partes 3 e 4
+* Livro do próximo mês: [O que Querem os Clientes (Ram Charan)](https://www.amazon.com.br/Querem-Clientes-Rela%C3%A7%C3%A3o-Comercial-Aumentar/dp/9898101679)
 * Livros lidos:
   * Março-Abril 2016: [O Poder do Hábito (Charles Duhigg)](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
+  * Março 2016: [The 3G Way (Francisco Mello)](https://www.amazon.com.br/Way-introduction-management-important-capitalism-ebook/dp/B00MKKWZME)
   * Abril-Maio 2016: [De Zero a Um (Peter Thiel e Blake Masters)](http://www.amazon.com.br/De-zero-aprender-empreendedorismo-Sil%C3%ADcio-ebook/dp/B00O7ZN5KQ)
+  * Abril 2016: [Free (Chris Anderson)](https://www.amazon.com.br/Free-Chris-Anderson-ebook/dp/B00QJ0B568)
+  * Maio-Junho 2016: [A Startup Enxuta (Eric Ries)](https://www.amazon.com.br/Startup-Enxuta-Eric-Ries/dp/8581780040/)
+  * Junho 2016: [O Teste do Marshmallow (Walter Mischel)](https://www.amazon.com.br/Teste-do-Marshmallow-Walter-Mischel/dp/8547000097)
 
 ## Funcionamento:
 
@@ -68,6 +72,7 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * ~~Zero to One~~
 * ~~Poder do Hábito~~
 * ~~The Lean Startup~~
+* ~~Como Fazer Amigos e Influenciar Pessoas~~
 * The Startup Playbook
 * The Lean Enterprise
 * Gorilla Mindset Control
@@ -75,7 +80,6 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * What Customers Want Outcome Driven Breakthrough
 * Pai Rico, Pai Pobre
 * Crossing the Chasm
-* Como Fazer Amigos e Influenciar Pessoas
 * Purple Cow
 * Fast and Slow
 * O Andar de um Bêbado
@@ -84,3 +88,4 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * Hooked
 * Fooled by Randomness
 * Startup Growth Engines
+* Get Things Done
