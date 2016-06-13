@@ -1,6 +1,6 @@
 Além de tudo que já descrevemos em [nossos valores] (nossos valores) e [nossa cultura] (nossa cultura), relacionamos abaixo, alguns itens específicos que demonstram o perfil de pessoas que buscamos (ou não), para cada área da empresa.
 
-### Desenvolvimento
+### Desenvolvimento (Frontend e Backend)
 Que tipo de profissionais estamos buscando:  
 - Que desenvolvam por puro prazer e que, por consequência, recebam um bom dinheiro em contrapartida!  
 - Pessoas que tenham vontade de lançar um produto e dar o que for necessário para fazê-lo crescer, mesmo que isso deixe de lado um vida tranquila durante os próximos anos;
