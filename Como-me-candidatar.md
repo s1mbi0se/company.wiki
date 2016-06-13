@@ -1,6 +1,6 @@
 Caso tenha interesse em sonhar conosco, basta preencher o formulário abaixo e aguardar pelo retorno de alguém da Simbiose: 
 
-[Inscrição no Processo Seletivo Simbiose - Técnico] (https://docs.google.com/forms/d/14r07Mwxyx9lAL40D3d9NpY-mcy1iKzvjmNDWtDhg4Ug/viewform)
+[Inscrição no Processo Seletivo Simbiose - Técnico (Frontend e Backend)] (https://docs.google.com/forms/d/14r07Mwxyx9lAL40D3d9NpY-mcy1iKzvjmNDWtDhg4Ug/viewform)
 
 [Inscrição no Processo Seletivo Simbiose - Produtos/Negócios] (https://docs.google.com/a/simbioseventures.com/forms/d/1lj-ePL1d_y2ptVTbwelKhskNCbz3Cb82x3zAxmxo0Ec/viewform)
 
