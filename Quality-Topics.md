@@ -36,6 +36,7 @@
         - [Mensagem de retorno de erro](#mensagem-de-retorno-de-erro)
             - [Especificação](#especificação)
             - [Exemplos](#exemplos)
+    - [Arquivo de Changelog](#arquivo-de-changelog)
     - [Informações confidenciais e/ou sensíveis](#informações-confidenciais-eou-sensíveis)
     - [Arquivo de configuração](#arquivo-de-configuração)
         - [Descrição e motivação](#descrição-e-motivação)
@@ -538,6 +539,14 @@ O valor de `reference` deve ser um link para a documentação da API com uma des
         }]
 }
 ```
+
+## Arquivo de Changelog
+
+À medida que um projeto vai crescendo e ficando maduro, é imprescindível manter um registro das versões existentes, com detalhamento de quando bugs foram corrigidos, features foram adicionadas, etc.
+
+Para manter a consistência e o entendimento geral desses arquivos, devemos seguir o padrão explicado nesse artigo:
+
+http://keepachangelog.com/pt-BR/
 
 ## Informações confidenciais e/ou sensíveis
 
