@@ -20,7 +20,8 @@
 - Jamais vá dormir com uma pergunta não respondida ou algo engasgado na garganta;  
   - Se não concorda com algo, fale, não gostou de alguma atitude, fale; Como diria Bernardinho: "Creio que errar na forma é aceitável, desde que não se duvide jamais da intenção."
 - Se inspire na criatividade e alegria de um brasileiro e todo o restante (organização, disciplina, etc..) de um alemão;  
-- Sempre pense em como cortar custos e gastos;  
+- Sempre pense em como cortar custos e gastos desnecessários (e até aqueles que parecem necessários);  
+  - Quanto menos custos, mais lucros; quanto mais lucros, mais dinheiro para reinvestir nas pessoas;  
 - "Quem vive de passado é museu". Aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores, não aceite alguém que seja apenas "bom";  
   - Já dizia Guimarães Rosa: "É junto dos bão que a gente fica mió"  
