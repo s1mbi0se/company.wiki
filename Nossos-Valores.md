@@ -24,6 +24,7 @@
 - Trabalhe somente com os melhores ou aqueles que possuem potencial para serem os melhores, não aceite alguém que seja apenas "bom";  
   - Já dizia Guimarães Rosa: "É junto dos bão que a gente fica mió"  
 - Valorize e premie frequentemente os melhores;  
+  - Ao mesmo tempo, mostre para quem ainda não está no grupo dos melhores, como se tornar um, caso queira;  
 - Tire da empresa, o quanto antes, qualquer pessoa que não tenha algum desses valores;  
 
 
