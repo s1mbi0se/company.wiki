@@ -1,8 +1,8 @@
 
 ## Valores imutáveis da nossa constituição
 
-- Quem manda na empresa são nossos clientes/ usuários;  
-- Um serviço ou produto "muito bom" não é suficiente para nossos clientes/ usuários;
+- Quem manda na empresa são nossos clientes/usuários;  
+- Um serviço ou produto "muito bom" não é suficiente para nossos clientes/usuários;
 - [Pense e aja como dono, não como um funcionário] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário);  
   - Somos uma empresa de "donos". Donos encaram os resultados obtidos de forma pessoal, não apenas profissional.  
 - Faça o bem, sempre;
