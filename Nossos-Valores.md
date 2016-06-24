@@ -18,6 +18,7 @@
 - Seja rápido e tenha senso de urgência;  
 - Trabalhe sempre sob pressão (você só descobre seus novos limites após superar os anteriores);  
 - Jamais vá dormir com uma pergunta não respondida ou algo engasgado na garganta;  
+  - Se não concorda com algo, fale, não gostou de alguma atitude, fale; Como diria Bernardinho: "Creio que errar na forma é aceitável, desde que não se duvide jamais da intenção."
 - Se inspire na criatividade e alegria de um brasileiro e todo o restante (organização, disciplina, etc..) de um alemão;  
 - Sempre pense em como cortar custos e gastos;  
 - "Quem vive de passado é museu". Aprenda com seus erros e acertos e siga em frente de uma vez por todas;  
