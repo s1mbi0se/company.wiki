@@ -1,6 +1,6 @@
 ## Nosso Sonho
 
-> Trabalhar com brasileiros incríveis na criação de empresas bilionárias, que melhorem a vida de pessoas e empresas, através de inteligência de dados.
+> Desenvolver brasileiros incríveis para que criem grandes negócios, melhorando a vida de pessoas e empresas, através de inteligência de dados.
 
 Diferente da maioria das empresas, o objetivo da Simbiose não é utilizar profissionais para que a empresa atinja seus objetivos comerciais e financeiros. Na prática, trabalhamos de forma totalmente diferente.
 
