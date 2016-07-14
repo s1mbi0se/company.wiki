@@ -3,8 +3,8 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 ## Histórico de leituras:
 
 * Livro atual: [O que Querem os Clientes (Ram Charan)](https://www.amazon.com.br/Querem-Clientes-Rela%C3%A7%C3%A3o-Comercial-Aumentar/dp/9898101679)
-  * Primeiro encontro: partes 1 e 2
-  * Segundo encontro: partes 3 e 4
+  * Primeiro encontro: Capítulos 1 a 4
+  * Segundo encontro: Capítulos 5 a 8
 * Livro do próximo mês: [What Customers Want: Using Outcome-Driven Innovation to Create Breakthrough Products and Services (Anthony Ulwick)](https://www.amazon.com/What-Customers-Want-Outcome-Driven-Breakthrough/dp/0071408673)
 * Livros lidos:
   * Março-Abril 2016: [O Poder do Hábito (Charles Duhigg)](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
