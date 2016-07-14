@@ -66,7 +66,7 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 ## Referências:
 
 - [How to use a book club to turn your startup into a learning machine](http://techcrunch.com/2016/02/21/how-to-use-a-book-club-to-turn-your-startup-into-a-learning-machine/)
-- [Why start a reading book?](http://www.fastcompany.com/bookclub/group.html)
+- [Why start a reading group?](http://www.fastcompany.com/bookclub/group.html)
 - [10 tips on starting and running a successful book club](http://www.readinggroupchoices.com/reading-groups/advice-tips/10-tips-on-starting-and-running-a-book-club)
 
 ## Sugestões de livros:
