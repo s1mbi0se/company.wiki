@@ -2,10 +2,10 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 
 ## Histórico de leituras:
 
-* Livro atual: [O que Querem os Clientes (Ram Charan)](https://www.amazon.com.br/Querem-Clientes-Rela%C3%A7%C3%A3o-Comercial-Aumentar/dp/9898101679)
-  * Primeiro encontro: Capítulos 1 a 4
-  * Segundo encontro: Capítulos 5 a 8
-* Livro do próximo mês: [What Customers Want: Using Outcome-Driven Innovation to Create Breakthrough Products and Services (Anthony Ulwick)](https://www.amazon.com/What-Customers-Want-Outcome-Driven-Breakthrough/dp/0071408673)
+* Livro atual: 
+  * Primeiro encontro: 
+  * Segundo encontro: 
+* Livro do próximo mês:
 * Livros lidos:
   * Março-Abril 2016: [O Poder do Hábito (Charles Duhigg)](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
   * Março 2016: [The 3G Way (Francisco Mello)](https://www.amazon.com.br/Way-introduction-management-important-capitalism-ebook/dp/B00MKKWZME)
@@ -14,6 +14,9 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
   * Maio-Junho 2016: [A Startup Enxuta (Eric Ries)](https://www.amazon.com.br/Startup-Enxuta-Eric-Ries/dp/8581780040/)
   * Junho 2016: [O Teste do Marshmallow (Walter Mischel)](https://www.amazon.com.br/Teste-do-Marshmallow-Walter-Mischel/dp/8547000097)
   * Junho-Julho 2016: [Como Fazer Amigos e Influenciar Pessoas (Dale Carnegie)](http://www.amazon.com/COMO-FAZER-AMIGOS-INFLUENCIAR-PESSOAS/dp/8504004864)
+  * Julho: [Foco (Daniel Goleman)](https://www.amazon.com.br/Foco-Daniel-Goleman-ebook/dp/B00H2KX8W8)
+  * Julho-Agosto 2016: [O que Querem os Clientes (Ram Charan)](https://www.amazon.com.br/Querem-Clientes-Rela%C3%A7%C3%A3o-Comercial-Aumentar/dp/9898101679)
+  * Agosto-Setembro 2016: [Crossing the Chasm (Geoffrey A. Moore)](https://www.amazon.com.br/Crossing-Chasm-3rd-Disruptive-Mainstream-ebook/dp/B00DB3D81G)
 
 ## Funcionamento:
 
@@ -75,10 +78,11 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * ~~The Lean Startup~~
 * ~~Como Fazer Amigos e Influenciar Pessoas~~
 * ~~What Customers Want Outcome Driven Breakthrough~~
+* ~~Focus: The Hidden Driver Excellence~~
+* ~~Crossing the Chasm~~
 * The Startup Playbook
 * The Lean Enterprise
 * Gorilla Mindset Control
-* Focus: The Hidden Driver Excellence
 * Pai Rico, Pai Pobre
 * Crossing the Chasm
 * Purple Cow
@@ -93,3 +97,4 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * How I Raised Myself from Failure to Success in Selling
 * Good to Great
 * Sonho Grande
+* Inside the Tornado
