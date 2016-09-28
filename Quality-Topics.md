@@ -43,6 +43,14 @@
         - [Formato do arquivo](#formato-do-arquivo)
         - [Arquivo sample](#arquivo-sample)
         - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
+    - [Produtividade](#produtividade)
+        - [Alias](#alias)
+            - [Exemplo 1](#exemplo-1)
+            - [Exemplo 2](#exemplo-2)
+            - [Exemplo 3](#exemplo-3)
+            - [Exemplo 4](#exemplo-4)
+        - [ctrl + r](#ctrl--r)
+        - [Refactor](#refactor)
 - [Pautas Futuras](#pautas-futuras)
 - [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
@@ -639,6 +647,85 @@ aerospike_client = aerospike.client(config.get('aerospike')).connect()
 ```
 
 Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recursos utilizados em cada ambiente diferente.
+
+
+## Produtividade
+Dicas e ferramentas para ajudar na sua produtividade no dia a dia.
+
+### Alias
+No dia a dia digitamos muitos comandos, alguns bem longos. Para otimizar esse processo uma boa maneira é definir alias no sistema, ou seja, uma string que representa um atalho para um comando completo.
+
+Esses alias funcionam no Linux e no Mac e onde você os define depende do sistema e distribuição, geralmente pode ser no arquivo `~/.bashrc` ou `~/.zshrc`.
+
+#### Exemplo 1
+
+Se você desenvolve em django por exemplo, muitas vezes vai utilizar o comando `python manage.py <something>`.
+Para otimizar esse trabalho você pode criar o alias:
+
+```bash
+alias pman="python manage.py"
+```
+
+E assim só precisa escrever `pman <something>`.
+
+#### Exemplo 2
+Este exemplo serve para facilitar o trabalho de entrar na pasta dos projetos e ativar ambientes virtuais. Você pode resumir dois comandos longos em poucos caracteres:
+
+```bash
+alias proj='cd ~/workspace/my_project; source ~/workspace/venvs/my_project/bin/activate'
+```
+
+#### Exemplo 3
+Ao usar o git, constantemente você usa diversos comandos, e apesar de serem curtos, podem tomar um tempo e paciência razoável. Criar os seguintes alias pode ajudar muito:
+
+```bash
+alias gs='git status'
+alias ga='git add'
+alias gd='git diff'
+alias gda='git diff --staged'
+alias gc='git commit'
+alias gl='git log'
+alias gps='git push'
+alias gpl='git pull'
+alias gco='git checkout'
+alias gf='git fetch'
+alias gr='git rebase'
+alias gpr='git pull --rebase'
+```
+
+É evidente que isso são exemplos e você pode definir como desejar, depende um pouco de seu gosto pessoal também.
+
+#### Exemplo 4
+Exemplos de alias para o gitflow:
+
+```bash
+alias gffs='git flow feature start'
+alias gfff='git flow feature finish'
+alias gffps='git flow feature publish'
+alias gffpl='git flow feature pull'
+alias gfrs='git flow release start'
+alias gfrps='git flow release publish'
+alias gfrt='git flow release track'
+alias gfrf='git flow release finish'
+alias gfhfs='git flow hotfix start'
+alias gfhff='git flow hotfix finish'
+```
+
+### ctrl + r
+Ainda no sentido de diminuir o esforço de digitar e se lembrar de comandos, uma ferramente muito importante é o `ctrl + r`. Essa ferramente pode ser usada no terminal do Linux e Mac, e o que faz é buscar no histórico de comandos. Assim você pode achar facilmente aquele comando `grep` que você usou uma vez e foi muito útil, mas que não lembra mais.
+
+A busca do ctrl + r se limita aos comandos armazenados no seu histórico de comandos, por isso é importante aumentar a quantidade de linhas que podem ser armazenadas, isso pode ser feito adicionando essas duas variáveis de ambiente (no mesmo arquivo que você define os alias, por exemplo):
+
+```bash
+export HISTFILESIZE=10000
+export HISTSIZE=10000
+```
+
+Aqui nós definimos que o histórico armazena até 10 mil linhas por vez, sempre apagando as mais antigas.
+
+### Refactor
+Como regra especial, fica definido que você não pode fazer um refactor de mais de 50% de um código sem antes consultar o gestor do projeto e os responsáveis pelo código que você quer refatorar. Isso é importante para dar visibilidade a todos de uma mudança tão grande e também para se avaliar em conjunto a necessidade desse refactor, pois várias horas de produtividade foram gastas ali.
+
 
 # Pautas Futuras
 - Planejamento de tarefas (dificuldade e tempo)
