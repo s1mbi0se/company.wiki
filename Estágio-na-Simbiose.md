@@ -12,13 +12,13 @@ Diante disso, sugerimos que veja [o que deve saber antes de se candidatar] (O%20
 ### Remuneração
 Todas nossas vagas de estágio são remuneradas, mas não oferecem NENHUM benefício (conheça nossa [visão sobre benefícios] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)).
 
-Mensalmente pagamos R$ 200,00 como uma "ajuda de custos" aos nossos estagiários, apenas para que possam cobrir custos como internet, energia elétrica, etc..
+Mensalmente pagamos R$ 500,00 como uma "ajuda de custos" aos nossos estagiários, apenas para que possam cobrir custos como internet, energia elétrica, etc..
 
-Nosso programa de estágio terá duração máxima de 6 (seis) meses e, se ao final do período o estagiário acreditar que o conhecimento e aprendizado obtido na Simbiose não tenha valido a pena, receberá uma bonificação única de R$ 5.000.00 e deixará de trabalhar conosco.
+Nosso programa de estágio terá duração máxima de 6 (seis) meses e, se ao final do período o estagiário acreditar que o conhecimento e aprendizado obtido na Simbiose não tenha valido a pena, receberá uma bonificação única de R$ 3.000.00 e deixará de trabalhar conosco.
 
-Agora, caso ele acredite que tenha valido a pena, será automaticamente contratado pela Simbiose com o valor inicial equivalente a primeira faixa do nosso [plano de carreira] (Plano%20de%20Carreira) (aproximadamente R$ 1.300,00).
+Isso significa que, ao final dos 6 (seis) meses, caso decida sair da empresa, ele terá recebido o equivalente a R$ 1.000,00 por mês, que em nossa opinião é equivalente a uma excelente remuneração para alguém que está iniciando / estagiando e que busca muito mais aprendizado rápido do que dinheiro a curto prazo.
 
-Isso significa que, ao final dos 6 (seis) meses, caso decida sair da empresa, ele terá recebido o equivalente a R$ 1.033,00 por mês, que em nossa opinião é equivalente a uma excelente remuneração para alguém que está iniciando / estagiando.
+Agora, caso ele acredite que tenha valido a pena, será automaticamente contratado pela Simbiose com o valor inicial equivalente a primeira faixa do nosso [plano de carreira] (Plano%20de%20Carreira) (aproximadamente R$ 1.300,00) e também receberá um bônus único no valor de R$ 1.000,00.
 
 Acreditamos que o conhecimento que irá adquirir na Simbiose seja muito mais valioso do que qualquer remuneração inicial e que, em pouco tempo, lhe elevará a outro patamar profissional, permitindo que você futuramente receba uma boa remuneração inicial, na Simbiose ou em qualquer empresa.
 
