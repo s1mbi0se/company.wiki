@@ -1,6 +1,7 @@
 
 > "Nosso comportamento resulta de decisões tomadas, não das condições externas. Temos capacidade de subordinar os sentimentos aos valores. Possuímos iniciativa e responsabilidade suficientes para fazer os fatos acontecerem.  
-... Não coloque a culpa por seu comportamento em circunstâncias, condições ou condicionamentos. Seu comportamento é produto de sua própria escolha consciente, baseada em valores, não resultado de um condicionamento, baseado em sentimentos."  
+...  
+Não coloque a culpa por seu comportamento em circunstâncias, condições ou condicionamentos. Seu comportamento é produto de sua própria escolha consciente, baseada em valores, não resultado de um condicionamento, baseado em sentimentos."  
 
 Stephen Covey, Os hábitos das pessoas altamente eficazes.
 
