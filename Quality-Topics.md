@@ -43,6 +43,8 @@
         - [Formato do arquivo](#formato-do-arquivo)
         - [Arquivo sample](#arquivo-sample)
         - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
+    - [Padrão de mensagem de commit](#padrão-de-mensagem-de-commit)
+    - [Revisão posterior de código](#revisão-posterior-de-código)
     - [Produtividade](#produtividade)
         - [Alias](#alias)
             - [Exemplo 1](#exemplo-1)
@@ -88,7 +90,7 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Release branches:** `release/x.x.x`
 - **Hotfix branches:** `hotfix/nome-do-bug`
 
-### Ferramenta git flow 
+### Ferramenta git flow
 Embora não seja obrigatório, é sugerido que se use a ferramenta `git flow` para gerenciar o trabalho no repositório, pois ela disponibiliza alguns comandos para diminuir o "trabalho braçal" que o modelo impõe.
 
 #### Nota sobre a inicialização
@@ -101,14 +103,14 @@ Uma sugestão de ferramenta de GUI para o Git Flow é o http://www.gitkraken.com
 
 ## Code Review
 
-O Code Review é o processo em que integrantes do time revisam o código feito "a olho nu", em busca de falhas na qualidade, padronização, bugs ou mesmo erro na lógica da feature implementada. 
+O Code Review é o processo em que integrantes do time revisam o código feito "a olho nu", em busca de falhas na qualidade, padronização, bugs ou mesmo erro na lógica da feature implementada.
 
 É algo importantíssimo para assegurar a qualidade e padronização do código e prevenir erros antes mesmo deles chegarem no branch de desenvolvimento, e consequentemente em produção.
 
 ### Processo
-Adotaremos o seguinte processo: 
+Adotaremos o seguinte processo:
 
-1. Ao finalizar uma `feature` ou `hotfix`, antes de dar o `git flow feature finish xxx` você deve fazer `push` do seu `branch` (se ainda não o fez), e no github criar um Pull Request (Chamarei de PR daqui pra frente). 
+1. Ao finalizar uma `feature` ou `hotfix`, antes de dar o `git flow feature finish xxx` você deve fazer `push` do seu `branch` (se ainda não o fez), e no github criar um Pull Request (Chamarei de PR daqui pra frente).
     - Dica: Se não sabe como criar um PR, veja esse link: https://help.github.com/articles/using-pull-requests/.
 2. O PR deve ser do `branch` que você acabou de desenvolver para o branch `develop`.
 3. Tendo criado o PR, repasse o link para os outros integrantes do projeto para que eles possam fazer o Review.
@@ -141,7 +143,7 @@ Existe uma série de coisas que deve-se avaliar durante o review. Sem entrar em 
 - **Bugs**: Algum código que por não ter sido bem testado ou ser obscuro passou desapercebido ao desenvolvedor, mas que o reviewer só ao olhar já identifica que aquilo vai gerar um erro.
 - **Erros silênciosos**: O código apresenta erros silênciosos? Ou seja, erros que não levantam exceção nem retornam mensagem para o usuário. É mesmo algo bom que esse erro em particular seja silêncioso?
 - **Código morto**: Por causa de um refactor, algum código deixou de ser usado e seria melhor remover?
-- **Documentação**: Caso exista uma documentação para uma funcionalidade do produto ou mesmo do código interno, ela foi atualizada de acordo com o novo código? 
+- **Documentação**: Caso exista uma documentação para uma funcionalidade do produto ou mesmo do código interno, ela foi atualizada de acordo com o novo código?
 
 ### Referências
 - https://blogs.msdn.microsoft.com/cdndevs/2014/05/07/what-should-i-be-looking-for-during-code-reviews/
@@ -163,21 +165,21 @@ Para ajudar a manter o estilo correto, os editores contam com funcionalidades e 
 Abaixo listamos padrões universais de estilo para linguagens específicas. E plugins que podem ajudar a mantê-las.
 
 ### Python
-O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/dev/peps/pep-0008/). 
+O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/dev/peps/pep-0008/).
 
 Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
 
 A IDE PyCharm já vem com recursos para indicação de erros de padrão no código.
 
 ### Javascript
-O estilo de código mais conhecido do javascript é o [JSLint](http://www.jslint.com/help.html). 
+O estilo de código mais conhecido do javascript é o [JSLint](http://www.jslint.com/help.html).
 
 Para o Sublime Text, existe o plugin [Sublime Linter](http://www.sublimelinter.com/).
 
 ## Boas práticas de programação
 O principal propósito das linguagens de programação é fazer a comunicação entre humanos e máquinas. É fácil escrever código que a máquina entende, não é tão trivial escrever código que humanos entendem.
 
-O propósito dessa seção é ilustrar boas práticas de programação que deixam o código mais legivel, aumentando a facilidade de entede-lo e mantê-lo no futuro. Não é suficiente fazer um código que a máquina entende, já que 75% do tempo de trabalho de um programador é ler código, é imprescindível que o código seja organizado e fácil de entender e alterar. 
+O propósito dessa seção é ilustrar boas práticas de programação que deixam o código mais legivel, aumentando a facilidade de entede-lo e mantê-lo no futuro. Não é suficiente fazer um código que a máquina entende, já que 75% do tempo de trabalho de um programador é ler código, é imprescindível que o código seja organizado e fácil de entender e alterar.
 
 Estas são práticas para se adotar além dos padrões de linguagens já indicados na seção anterior.
 
@@ -200,8 +202,8 @@ send_http_data()
 post_twitter_status()
 ```
 
-SEMPRE coloque nomes descritivos em funções, variáveis, classes, módulos, pacotes, etc. 
- 
+SEMPRE coloque nomes descritivos em funções, variáveis, classes, módulos, pacotes, etc.
+
 
 EVITE abreviações a todo custo.
 
@@ -261,7 +263,7 @@ else:
     do_something_else()
 ```
 
-Evite código muito nested ao fazer validações e retornos no início da lógica. Isso também ajuda a separar o entendimento do que é a parte principal do código e o que são validações, verificações ou coisas que não tem a ver como fluxo principal da função. 
+Evite código muito nested ao fazer validações e retornos no início da lógica. Isso também ajuda a separar o entendimento do que é a parte principal do código e o que são validações, verificações ou coisas que não tem a ver como fluxo principal da função.
 Isso pode parecer contraditório com o exemplo anterior, mas são situações diferentes.
 
 ```python
@@ -464,7 +466,7 @@ Segue uma lista de referência para se estudar os status HTTP:
 - https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
 - https://httpstatuses.com/
 - http://falcon.readthedocs.org/en/latest/api/status.html
- 
+
 
 ### Mensagem de retorno de sucesso
 A mensagem de retorno de uma chamada a API deve ser sempre um `JSON`.  
@@ -558,7 +560,7 @@ http://keepachangelog.com/pt-BR/
 
 ## Informações confidenciais e/ou sensíveis
 
-**Regra obrigatória e não negociável:** Informações confidenciais não devem em hipótese alguma serem commitadas ou adicionadas ao repositório. 
+**Regra obrigatória e não negociável:** Informações confidenciais não devem em hipótese alguma serem commitadas ou adicionadas ao repositório.
 
 Tipos de informações confidenciais ou sensíveis:
 
@@ -566,19 +568,19 @@ Tipos de informações confidenciais ou sensíveis:
 - Endereços IP de bancos e serviços (ex: IP de um banco SQL)
 - Chaves de APIs e serviços (ex: chave de acesso a uma API de envio de e-mail)
 
-Essas informações devem ficar em um arquivo de configuração não commitado (padrão descrito a seguir). 
+Essas informações devem ficar em um arquivo de configuração não commitado (padrão descrito a seguir).
 
 Esse arquivo de configuração vai ficar na máquina dos desenvolvedores contendo informações de serviços teste, mas não de produção. O arquivo que contém informações de produção deve ficar nos servidores de produção.
 
 ## Arquivo de configuração
 
 ### Descrição e motivação
-O arquivo de configuração serve para armazenar qualquer informação que depende do ambiente onde a aplicação é executada. 
+O arquivo de configuração serve para armazenar qualquer informação que depende do ambiente onde a aplicação é executada.
 
-Por exemplo: nos ambientes de desenvolvimento, teste, staging e em produção os dados de acesso a um banco de dados são diferentes. 
+Por exemplo: nos ambientes de desenvolvimento, teste, staging e em produção os dados de acesso a um banco de dados são diferentes.
 - Em **produção** os dados são "reais" e o banco roda o tempo todo, não devendo ser usado para testes.
-- Em **desenvolvimento** os dados são inseridos pelo programador em um banco rodando em sua máquina. 
-- Em **teste** os dados são mais voláteis, sendo criados e apagados a medida que os testes automatizados são executados. 
+- Em **desenvolvimento** os dados são inseridos pelo programador em um banco rodando em sua máquina.
+- Em **teste** os dados são mais voláteis, sendo criados e apagados a medida que os testes automatizados são executados.
 
 Para que essa orquestra toque sem conflitar uns ambientes com os outros, é importante utilizar recursos diferentes, e que requerem portanto, acessos diferentes.
 
@@ -647,6 +649,22 @@ aerospike_client = aerospike.client(config.get('aerospike')).connect()
 ```
 
 Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recursos utilizados em cada ambiente diferente.
+
+## Padrão de mensagem de commit
+
+A motivação para se ter um padrão de mensagem advém da necessidade de se reler esses comentários para se entender o que aconteceu recentemente em um repositório a um nível mais granular do que o do arquivo de CHANGELOG no geral. O padrão de commit que será seguido está disponível online em [How to write a Git Commit Message](http://chris.beams.io/posts/git-commit/). Os pontos seguidos à risca são 3, 4 e 5, tanto para mensagens curtas como longas. As mensagens mais longas, que tem um corpo, devem seguir os padrões 1, 2, 6 e 7 também. Segue abaixo o que cada um dos pontos diz. Deve-se ler o link fornecido para se entender cada um desses pontos em detalhes.
+
+1. Separate subject from body with a blank line
+2. Limit the subject line to 50 characters
+3. Capitalize the subject line
+4. Do not end the subject line with a period
+5. Use the imperative mood in the subject line
+6. Wrap the body at 72 characters
+7. Use the body to explain what and why vs. how
+
+## Revisão posterior de código
+
+Muitas vezes um código é escrito rapidamente, é testado e funciona, mas deixa a desejar em alguns pontos e simplesmente falta tempo para se revisar e refatorar o próprio código. A cada duas semanas deve-se reservar um período (manhã ou tarde), para executar mudanças no código, caso necessárias. A recomendação é que se anote as mudanças que se deseja fazer para aproveitar melhor o tempo.
 
 
 ## Produtividade
