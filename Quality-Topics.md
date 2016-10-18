@@ -652,19 +652,34 @@ Com isso, o código sempre se manterá o mesmo, e você poderá mudar os recurso
 
 ## Padrão de mensagem de commit
 
-A motivação para se ter um padrão de mensagem advém da necessidade de se reler esses comentários para se entender o que aconteceu recentemente em um repositório a um nível mais granular do que o do arquivo de CHANGELOG no geral. O padrão de commit que será seguido está disponível online em [How to write a Git Commit Message](http://chris.beams.io/posts/git-commit/). Os pontos seguidos à risca são 3, 4 e 5, tanto para mensagens curtas como longas. As mensagens mais longas, que tem um corpo, devem seguir os padrões 1, 2, 6 e 7 também. Segue abaixo o que cada um dos pontos diz. Deve-se ler o link fornecido para se entender cada um desses pontos em detalhes.
+A motivação de ter um padrão de mensagem advém da necessidade de reler as mesmas para entender o que aconteceu recentemente em um repositório a um nível mais granular do que o do arquivo de CHANGELOG no geral.
 
-1. Separate subject from body with a blank line
-2. Limit the subject line to 50 characters
-3. Capitalize the subject line
-4. Do not end the subject line with a period
-5. Use the imperative mood in the subject line
-6. Wrap the body at 72 characters
-7. Use the body to explain what and why vs. how
+O padrão de commit que será seguido está disponível online em [How to write a Git Commit Message](http://chris.beams.io/posts/git-commit/). Os pontos seguidos à risca são 3, 4 e 5, tanto para mensagens curtas como longas. As mensagens mais longas, que tem um corpo, devem seguir os padrões 1, 2, 6 e 7 também.
+
+Segue abaixo o que cada um dos pontos diz. Deve-se ler o link fornecido para se entender cada um desses pontos em detalhes.
+
+1. Separar título do corpo da mensagem com uma linha em branco
+2. Limitar o título a 50 caracteres
+3. Iniciar título com letra maiúscula
+4. Não termine o título com um ponto final
+5. Utilize o imperativo no título do commit
+6. Limite o corpo a 72 caracteres
+7. Utilize o corpo da mensagem para explicar o que e o por quê ao invés de como foi feito
+
+Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa. No inglês, o padrão do título é basicamente completar `This commit will ` com o que você fez. Tal como `Change core data structures`. No português, basta completar `Este commit `, que resultaria em uma mensagem `Muda a estrutura de dados do core`.
+
+Exemplos:
+```bash
+# RUIM
+Modifiquei a estrutura de posting list
+
+# BOM
+Modifica a estrutura de posting list
+```
 
 ## Revisão posterior de código
 
-Muitas vezes um código é escrito rapidamente, é testado e funciona, mas deixa a desejar em alguns pontos e simplesmente falta tempo para se revisar e refatorar o próprio código. A cada duas semanas deve-se reservar um período (manhã ou tarde), para executar mudanças no código, caso necessárias. A recomendação é que se anote as mudanças que se deseja fazer para aproveitar melhor o tempo.
+Muitas vezes um código é escrito rapidamente, é testado e funciona, mas deixa a desejar em alguns pontos e simplesmente falta tempo para revisá-lo e refatorá-lo. A cada duas semanas, deve-se reservar um período (manhã ou tarde), para executar mudanças no código, caso necessárias. A recomendação é que as mudanças desejadas sejam anotadas previamente para se aproveitar bem o tempo reservado.
 
 
 ## Produtividade
