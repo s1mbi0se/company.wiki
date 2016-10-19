@@ -679,7 +679,10 @@ Modifica a estrutura de posting list
 
 ## Revisão posterior de código
 
-Muitas vezes um código é escrito rapidamente, é testado e funciona, mas deixa a desejar em alguns pontos e simplesmente falta tempo para revisá-lo e refatorá-lo. A cada duas semanas, deve-se reservar um período (manhã ou tarde), para executar mudanças no código, caso necessárias. A recomendação é que as mudanças desejadas sejam anotadas previamente para se aproveitar bem o tempo reservado.
+Muitas vezes um código é escrito rapidamente, é testado e funciona, mas deixa a desejar em alguns pontos e simplesmente falta tempo para revisá-lo e refatorá-lo. A cada duas semanas, deve-se reservar meio período (3 horas), para executar mudanças no código, caso necessárias. A recomendação é que as mudanças desejadas sejam anotadas previamente para se aproveitar bem o tempo reservado.
+
+Próximas datas:
+* 28/10/2016
 
 
 ## Produtividade
