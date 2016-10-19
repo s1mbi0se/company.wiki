@@ -663,7 +663,7 @@ Segue abaixo o que cada um dos pontos diz. Deve-se ler o link fornecido para se 
 3. Iniciar título com letra maiúscula
 4. Não termine o título com um ponto final
 5. Utilize o imperativo no título do commit
-6. Limite o corpo a 72 caracteres
+6. Limite as linhas do corpo da mensagem a 72 caracteres
 7. Utilize o corpo da mensagem para explicar o que e o por quê ao invés de como foi feito
 
 Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa. No inglês, o padrão do título é basicamente completar `This commit will ` com o que você fez. Tal como `Change core data structures`. No português, basta completar `Este commit `, que resultaria em uma mensagem `Muda a estrutura de dados do core`.
