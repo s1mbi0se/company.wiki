@@ -696,9 +696,9 @@ Próximas datas:
 5. Refatore o código
 6. Repita
 
-Ao iniciar pelos testes, o programador deve entender bem os requerimentos para que o teste seja completo e livre de falhas. Caso os testes falhem na primeira escrita de código, devem ser modificados até que passem, somente. Otimizações serão realizadas na etapa de refatoração do código. O tamanho das etapas deve ser pequeno, de forma que se possa notar rapidamente se alguma modificação quebrou outros testes.
+Ao iniciar pelos testes, o programador deve entender bem os requerimentos para que o teste seja completo, evitando deixar um caso importante passar. Caso os testes falhem na primeira escrita de código, devem ser modificados até que passem, somente. Otimizações serão realizadas na etapa de refatoração do código. O tamanho das etapas deve ser pequeno, de forma que se possa notar rapidamente se alguma modificação quebrou outros testes.
 
-Importante: Leiam a página da wiki que foi passada no primeiro parágrafo, escolha a língua de sua preferência. 
+Importante: Leiam a página da wiki que foi passada no primeiro parágrafo, escolha a língua de sua preferência. Há uma explicação para cada uma das etapas apresentadas, o que é importante no desenvolvimento.
 
 ## Produtividade
 Dicas e ferramentas para ajudar na sua produtividade no dia a dia.
