@@ -45,6 +45,7 @@
         - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
     - [Padrão de mensagem de commit](#padrão-de-mensagem-de-commit)
     - [Revisão posterior de código](#revisão-posterior-de-código)
+    - [Test Driven Development](#test-driven-development)
     - [Produtividade](#produtividade)
         - [Alias](#alias)
             - [Exemplo 1](#exemplo-1)
@@ -682,8 +683,22 @@ Modifica a estrutura de posting list
 Muitas vezes um código é escrito rapidamente, é testado e funciona, mas deixa a desejar em alguns pontos e simplesmente falta tempo para revisá-lo e refatorá-lo. A cada duas semanas, deve-se reservar meio período (3 horas), para executar mudanças no código, caso necessárias. A recomendação é que as mudanças desejadas sejam anotadas previamente para se aproveitar bem o tempo reservado.
 
 Próximas datas:
-* 28/10/2016
+* 11/11/2016
 
+## Test Driven Development
+
+[Test driven development](https://en.wikipedia.org/wiki/Test-driven_development) (TDD, ou, em português, [desenvolvimento guiado a testes](https://pt.wikipedia.org/wiki/Test_Driven_Development)) é um processo de desenvolvimento de código. Nele, deve-se primeiro criar um teste e então escrever código que faça este teste passar. Depois, repete-se para novas funcionalidades. O ciclo está apresentado abaixo.
+
+1. Adicione um teste
+2. Execute os testes e veja se o novo teste falha
+3. Escreva o código
+4. Execute os testes
+5. Refatore o código
+6. Repita
+
+Ao iniciar pelos testes, o programador deve entender bem os requerimentos para que o teste seja completo e livre de falhas. Caso os testes falhem na primeira escrita de código, devem ser modificados até que passem, somente. Otimizações serão realizadas na etapa de refatoração do código. O tamanho das etapas deve ser pequeno, de forma que se possa notar rapidamente se alguma modificação quebrou outros testes.
+
+Importante: Leiam a página da wiki que foi passada no primeiro parágrafo, escolha a língua de sua preferência. 
 
 ## Produtividade
 Dicas e ferramentas para ajudar na sua produtividade no dia a dia.
