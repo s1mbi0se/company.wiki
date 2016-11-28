@@ -2,10 +2,9 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
 
 ## Histórico de leituras:
 
-* Livro atual: 
-  * Primeiro encontro: 
-  * Segundo encontro: 
-* Livro do próximo mês:
+* Livro atual: [The Hard Things About Hard Things (Ben Horowitz)](https://www.amazon.com.br/Hard-Thing-About-Things-Building-ebook/dp/B00DQ845EA/)
+  * Próximo encontro: 09/01/2017, 19h30 (Horário de Brasília)
+* Livro do próximo mês: Biografia do Benjamin Franklin
 * Livros lidos:
   * Março-Abril 2016: [O Poder do Hábito (Charles Duhigg)](http://www.amazon.com.br/poder-h%C3%A1bito-fazemos-vida-neg%C3%B3cios-ebook/dp/B00A3D10JE)
   * Março 2016: [The 3G Way (Francisco Mello)](https://www.amazon.com.br/Way-introduction-management-important-capitalism-ebook/dp/B00MKKWZME)
@@ -17,6 +16,7 @@ Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http
   * Julho: [Foco (Daniel Goleman)](https://www.amazon.com.br/Foco-Daniel-Goleman-ebook/dp/B00H2KX8W8)
   * Julho-Agosto 2016: [O que Querem os Clientes (Ram Charan)](https://www.amazon.com.br/Querem-Clientes-Rela%C3%A7%C3%A3o-Comercial-Aumentar/dp/9898101679)
   * Agosto-Setembro 2016: [Crossing the Chasm (Geoffrey A. Moore)](https://www.amazon.com.br/Crossing-Chasm-3rd-Disruptive-Mainstream-ebook/dp/B00DB3D81G)
+  * Outubro-Novembro 2016: [The 7 Habits of Highly Effective People (Stephen R. Covey)](https://www.amazon.com.br/dp/1451639619/ref=asc_df_14516396194665150)
 
 ## Funcionamento:
 
@@ -80,6 +80,7 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * ~~What Customers Want Outcome Driven Breakthrough~~
 * ~~Focus: The Hidden Driver Excellence~~
 * ~~Crossing the Chasm~~
+* The Hard Thing About Hard Things
 * The Startup Playbook
 * The Lean Enterprise
 * Gorilla Mindset Control
@@ -98,4 +99,3 @@ Através do link abaixo (disponível apenas para pessoas da Simbiose), é possí
 * Good to Great
 * Sonho Grande
 * Inside the Tornado
-* The Hard Thing About Hard Things
