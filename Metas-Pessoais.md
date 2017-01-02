@@ -4,7 +4,7 @@ O objetivo com essa solicitação é incentivar e garantir que todas as pessoas 
 
 Para ajudar nas definições e desdobramento das metas, disponibilizamos um modelo de planilha que pode ser acessado através do link abaixo:
 
-[Modelo para Definição e Desdobramento de Metas 2016] (https://github.com/s1mbi0se/company/blob/master/exemplo_metas_pessoais/Modelo%20de%20Metas%202016.xls)
+[Modelo para Definição e Desdobramento de Metas 2017] (https://github.com/s1mbi0se/company/blob/master/exemplo_metas_pessoais/Modelo%20de%20Metas%202017.xls)
 
 **Como definir suas metas e realizar o desdobramento delas:**
 Definir as metas e realizar o desdobramento das ações que precisam ser concluídas para que as metas sejam cumpridas não é uma tarefa simples e fácil.  
