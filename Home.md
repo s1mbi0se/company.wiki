@@ -4,7 +4,7 @@
   - [Nossos Valores](Nossos-Valores)
   - [História da Simbiose](Historia-da-Simbiose)
   - [Nossa Cultura](Nossa-Cultura)
-    - [Diferenças na Forma de Pensar entre um Dono e um Funcionário] (https://github.com/s1mbi0se/company/wiki/Diferen%C3%A7as-na-Forma-de-Pensar-entre-um-Dono-e-um-Funcion%C3%A1rio)
+    - [Diferenças na Forma de Pensar entre um Dono e um Funcionário](Diferen%C3%A7as-na-Forma-de-Pensar-entre-um-Dono-e-um-Funcion%C3%A1rio)
   - [Estrutura Organizacional](Estrutura-Organizacional)
   - [Fale conosco](Fale-conosco)
   - **RH**
