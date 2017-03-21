@@ -1,6 +1,6 @@
 No final de cada ano, a Simbiose promove um hackathon interno um pouco diferente, chamado de ULTRA Hackathon, onde os participantes devem se organizar em grupos, visando criar um novo produto / projeto do zero, desde sua concepção até o lançamento interno ou externo.
 
-Diferente do [hackathon mensal] (Hackathon), o ULTRA Hackathon acontece DURANTE e fora o horário de trabalho da Simbiose, por um período de 2 semanas.
+Diferente do [hackathon mensal](Hackathon), o ULTRA Hackathon acontece DURANTE e fora o horário de trabalho da Simbiose, por um período de 2 semanas.
 
 Além de terem que criar um produto do zero, a grande diferença desse hackathon é o prêmio disputado, que pode chegar a **algumas dezenas de milhares de reais**.
 
@@ -55,10 +55,10 @@ No dia seguinte, sexta-feira da terceira semana de dezembro, cada startup (grupo
 
 Através do link abaixo (disponível apenas para pessoas da Simbiose), é possível visualizar todas as pessoas que estão participando do ULTRA Hackathon:
 
-[Participantes do ULTRA Hackathon] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1hDW5OPsGA7bPFOLS8A-7VlYcQ9C9s-Gx-c3TrX5CB5g/edit?usp=sharing)
+[Participantes do ULTRA Hackathon](https://docs.google.com/a/openmail.com.br/spreadsheets/d/1hDW5OPsGA7bPFOLS8A-7VlYcQ9C9s-Gx-c3TrX5CB5g/edit?usp=sharing)
 
 ## Participação/Inscrição:
 
 Caso deseje participar do ULTRA Hackathon, basta preencher o formulário abaixo e aguardar pela aprovação da diretoria da Simbiose:
 
-[Formulário de Inscrição do ULTRA Hackathon] (https://docs.google.com/a/simbioseventures.com/forms/d/1-X5iTuNaK_MS6lhK4SeR2wSJ7jhEmJrHPO24Ua2F-Ys/viewform?usp=send_form)
+[Formulário de Inscrição do ULTRA Hackathon](https://docs.google.com/a/simbioseventures.com/forms/d/1-X5iTuNaK_MS6lhK4SeR2wSJ7jhEmJrHPO24Ua2F-Ys/viewform?usp=send_form)
