@@ -1,4 +1,4 @@
-Como explicado na página que descreve [por que escolhemos o nome Simbiose] (Por-que-Simbiose%3F), acreditamos que o conceito de [relação simbiótica] (https://pt.wikipedia.org/wiki/Simbiose) possa também ser aplicado no mundo dos negócios, principalmente em um ecossistema que trabalha com dados/informações.
+Como explicado na página que descreve [por que escolhemos o nome Simbiose](Por-que-Simbiose%3F), acreditamos que o conceito de [relação simbiótica](https://pt.wikipedia.org/wiki/Simbiose) possa também ser aplicado no mundo dos negócios, principalmente em um ecossistema que trabalha com dados/informações.
 
 Diante disso, todos os projetos e produtos que criamos devem, obrigatoriamente, ter alguma relação simbiótica com os demais projetos da empresa.  
 
