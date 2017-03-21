@@ -2,14 +2,14 @@ A cultura que criamos e mantemos dentro da Simbiose é única e entendemos que n
 
 Diante disso, sugerimos que leia atentamente cada um dos itens abaixo, aproveitando para questionar se é esse tipo de empresa que você quer fazer parte.
 
-Nossa cultura está diretamente alinhada com [nossos valores] (nossos valores) quanto empresa.  
+Nossa cultura está diretamente alinhada com [nossos valores](nossos-valores) quanto empresa.  
 
 ## Cultura de dono
 Nós esperamos que você dê tanto valor para essa empresa quanto seus fundadores dão a ela, mesmo que você (ainda) não seja dono dela.
 
 É esperado que você pense, aja e se comporte como o dono dessa empresa, em todos os aspectos.
 
-Veja as [diferenças na forma de pensar entre um dono e um funcionário] (Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário), de acordo com nossa visão e opinião.
+Veja as [diferenças na forma de pensar entre um dono e um funcionário](Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário), de acordo com nossa visão e opinião.
 
 Entenda que você será cobrado como se essa empresa fosse sua. Portanto, se você tiver um problema crítico que afete a continuidade da empresa e/ou dos clientes/ usuários, esperamos que você não saia da empresa até resolver o problema ou até que te mandemos pra casa. De qualquer maneira, pode ter certeza que você não estará sozinho tentando resolver o problema, os diretores da empresa estarão sempre com você, durante todo tempo.
 
@@ -23,14 +23,14 @@ Merriam-Webster Dictionary
 
 Por conta disso, sempre trabalhamos e nos preocupamos em possibilitar que todas as nossas pessoas tenham o mesmo ponto de partida e as mesmas condições para crescimento.  
 
-Isso pode parecer duro e frio para alguns, mas acreditamos que exista um processo de [seleção natural] (https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural) para todas as pessoas que contratamos, onde somente as pessoas mais alinhadas com [nossos valores] (nossos valores) permanecem e perpetuam dentro da empresa.  
+Isso pode parecer duro e frio para alguns, mas acreditamos que exista um processo de [seleção natural](https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_natural) para todas as pessoas que contratamos, onde somente as pessoas mais alinhadas com [nossos valores](nossos-valores) permanecem e perpetuam dentro da empresa.  
 
 Acreditamos que o vídeo do Sr. Carlos Brito sobre a cultura de seleção e desenvolvimento de pessoas da ABInBev reflita muito sobre nossa visão e filosofia de como cuidar de nossas pessoas.  
-[Carlos Brito em Stanford - Hire the Right People] (https://www.youtube.com/watch?v=OSnWnqq23JU)
+[Carlos Brito em Stanford - Hire the Right People](https://www.youtube.com/watch?v=OSnWnqq23JU)
 
 Além do vídeo acima, também gostamos de uma publicação da Gallup (respeitada empresa americana de Consultoria e Pesquisa), que aborda a satisfação de pessoas nos dias atuais:  
 
-[Employee Satisfaction Doesn't Matter] (http://www.gallup.com/opinion/chairman/171302/employee-satisfaction-doesn-matter.aspx)
+[Employee Satisfaction Doesn't Matter](http://www.gallup.com/opinion/chairman/171302/employee-satisfaction-doesn-matter.aspx)
 
 Se você não acredita em meritocracia ou acha que meritocracia "depende do caso", a Simbiose não é o melhor lugar para você.  
 
@@ -39,12 +39,12 @@ Toda nossa cultura sobre remuneração e crescimento dentro da empresa está dir
 
 Diante disso, na Simbiose você é o único e exclusivo responsável por seu crescimento! Não existe camaradagem ou compaixão. Se você cumprir com suas metas e objetivos, irá crescer sem precisar pedir ou justificar, caso contrário, não irá.  
 
-Criamos um [plano de carreira] (plano de carreira) que serve como base para o crescimento de sua remuneração dentro da empresa, enquanto você estuda, aprende e se prepara para empreender e, consequentemente, adquirir sua independência financeira.  
+Criamos um [plano de carreira](plano-de-carreira) que serve como base para o crescimento de sua remuneração dentro da empresa, enquanto você estuda, aprende e se prepara para empreender e, consequentemente, adquirir sua independência financeira.  
 
-Não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "independência financeira" e, consequentemente, a concretização do [nosso sonho] (nosso sonho).
+Não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "independência financeira" e, consequentemente, a concretização do [nosso sonho](nosso-sonho).
 
-**IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, "começar de baixo", tendo sua remuneração inicial a primeira faixa do [plano de carreira] (plano de carreira)! Ninguém pode iniciar ganhando mais do que estabelece a primeira faixa do plano de carreira, independente de quem seja ou quais competências e qualificações tenha.  
-Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira [avaliação de desempenho] (https://github.com/s1mbi0se/company/wiki/Como-nossas-pessoas-s%C3%A3o-avaliadas#avalia%C3%A7%C3%A3o-individual-semestral), que acontece religiosamente após 6 meses da data de entrada na empresa.
+**IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, "começar de baixo", tendo sua remuneração inicial a primeira faixa do [plano de carreira](plano-de-carreira)! Ninguém pode iniciar ganhando mais do que estabelece a primeira faixa do plano de carreira, independente de quem seja ou quais competências e qualificações tenha.  
+Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira [avaliação de desempenho](https://github.com/s1mbi0se/company/wiki/Como-nossas-pessoas-s%C3%A3o-avaliadas#avalia%C3%A7%C3%A3o-individual-semestral), que acontece religiosamente após 6 meses da data de entrada na empresa.
 
 Portanto, se você busca apenas um lugar para "trabalhar" e ganhar "x mil reais por mês", a Simbiose não é o melhor lugar para você.  
 
@@ -56,7 +56,7 @@ Todas as pessoas que trabalham conosco são diariamente questionadas sobre sua o
 
 Temos um ritmo de trabalho MUITO forte, mas também prezamos MUITO pelo equilíbrio entre vida pessoal e profissional.  
 Ainda assim, existe uma grande expectativa e cobramos fortemente todos da nossa equipe sobre a evolução nos estudos nas horas em que não está trabalhando.  
-Isso novamente faz parte dos [nossos valores] (https://github.com/s1mbi0se/company/wiki/Nossos-Valores): "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"  
+Isso novamente faz parte dos [nossos valores](https://github.com/s1mbi0se/company/wiki/Nossos-Valores): "Se deseja chegar onde as outras pessoas não chegam, precisa fazer algo que as outras pessoas não fazem"  
 
 Nosso estilo de gestão é muito simples: toda pessoa inicia tendo liberdade para fazer o que bem entender, porém, se não entregar os projetos no prazo e não tiver insistentemente pedido ajuda para tentar cumprir as metas, passará a ser micro-gerenciado, até que possa readquirir nossa confiança para ter liberdade plena.  
 
