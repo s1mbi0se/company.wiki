@@ -1,4 +1,4 @@
-Apesar de não termos e acreditarmos em benefícios para "funcionários" ([leia mais sobre isso aqui] (https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)), nos preocupamos com a saúde das nossas pessoas, afinal, ninguém consegue desempenhar um bom papel na vida profissional se não estiver bem na vida pessoal (e com saúde).  
+Apesar de não termos e acreditarmos em benefícios para "funcionários" ([leia mais sobre isso aqui](https://github.com/s1mbi0se/company/wiki/Forma%20de%20Contrata%C3%A7%C3%A3o%20e%20Benef%C3%ADcios#benef%C3%ADcios)), nos preocupamos com a saúde das nossas pessoas, afinal, ninguém consegue desempenhar um bom papel na vida profissional se não estiver bem na vida pessoal (e com saúde).  
 
 Diante disso, criamos a iniciativa chamada de "Minha Saúde, Minha Vida" (ainda precisamos mudar o nome, (risos) pois lembra muito o "Minha Casa, Minha Vida"), que visa incentivar e garantir que nossas pessoas estejam com sua saúde "em dia".
 
@@ -16,4 +16,4 @@ Caso as metas sejam atingidas, a Simbiose pode reembolsar uma parte dos investim
 
 Caso deseje participar dessa iniciativa, basta preencher o formulário abaixo e aguardar a aprovação da diretoria da Simbiose:
 
-[Formulário de Inscrição do Minha Saúde, Minha Vida] (https://docs.google.com/a/simbioseventures.com/forms/d/18Mj7r2TUEyKkuQiDzuomR6dLFIsSq85VxAaKeEgZGhk/viewform?usp=send_form)
+[Formulário de Inscrição do Minha Saúde, Minha Vida](https://docs.google.com/a/simbioseventures.com/forms/d/18Mj7r2TUEyKkuQiDzuomR6dLFIsSq85VxAaKeEgZGhk/viewform?usp=send_form)
