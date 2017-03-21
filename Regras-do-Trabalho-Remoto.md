@@ -1,6 +1,6 @@
 Essas são algumas regras de trabalho da Simbiose que não são negociáveis.
 
-Se alguma das regras abaixo não for cumprida, entenderemos que a pessoa não possui o perfil para atingir o [nosso sonho] (nosso sonho) e, portanto, deva buscar outro local para trabalhar.
+Se alguma das regras abaixo não for cumprida, entenderemos que a pessoa não possui o perfil para atingir o [nosso sonho](nosso-sonho) e, portanto, deva buscar outro local para trabalhar.
 
 * **Você deve ter um local de trabalho próprio/adequado;**  
 Não é porque você trabalha de casa que irá ficar na cozinha, sala de TV, etc..  
