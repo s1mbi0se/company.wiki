@@ -1,9 +1,9 @@
 Todas as pessoas que trabalham na Simbiose são constantemente e fortemente cobradas sobre organização, disciplina e cumprimento de metas, pois acreditamos que sem isso, ninguém consiga chegar a lugar algum.
 
-Diante disso, temos duas formas de avaliação das pessoas que trabalham conosco, sendo uma individual, que acontece semestralmente e está relacionada ao [plano de carreira] (plano de carreira) e outra em grupo, que acontece mensalmente (ou bimestralmente) e está relacionada a características e comportamentos de cada pessoa em comparação a todos os demais membros da equipe.
+Diante disso, temos duas formas de avaliação das pessoas que trabalham conosco, sendo uma individual, que acontece semestralmente e está relacionada ao [plano de carreira](plano-de-carreira) e outra em grupo, que acontece mensalmente (ou bimestralmente) e está relacionada a características e comportamentos de cada pessoa em comparação a todos os demais membros da equipe.
 
 ## Avaliação individual semestral
-Essa avaliação é individual, privada e está relacionada ao [plano de carreira] (plano de carreira) da Simbiose.
+Essa avaliação é individual, privada e está relacionada ao [plano de carreira](plano-de-carreira) da Simbiose.
 
 A cada 6 meses, a contar da entrada da pessoa na empresa, realizamos uma avaliação detalhada de cada membro da equipe, em conjunto com o mesmo, de acordo com todos os itens (habilidades) que compõem o plano de carreira da Simbiose.
 
