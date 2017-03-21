@@ -10,7 +10,7 @@ Obviamente, a grande maioria das pessoas que trabalham conosco possuem uma carga
 
 Através do link abaixo, (disponível apenas para pessoas da Simbiose), é possível visualizar o horário de trabalho de todas as pessoas da empresa.
 
-[Horário de Trabalho da Equipe] (https://docs.google.com/spreadsheets/d/1c2MoT5s4p2SZEM5-RpTXE77UGWkWu4-7m5POjEvC8_w/edit#gid=0&vpid=C4)
+[Horário de Trabalho da Equipe](https://docs.google.com/spreadsheets/d/1c2MoT5s4p2SZEM5-RpTXE77UGWkWu4-7m5POjEvC8_w/edit#gid=0&vpid=C4)
 
 **Como preencher a planilha de horários:**  
 1) Essa planilha está acessível apenas usando a conta de email da Simbiose;  
@@ -19,7 +19,7 @@ Através do link abaixo, (disponível apenas para pessoas da Simbiose), é poss�
 4) Coloque horários que você consiga cumprir 99% das vezes... Não adianta colocar um horário e nunca cumprir (chegar atrasado).  
 
 **Observações e Regras sobre os horários:**  
-1) Seus horários de trabalho devem coincidir com os horários das [reuniões oficiais] (Reuniões%20Oficiais%20e%20Horários) da Simbiose;  
+1) Seus horários de trabalho devem coincidir com os horários das [reuniões oficiais](Reuniões%20Oficiais%20e%20Horários) da Simbiose;  
 2) Se você já sabe que em determinado dia da semana e/ou em um horário específico possui algum compromisso e que ficará ausente, deixe o horário em branco;  
 3) Seus horários não devem ser blocos com menos de 3 horas cada, isso é, não pode fazer 2 horas, depois mais 2 horas, depois mais 2 horas, em horários totalmente diferentes; (tirando as exceções acima mencionadas e os almoços)  
 4) Os horários de almoço e/ou lanche devem ficar em branco; (mas você pode fazer 6 horas "diretas" se preferir)  
