@@ -1,14 +1,14 @@
-Como descrito em detalhes na página que explica sobre nossa [cultura de remuneração e crescimento] (https://github.com/s1mbi0se/company/wiki/Nossa%20Cultura#cultura-sobre-remunera%C3%A7%C3%A3o-e-crescimento), [nosso sonho] (nosso sonho) é "desenvolver brasileiros incríveis para que criem grandes negócios, melhorando a vida de pessoas e empresas, através de inteligência de dados".
+Como descrito em detalhes na página que explica sobre nossa [cultura de remuneração e crescimento](https://github.com/s1mbi0se/company/wiki/Nossa%20Cultura#cultura-sobre-remunera%C3%A7%C3%A3o-e-crescimento), [nosso sonho](nosso-sonho) é "desenvolver brasileiros incríveis para que criem grandes negócios, melhorando a vida de pessoas e empresas, através de inteligência de dados".
 
 Ainda assim, enquanto cada pessoa da nossa equipe aprende, evolui e se prepara para empreender e lançar suas próprias iniciativas, criamos um plano de carreira que serve como base para o crescimento da remuneração dentro da empresa.
 
-É muito importante ressaltar que não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "criação de empresas bilionárias" e, consequentemente, a concretização do [nosso sonho] (nosso sonho).
+É muito importante ressaltar que não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "criação de empresas bilionárias" e, consequentemente, a concretização do [nosso sonho](nosso-sonho).
 
 ## O plano de carreira
 
 O plano de carreira da Simbiose é público e pode ser acessado através do link abaixo:  
 
-[Plano de Carreira Simbiose Ventures] (https://github.com/s1mbi0se/company/blob/master/plano_de_carreira/Plano%20Carreira%20Simbiose%20Oficial.xlsx)
+[Plano de Carreira Simbiose Ventures](https://github.com/s1mbi0se/company/blob/master/plano_de_carreira/Plano%20Carreira%20Simbiose%20Oficial.xlsx)
 
 O plano de carreira funciona com base na avaliação e classificação de cada pessoa da equipe de acordo com suas competências/habilidades divididas em dois grandes grupos, sendo um grupo técnico e outro geral.  
 
@@ -30,7 +30,7 @@ Caso a pessoa apresente crescimento, cumpra com as regras acima descritas e, con
 
 Caso a pessoa não atinja a pontuação mínima necessária para que possa ser promovida, permanecerá com a mesma remuneração até a próxima avaliação de desempenho, que acontecerá dentro de 6 meses.
 
-Caso a pessoa não apresente evoluções / melhoras em duas avaliações consecutivas, provavelmente será convidada a deixar de trabalhar conosco, visto que não compartilha dos [nossos valores] (nossos valores) e, consequentemente, não é a pessoa ideal para nos ajudar a conquistar o [nosso sonho] (nosso sonho).
+Caso a pessoa não apresente evoluções / melhoras em duas avaliações consecutivas, provavelmente será convidada a deixar de trabalhar conosco, visto que não compartilha dos [nossos valores](nossos-valores) e, consequentemente, não é a pessoa ideal para nos ajudar a conquistar o [nosso sonho](nosso-sonho).
 
 **IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, começar de baixo, tendo sua remuneração inicial a primeira faixa do plano de carreira! Ninguém pode iniciar ganhando mais do que estabelece a primeira faixa do plano de carreira, independentemente de quem seja ou quais competências e qualificações tenha.
 Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira avaliação de desempenho, que acontece religiosamente após 6 meses da data de entrada na empresa.
