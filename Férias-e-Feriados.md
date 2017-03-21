@@ -9,7 +9,7 @@ Você pode visualizar todos os feriados que seguimos na Simbiose através do cal
 
 ## Calendário Oficial Simbiose  
 
-[Calendário Oficial de 2016] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/178deacDY0OyigXjByByNnFEitbc-xVNFMY5uqU-uepg/edit?usp=sharing)  
+[Calendário Oficial de 2017](https://docs.google.com/a/openmail.com.br/spreadsheets/d/178deacDY0OyigXjByByNnFEitbc-xVNFMY5uqU-uepg/edit?usp=sharing)  
 (link acessível apenas para pessoas da Simbiose)
 
 * Pontos Facultativos: As datas marcadas como "ponto facultativo", caso não seja trabalhado pela pessoa, serão descontadas do pagamento de cada pessoa no mês em questão ou então das férias, a exclusivo critério da Simbiose.
@@ -21,4 +21,4 @@ Conforme estabelece a lei, a cada 12 meses trabalhados, a pessoa possui 30 dias 
 
 As férias deverão ser previamente agendadas e acordadas com a diretoria da Simbiose, com antecedência mínima de 60 dias.
 
-Para iniciar o processo de agendamento de férias, por favor, siga o [procedimento de solicitações para o RH] (Procedimento%20para%20Solicitações%20ao%20RH).
+Para iniciar o processo de agendamento de férias, por favor, siga o [procedimento de solicitações para o RH](Procedimento%20para%20Solicitações%20ao%20RH).
