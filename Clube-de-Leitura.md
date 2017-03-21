@@ -1,4 +1,4 @@
-Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo] (http://techcrunch.com/2016/02/21/how-to-use-a-book-club-to-turn-your-startup-into-a-learning-machine/), onde possamos discutir e trocar ideias sobre as visões e conceitos apresentados nos livros escolhidos pelo grupo.
+Decidimos criar um Clube de Leitura na Simbiose após lermos [esse artigo](http://techcrunch.com/2016/02/21/how-to-use-a-book-club-to-turn-your-startup-into-a-learning-machine/), onde possamos discutir e trocar ideias sobre as visões e conceitos apresentados nos livros escolhidos pelo grupo.
 
 ## Histórico de leituras:
 
@@ -58,13 +58,13 @@ Para incentivar todos do clube a manterem suas leituras em dia, criamos o sistem
 
 Caso deseje participar do Clube de Leitura da Simbiose, basta preencher o formulário abaixo e estar presente virtualmente no dia e horário marcado para a reunião do grupo:
 
-[Formulário de Inscrição no Clube de Leitura da Simbiose] (https://docs.google.com/a/simbioseventures.com/forms/d/1Mibi1uRLK2TOhoSWDaKksjYNPjkNOuiRN10RBW61cfU/viewform?usp=send_form)
+[Formulário de Inscrição no Clube de Leitura da Simbiose](https://docs.google.com/a/simbioseventures.com/forms/d/1Mibi1uRLK2TOhoSWDaKksjYNPjkNOuiRN10RBW61cfU/viewform?usp=send_form)
 
 ## Participantes:  
 
 Através do link abaixo (disponível apenas para pessoas da Simbiose), é possível visualizar todos as pessoas que estão participando do Clube de Leitura da Simbiose, bem como o livro que está sendo lido atualmente:
 
-[Participantes do Clube de Leitura da Simbiose] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1MhyTKgonUo6lS1Wpgctkyyi1jmrlhdCS6GxI_nE33fk/edit?usp=sharing)
+[Participantes do Clube de Leitura da Simbiose](https://docs.google.com/a/openmail.com.br/spreadsheets/d/1MhyTKgonUo6lS1Wpgctkyyi1jmrlhdCS6GxI_nE33fk/edit?usp=sharing)
 
 ## Referências:
 
