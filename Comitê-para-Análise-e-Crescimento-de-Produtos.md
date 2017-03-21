@@ -6,8 +6,8 @@ Qualquer idéia ou sugestão é válida e pode ser testada, mas precisa estar al
 
 Para que essa reunião seja produtiva, é de extrema importância que todos os participantes leiam frequentemente dicas, sugestões, estratégicas e estudos de casos divulgados no site abaixo:
 
-[Growth Hackers - growthhackers.com] (http://growthhackers.com/)
+[Growth Hackers - growthhackers.com](http://growthhackers.com/)
 
 Cada vez que aprendermos que uma estratégia funcionou ou não, devemos incluí-la no documento abaixo, que deverá ser utilizada como fonte de inspiração futura para qualquer novo produto que lançarmos.
 
-[Aprendizados do Comitê de Análise e Growth de Produtos] (https://docs.google.com/a/openmail.com.br/spreadsheets/d/1tvTsbKD3H4oNqpubqZvne5XZahIDklV-_T_6L1ISVLw/)
+[Aprendizados do Comitê de Análise e Growth de Produtos](https://docs.google.com/a/openmail.com.br/spreadsheets/d/1tvTsbKD3H4oNqpubqZvne5XZahIDklV-_T_6L1ISVLw/)
