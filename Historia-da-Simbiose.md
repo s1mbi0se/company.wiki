@@ -6,13 +6,13 @@ O plano da Simbiose sempre foi muito arrojado, muito mais difícil e complexo qu
 
 Queríamos realmente criar tecnologia, não apenas usá-las, como fazem 99% das empresas brasileiras.  
 
-Acreditávamos, desde o início, na criação de um ecossistema simbiótico de tecnologia e dados. (em decorrência disso veio o nome [Simbiose Ventures] )(https://github.com/s1mbi0se/company/wiki/Por-que-Simbiose%3F).
+Acreditávamos, desde o início, na criação de um ecossistema simbiótico de tecnologia e dados. (em decorrência disso veio o nome [Simbiose Ventures](https://github.com/s1mbi0se/company/wiki/Por-que-Simbiose%3F)).
 
 O fato é que, em 2012 (e sinceramente até hoje, 13 de Fevereiro de 2016), não tivemos a oportunidade de conhecer investidores brasileiros com verdadeira competência e know-how para investimento em empresas que realmente queiram criar tecnologia e não simplesmente copiar algo que já existe "lá fora", os chamados "copycat".
 
 ### Agosto de 2012
 
-Então, após apresentar o "Sonho Simbiose" para diversos investidores e nenhum deles entender ou se interessar, decidimos começar sozinhos, fazer o que os Americanos chamam de [Bootstrapping] (https://pt.wikipedia.org/wiki/Bootstrapping#Administra.C3.A7.C3.A3o), começar "por conta própria".
+Então, após apresentar o "Sonho Simbiose" para diversos investidores e nenhum deles entender ou se interessar, decidimos começar sozinhos, fazer o que os Americanos chamam de [Bootstrapping](https://pt.wikipedia.org/wiki/Bootstrapping#Administra.C3.A7.C3.A3o), começar "por conta própria".
 
 Contratamos dois desenvolvedores, que nos meses seguintes iniciaram a criação do que seria uma das mais inovadoras e robustas plataformas de processamento de dados já criada por uma empresa na América Latina.
 
@@ -53,7 +53,7 @@ Durante todo o ano de 2015 nós fizemos um completo realinhamento na empresa, pr
 
 Foi nesse grande realinhamento que mudamos totalmente o formato e sonho da empresa, deixando de ser apenas uma empresa que cria produtos de alta tecnologia, para sermos um verdadeiro ecossistema para desenvolvimento e apoio de bons desenvolvedores que queiram empreender, utilizando como base tudo o que já aprendemos, nossos erros e acertos.  
 
-Entenda mais sobre isso lendo sobre o [Nosso Sonho] (Nosso Sonho).
+Entenda mais sobre isso lendo sobre o [Nosso Sonho](Nosso-Sonho).
 
 Ainda em 2015, trabalhamos fortemente na idealização e criação de diversos novos produtos que utilizam nossa plataforma de processamento de dados, bem como todos nossos dados, para prover serviços e produtos que melhorem a vida de empresas e pessoas.
 
