@@ -1,4 +1,4 @@
-Além de tudo que já descrevemos em [nossos valores] (nossos valores) e [nossa cultura] (nossa cultura), relacionamos abaixo, alguns itens específicos que demonstram o perfil de pessoas que buscamos (ou não), para cada área da empresa.
+Além de tudo que já descrevemos em [nossos valores](nossos-valores) e [nossa cultura](nossa-cultura), relacionamos abaixo, alguns itens específicos que demonstram o perfil de pessoas que buscamos (ou não), para cada área da empresa.
 
 ### Desenvolvimento (Frontend e Backend)
 Que tipo de profissionais estamos buscando:  
