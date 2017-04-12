@@ -23,7 +23,7 @@ Através do link abaixo, (disponível apenas para pessoas da Simbiose), é poss�
 2) Se você já sabe que em determinado dia da semana e/ou em um horário específico possui algum compromisso e que ficará ausente, deixe o horário em branco;  
 3) Seus horários não devem ser blocos com menos de 3 horas cada, isso é, não pode fazer 2 horas, depois mais 2 horas, depois mais 2 horas, em horários totalmente diferentes; (tirando as exceções acima mencionadas e os almoços)  
 4) Os horários de almoço e/ou lanche devem ficar em branco; (mas você pode fazer 6 horas "diretas" se preferir)  
-5) Seus horários preferencialmente não devem superar 6 horas por dia;  
-6) Caso, excepcionalmente, precise fazer 5 horas em um determinado dia da semana, essa 1 hora restante deve ser "compensada" em outro dia da MESMA semana;  
-7) Seus horários de trabalho devem ser alocados entre 7:00 AM e 20:00 PM, de segunda-feira a sexta-feira.  
+5) Seus horários preferencialmente não devem superar 8 horas por dia;  
+6) Caso, excepcionalmente, precise fazer 3 horas em um determinado dia da semana, essas 3 horas restantes devem ser "compensadas" em outros dias da MESMA semana;  
+7) Seus horários de trabalho devem ser alocados entre 7:00 AM e 21:00 PM, de segunda-feira a sexta-feira.  
 7) O total de horas trabalhadas na semana deve ser igual a 30; 
