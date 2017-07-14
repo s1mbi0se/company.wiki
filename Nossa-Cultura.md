@@ -15,6 +15,10 @@ Entenda que você será cobrado como se essa empresa fosse sua. Portanto, se voc
 
 Resumindo: "missão dada, missão cumprida, ponto final!"
 
+Como o Ben Horowitz, um dos principais investidores dos EUA diz em seu livro "Hard Thing About Hard Things":
+
+> "Great CEOs face the **pain**. They deal with the **sleepless nights**, the **cold sweats**, and what my friend the great Alfred Chuang (legendary cofounder and CEO of BEA Systems) calls **“the torture.”** Whenever I meet a successful CEO, I ask them how they did it. Mediocre CEOs point to their brilliant strategic moves or their intuitive business sense or a variety of other self-congratulatory explanations. The great CEOs tend to be remarkably consistent in their answers. They all say, **“I didn’t quit.**"
+
 ## Cultura sobre pessoas
 Acreditamos totalmente em meritocracia, considerando que as pessoas partam da mesma base e tenham as mesmas condições para crescimento e demonstração de suas capacidades e competências.  
 
