@@ -24,7 +24,7 @@ Acreditamos que o conhecimento que irá adquirir na Simbiose seja muito mais val
 
 ### Quantidade de horas
 
-* Se você é um estudante de educação especial ou dos anos finais do ensino fundamental, deverá trabalhar quatro (4) horas diárias, totalizando vinte (20) horas semanais;
+* Se você é um estudante dos anos finais do ensino fundamental, deverá trabalhar quatro (4) horas diárias, totalizando vinte (20) horas semanais;
 
 * Se você é um estudante do ensino superior, da educação profissional de nível médio ou do ensino médio regular, deverá trabalhar seis (6) horas diárias, totalizando trinta (30) horas semanais;
 
