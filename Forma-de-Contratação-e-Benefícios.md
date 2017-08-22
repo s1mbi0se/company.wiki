@@ -4,7 +4,7 @@ Infelizmente, apesar de diversas empresas de tecnologia frequentemente utilizare
 Diante disso, mesmo sendo contra nosso desejo/vontade, pois acreditamos que o governo administra muito mal o dinheiro que destinamos ao pagamento de impostos e encargos, nossa única forma de contratação é CLT.
 
 ## Benefícios
-Como 100% da nossa equipe trabalha remotamente (home office), não oferecemos benefícios como Vale Refeição e Vale Transporte.
+Como 100% da nossa equipe trabalha remotamente (home office), não oferecemos benefícios como Vale Refeição e Vale Transporte. Buscamos compensar essa ausência de benefícios com a possibilidade de rápido crescimento na remuneração através de nosso [plano de carreira](plano-de-carreira).
 
 Quanto a outros tipos de benefícios como Assistência Médica e Odontológica, acreditamos que são totalmente contra a [nossa cultura](nossa-cultura) e o [nosso sonho](nosso-sonho).
 
