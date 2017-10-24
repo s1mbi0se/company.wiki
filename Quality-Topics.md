@@ -67,7 +67,7 @@ As regras não foram criadas para impôr preferências pessoais de quaisquer mem
 
 Como consequência das regras serem usadas para melhor o trabalho, qualidade e consistência, elas podem ser mudadas, caso uma maneira mais interessante e produtiva apareça, portanto, não são absolutas. Caso tenha sugestões para melhores de nosso processo, basta entrar em contato e iremos todos discutir em conjunto.
 
-Todos os padrões devem ser seguidos conforme orientado em cada um, para qualquer dúvida, sinta-se a vontade para fazer perguntas no chat da empresa ou enviando e-mail para: maximiliano AT simbioseventures DOT com
+Todos os padrões devem ser seguidos conforme orientado em cada um, para qualquer dúvida, sinta-se a vontade para fazer perguntas no chat da empresa ou enviando e-mail para: joaop AT simbioseventures DOT com
 
 ## Versioning e Branching
 
@@ -88,8 +88,9 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Production releases branch:** `master`
 - **Development branch:** `develop`
 - **Feature branches:** `feature/nome-da-feature`
+- **Optimization branches:** `optimization/nome-da-otimização`
+- **Fixbugs branches:** `fixbug/bug-sendo-resolvido`
 - **Release branches:** `release/x.x.x`
-- **Hotfix branches:** `hotfix/nome-do-bug`
 
 ### Ferramenta git flow
 Embora não seja obrigatório, é sugerido que se use a ferramenta `git flow` para gerenciar o trabalho no repositório, pois ela disponibiliza alguns comandos para diminuir o "trabalho braçal" que o modelo impõe.
@@ -108,18 +109,20 @@ O Code Review é o processo em que integrantes do time revisam o código feito "
 
 É algo importantíssimo para assegurar a qualidade e padronização do código e prevenir erros antes mesmo deles chegarem no branch de desenvolvimento, e consequentemente em produção.
 
+Assim que as PRs forem sendo finalizadas e necessitarem de revisão, avise os responsáveis pela qualidade para que escolham os membros responsáveis pela revisão de tais PRs.
+
 ### Processo
 Adotaremos o seguinte processo:
 
-1. Ao finalizar uma `feature` ou `hotfix`, antes de dar o `git flow feature finish xxx` você deve fazer `push` do seu `branch` (se ainda não o fez), e no github criar um Pull Request (Chamarei de PR daqui pra frente).
+1. Ao finalizar uma `feature`, `optimization` ou `fixbug`, você deve fazer `push` do seu `branch` (se ainda não o fez), e no github criar um Pull Request (Chamarei de PR daqui pra frente).
     - Dica: Se não sabe como criar um PR, veja esse link: https://help.github.com/articles/using-pull-requests/.
 2. O PR deve ser do `branch` que você acabou de desenvolver para o branch `develop`.
-3. Tendo criado o PR, repasse o link para os outros integrantes do projeto para que eles possam fazer o Review.
-4. Cada integrante deve revisar o código e fazer comentários acerca de possíveis falhas, sempre marcando o dono do código na linha em que encontrou a falha (isso pode ser feito digitando o `@` e procurando pelo nome do usuário do github). Todo esse processo deve ser feito na própria página do PR, facilitando tanto a leitura do código quanto os comentários direcionados ao dono.
+3. Tendo criado o PR, repasse o link para os outros integrantes responsáveis do projeto para que eles possam fazer o Review.
+4. O integrante responsável deve revisar o código e fazer comentários acerca de possíveis falhas, sempre marcando o dono do código na linha em que encontrou a falha (isso pode ser feito digitando o `@` e procurando pelo nome do usuário do github). Todo esse processo deve ser feito na própria página do PR, facilitando tanto a leitura do código quanto os comentários direcionados ao dono.
 5. Ao termino do review - caso tenha encontrado algum erro - o reviewer deve comunicar seu colega, e pedir que ele verifique os comentários e corrija os erros, e que depois o comunique para que ele possa revisar novamente.
 6. O dono do código deve fazer correções em seu `branch` e dar um `push`, o PR será modificado automaticamente, bastando os reviewers acessarem a página de novo para ver as modificações.
 7. Caso, após as modificações, o reviewer encontrar mais erros, execute novamente o passo 5 e 6.
-8. Em caso de não existir mais nenhum erro no PR, o reviewer comunica ao dono que o código está OK e que ele pode finalizar sua `feature` ou `hotfix`. Para isso, basta que o dono do PR continue o seu `git flow` normalmente, o PR vai ser finalizado automaticamente quando o dono fizer `push` do branch `develop` modificado. Importante: Não fazer merge ou fechar o PR manualmente, pois pode atrapalhar o `flow`.
+8. Em caso de não existir mais nenhum erro no PR, o reviewer comunica ao dono que o código está OK e então o PR poderá ser finalizado por algum dos membros responsáveis.
 
 ### Quantidade de reviewers
 Conforme vimos no passo 8 da lista anterior, somente após o "OK" do reviewer é que o dono do branch pode finalizar sua feature.
@@ -164,6 +167,8 @@ Usar esses padrões é o MÍNIMO que se espera de alguém programando nessas lin
 Para ajudar a manter o estilo correto, os editores contam com funcionalidades e plugins que marcam e avisam quando o código não está em conformidade com eles.
 
 Abaixo listamos padrões universais de estilo para linguagens específicas. E plugins que podem ajudar a mantê-las.
+
+Instauraremos aos poucos os arquivos de code-style para que seja possível a padronização automática do código usado. Assim que validados pela equipe estarão disponíveis aqui na WIKI.
 
 ### Python
 O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/dev/peps/pep-0008/).
@@ -355,105 +360,9 @@ Esse outro artigo explica de forma geral e menos técnica (ainda assim é mais i
 
 ## Organização de tarefas
 
-Para padronizar a organização de tarefas e evitar que ao início de um projeto cada time tenha que pensar num modo próprio, vamos descrever nesse tópico uma estrutura de organização de tarefas para aumentar a produtividade e se encaixar com o modelo do Git Flow. Para isso, usaremos o Trello, que conta com boa parte das funcionalides que precisamos para que o desenvolvimento seja fluido.
-
-OBS: O fluxo e o formato das listas foi em sua maior parte inspirado no PivotalTracker, um ótimo gerenciador de tarefas de projetos tecnológicos. Que utiliza um fluxo rígido, focado e bem estruturado.
-
-### Listas
-A imagem abaixo ilustra as listas ou colunas que usamos para a nossa estrutura.
-
-[[images/quality-topics/Board_lists1.png]]
-
-- **Backlog:** Contem todas as tarefas a serem feitas.
-- **In Progress:** Contem todas as tarefas sendo feitas atualmente.
-- **Done - Develop:** Contem tarefas que foram finalizadas e se encontram no branch `develop` (vide Git Flow), ou seja, ainda não foram lançadas em uma versão
-- **Done - Master:** Contem tarefas que foram finalizadas e se encontram no branch `master`, ou seja, já foram lançadas em uma versão
-
-O fluxo das tarefas devem seguir a seguinte ordem:  
-Backlog -> In Progress -> Done - Develop - Done - Master
-
-#### Lista bônus
-
-A lista "Icebox" serve para armazenar idéias e pensamentos de funcionalidades futuras do produto, que PODEM ou NÃO entrar no "Backlog", para aí sim, vir a serem executadas. É interessante sempre que alguma idéia surgir, coloca-la no "Icebox", assim ela não será "perdida".
-
-[[images/quality-topics/Board_lists2.png]]
-
-### Tipos de tarefas e etiquetas
-Para melhor ilustrar o que cada tarefa é, vamos usar um conjunto padronizado de cores. A imagem abaixo mostra tarefas cadastradas com uma etiqueta associada, uma etiqueta é representada por uma cor.
-
-[[images/quality-topics/Tasks_board.png]]
-
-Significado das etiquetas:
-
-[[images/quality-topics/Tags.png]]
-
-- **FEATURE:** Representa uma nova funcionalidade a ser adicionada ao produto.
-- **RELEASE:** Representa uma versão específica, não é uma tarefa a ser feita, mas um marco a ser alcançado (mais detalhes sobre seu uso a seguir).
-- **BUG:** Um defeito existente no produto que precisa ser corrigido.
-- **DOC:** Uma parte da documentação que precisa ser escrita na wiki.
-- **CHORE:** Uma tarefa pontual, não necessariamente ligado ao código, por exemplo: Configuração de um servidor, criação do Dockerfile, cadastro de SSL no domínio.
-
-### Ordem, prioridade e versão
-
-A ordem em que as tarefas estão dispostas devem representar a prioridade em que devem ser executadas, conforme a seta vermelha da imagem:
-
-[[images/quality-topics/Tasks_priority1.png]]
-
-Mais especificamente, as tarefas devem ser feitas tendo como meta alcançar a próxima versão. Conforme a seta verde da imagem:
-
-[[images/quality-topics/Tasks_priority2.png]]
-
-Logo, na imagem de exemplo, você não deveria começar a fazer a "Feature 3" se todas as tarefas antes da "Versão 0.1" não tiverem sido concluídas e chegado até o "Done - Master".
-
-Imagem para ser usada como exemplo nas dúvidas abaixo:
-[[images/quality-topics/Tasks_priority3.png]]
-
-**Dúvida:** Como vou saber em qual versão está a tarefa que estou fazendo?  
-**Resposta:** Seguindo o exemplo da imagem acima: Se existem features na lista "In Progress" e a "Versão 0.1" está no "Backlog", isso quer dizer a "Versão 0.1" ainda não foi lançada e que você está trabalhando nela.
-
-**Dúvida:** E se todas as tarefas da "Versão 0.1" já estiverem alocadas, não posso pegar uma seguinte?  
-**Resposta:** Pode sim, só tenha em mente que você estará fazendo algo de uma versão futura, e portanto ela não poderá ser colocada em "Done - Develop" e "Done - Master" até que as tarefas da "Versão 0.1" tenham sido lançadas.
-
-### Detalhe de uma tarefa
-O Trello já conta com diversas funcionalidades que podemos usar para trabalhar melhor com uma tarefa. Confira a imagem:
-
-[[images/quality-topics/Task_detail.png]]
-
-Você pode (e deve) fornecer o máximo de detalhes possível sobre a tarefa na descrição, para auxiliar outros desenvolvedores e você mesmo no futuro.
-
-A tarefa também conta com a opção de:
-
-- Adicionar checklists
-- Data de entrega
-- Membros que fazem parte da tarefa
-- Comentários e menções entre os membros da equipe
-- Anexação de arquivos
-
-### Exemplo de fluxo de uma versão
-
-**Passo 1:** Tarefas "Feature 1" e "Feature 2" passam da lista "Backlog" para "In Progress" e começam a serem executadas.
-
-[[images/quality-topics/Task_flow_1.png]]
-
-**Passo 2:** Tarefas "Feature 1" e "Feature 2" são finalizadas e passam da lista "In Progress" para "Done - Develop". Tarefa "Documentação Instalação" passa da lista "Backlog" para "In Progress" e começa a serem executadas.
-
-[[images/quality-topics/Task_flow_2.png]]
-
-**Passo 3:** Tarefa "Documentação Instalação" é finalizada e passa da lista "In Progress" para "Done - Develop"
-
-[[images/quality-topics/Task_flow_3.png]]
-
-**Passo 4:** Como todas as tarefas da "Versão 0.1" foram finalizadas (já estão no branch `develop`, elas passam da lista "Done - Develop" para "Done - Master", e a tarefa RELEASE "Versão 0.1" passa do "Backlog" para o "Done - Master". Isso deve ser feito em conjunto com a ferramente de lançamento de versão do Git Flow. E assim, oficialmente a "Versão 0.1" está finalizada e lançada. Detalhe: A versão passa a ficar na parte superior da lista "Done - Master" para deixar claro que é a mais recente.
-
-[[images/quality-topics/Task_flow_4.png]]
-
-**Outro fluxo:** Nessa imagem os passos são pulados direto para o último, para exemplificar uma nova versão lançada. Dessa vez, a "Versão 0.5" é a mais nova, e para ser alcançada foram feitas as tarefas "Feature 3" e "Feature 4", evidentemente tendo passado por todo o fluxo normal.
-
-[[images/quality-topics/Task_flow_5.png]]
-
-### Software
-O Software usado para desenhar as imagens acima foi o Skitch:  
-https://evernote.com/intl/pt-br/skitch/
+Para nossa organização de tarefas atualmente utilizaremos temporariamente a planilha geral em que cada um fica responsável por atualizá-la e mantê-la sempre de acordo com o status da atividade sendo desenvolvida.
+A planilha pode ser acessada no link abaixo:
+- https://docs.google.com/spreadsheets/d/1j4Yl_S0Xiq86lmNuXaFcZFpZX0hxczysFujkkPIlwKc/edit#gid=0
 
 ## Padrões de API
 Nesta seção serão descritos diversos padrões para uso de APIs.  
