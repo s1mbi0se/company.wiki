@@ -22,7 +22,7 @@ Stephen Covey, Os hábitos das pessoas altamente eficazes.
   - Não dê muito valor para quem disser que algo é impossível de ser feito / realizado;
   - Sonhe grande e não tenha medo do fracasso;  
 - Seja rápido e tenha senso de urgência;  
-- Trabalhe sempre sob pressão (você só descobre seus novos limites após superar os anteriores);  
+- Trabalhe 99% do tempo sob pressão adequada (você só descobre seus novos limites após superar os anteriores);  
 - Jamais vá dormir com uma pergunta não respondida ou algo engasgado na garganta;  
   - Se não concorda com algo, fale, não gostou de alguma atitude, fale; Como diria Bernardinho: "Creio que errar na forma é aceitável, desde que não se duvide jamais da intenção."
 - Sempre pense em como cortar custos e gastos desnecessários (e até aqueles que parecem necessários);  
