@@ -162,7 +162,7 @@ Para ajudar a manter o estilo correto, os editores contam com funcionalidades e 
 Abaixo listamos padrões universais de estilo para linguagens específicas. E plugins que podem ajudar a mantê-las.
 
 Instauraremos aos poucos os arquivos de code-style para que seja possível a padronização automática do código usado. Assim que validados pela equipe estarão disponíveis aqui na WIKI.
-
+- CodeStyle atual: https://drive.google.com/open?id=1jb2iPV25je_ML6SEAJreJGxZcbDwHL7M
 ### Python
 O estilo de código mais conhecido do python é o [PEP8](https://www.python.org/dev/peps/pep-0008/).
 
