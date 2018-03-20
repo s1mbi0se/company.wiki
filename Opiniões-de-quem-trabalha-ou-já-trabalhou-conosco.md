@@ -4,7 +4,7 @@ Diante disso, apresentamos abaixo opiniões positivas e "negativas" (pontos de a
 
 É importante deixar claro que nosso objetivo é sempre melhorar e resolver qualquer questão que possa resultar em uma opinião "negativa" sobre a Simbiose, mas algumas coisas são simplesmente impossíveis de serem resolvidas (ou realmente não pretendemos resolver), pois fazem parte da [nossa cultura](nossa-cultura) e forma de trabalho.
 
-## Atualmente trabalham conosco
+
 ### Positivas
 
 Alan
@@ -25,8 +25,14 @@ Rafael F.
 Maurício
 > A diversidade dos projetos e a intensidade nas horas de trabalho acelera ainda mais no crescimento profissional. Aliado a isso, a Simbiose possui um método de trabalho diferenciado onde você mesmo faz o seu horário, otimizando conforme sua preferência e perfil, permitindo espaços generosos para aprender coisas novas.
 
+Arthur
+> A Simbiose é um lugar singular no quesito desenvolvimento pessoal e profissional, especialmente o primeiro. Lá você terá grandes oportunidades de crescer e será fortemente estimulado e cobrado por isso. Alguns exemplos: a empresa paga cursos, libera para conferencias, exige plano de metas (pessoais e técnicos) semestral, exige uma autocrítica semanal, exige um estudo semanal de desenvolvimento pessoal, entre outros.
+
+Pablo
+> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
+
 Alfredo
-> A Simbiose tem uma grande diversidade de projetos o que dá oportunidade para se trabalhar em diversas áreas técnicas focado em dados. Há uma grande possibilidade de crescimento pessoal, profissional e técnico, aonde é sempre exigido o melhor de você.
+> Acho que o melhor ponto da Simbiose são as pessoas, pessoal muito bom, disposto a te ajudar, compartilhar conhecimento. Apesar de um ambiente bem corrido, isso te faz evoluir bastante. Além de te permitir tomar decisões, evoluir o seu lado de "líder".
 
 ### "Negativas" (pontos de atenção)
 
@@ -47,25 +53,6 @@ Rafael F.
 
 Maurício
 > O fato de a maioria dos projetos ainda não terem sido lançados pode passar uma impressão de trabalhar e não ver o resultado, o que exige do profissional alta capacidade de visualização de todo o cenário em que se está inserido e entender o fluxo de como as coisas devem funcionar.
-
-## Já trabalharam conosco
-
-### Positivas
-
-Arthur
-> A Simbiose é um lugar singular no quesito desenvolvimento pessoal e profissional, especialmente o primeiro. Lá você terá grandes oportunidades de crescer e será fortemente estimulado e cobrado por isso. Alguns exemplos: a empresa paga cursos, libera para conferencias, exige plano de metas (pessoais e técnicos) semestral, exige uma autocrítica semanal, exige um estudo semanal de desenvolvimento pessoal, entre outros.
-
-Pablo
-> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
-
-Pablo
-> Aqui encontrei um ambiente que me fez correr contra o tempo para aprender uma infinidade de tecnologias, com um  job rotation frequente o aprendizado é constante. Todo esse aprendizado que não se limitou apenas a conhecimento técnico me fez crescer muito profissionalmente.
-
-Alfredo
-> Acho que o melhor ponto da Simbiose são as pessoas, pessoal muito bom, disposto a te ajudar, compartilhar conhecimento. Apesar de um ambiente bem corrido, isso te faz evoluir bastante. Além de te permitir tomar decisões, evoluir o seu lado de "líder".
-
-
-### "Negativas" (pontos de atenção)
 
 Arthur
 > Parte da cultura é estimular e extrair 110+% dos empreendedores (não se usa a palavra funcionário), então é relativamente comum/esperado se sobrecarregar. Mesmo que você esteja conseguindo cumprir os prazos acordados, logo o nível esperado vai subir e o ciclo se repete. Não é para todo mundo, pois literalmente não existe zona de conforto.
