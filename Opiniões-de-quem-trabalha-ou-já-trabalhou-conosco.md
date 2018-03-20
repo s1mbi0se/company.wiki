@@ -43,7 +43,7 @@ Matheus
 > Somos todos cobrados constantemente pelos nossos resultados e atitudes sem ninguém passando a mão nas nossas cabeças. Por isso, ou você aprende a lidar com esse tipo de pressão ou então vai ser complicado.
 
 Juarez
-> "Trabalho pesado, sempre tem muita coisa para fazer. Você pensa: vou ralar para terminar essa entrega super importante sem a qual a gente não sai do lugar e logo em seguida pega outra ideia super importante sem a qual a gente não sai do lugar. Isso é até interessante de certa forma, mas cria uma pressão de trabalhar além do expediente frequentemente"
+> Trabalho pesado, sempre tem muita coisa para fazer. Você pensa: vou ralar para terminar essa entrega super importante sem a qual a gente não sai do lugar e logo em seguida pega outra ideia super importante sem a qual a gente não sai do lugar. Isso é até interessante de certa forma, mas cria uma pressão de trabalhar além do expediente frequentemente.
 
 Rafael T.
 > A Simbiose é pior que um exército, temos que ter o máximo de disciplina e organização! Todos temos tarefas importantes e por isso sofremos uma pressão muito grande. Tenha noção de que a empresa precisa andar e que todos nela tem que andar no mesmo ritmo, aqui não tem moleza, você VAI ser cobrado, e muito!
