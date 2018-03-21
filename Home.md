@@ -26,10 +26,10 @@
   - [Como me candidatar](Como-me-candidatar)
   - [Estágio na Simbiose](Estágio-na-Simbiose)
   - [Por que trabalhar na Simbiose](Por-que-trabalhar-na-Simbiose)
-  - [O que perguntar para nossa equipe nas entrevistas?](O-que-perguntar-para-nossa-equipe-nas-entrevistas)
   - [O que (e quem) nós buscamos (ou não)](O-que-(e-quem)-nós-buscamos-(ou-não))
-  - [O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho](O-que-esperar-do-primeiro-dia,-semana,-mês,-semestre-e-ano-de-trabalho)
   - [Opiniões de quem trabalha ou já trabalhou conosco](Opiniões-de-quem-trabalha-ou-já-trabalhou-conosco)
+  - [O que esperar do primeiro dia, semana, mês, semestre e ano de trabalho](O-que-esperar-do-primeiro-dia,-semana,-mês,-semestre-e-ano-de-trabalho)
+  - [O que perguntar para nossa equipe nas entrevistas?](O-que-perguntar-para-nossa-equipe-nas-entrevistas)
 
 
 ## Projetos e Iniciativas Internas 
