@@ -5,7 +5,7 @@ Caso tenha interesse em sonhar conosco, basta preencher o formulário abaixo e a
 [Formulário de Inscrição no Processo Seletivo Técnico - 2018](https://docs.google.com/forms/d/e/1FAIpQLSeNRjBg2iqaY1v-I9y9mpCfCFlo8btlW9jVuPfFf7hsLocR0A/viewform)
 
 Detalhes do Processo:  
-http://medium.com/@simbioseventure/processo-de-seleção-simbiose-2017-f5da6eb4023e
+https://medium.com/@simbioseventure/processo-de-sele%C3%A7%C3%A3o-t%C3%A9cnico-2018-c40c53682076
 
 ---
 
