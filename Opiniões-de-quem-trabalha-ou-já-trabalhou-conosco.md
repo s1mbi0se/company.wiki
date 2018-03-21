@@ -1,9 +1,22 @@
 A Simbiose está longe de ser uma empresa perfeita e justamente por isso, acreditamos que transparência seja a base para o início de qualquer tipo de novo relacionamento.
 
-Diante disso, apresentamos abaixo opiniões positivas e "negativas" (pontos de atenção) de diversas pessoas que trabalham ou já trabalharam conosco.
+Diante disso, apresentamos abaixo opiniões positivas e negativas de diversas pessoas que trabalham ou já trabalharam conosco.
 
-É importante deixar claro que nosso objetivo é sempre melhorar e resolver qualquer questão que possa resultar em uma opinião "negativa" sobre a Simbiose, mas algumas coisas são simplesmente impossíveis de serem resolvidas (ou realmente não pretendemos resolver), pois fazem parte da [nossa cultura](nossa-cultura) e forma de trabalho.
+É importante deixar claro que nosso objetivo é sempre melhorar e resolver qualquer questão que possa resultar em uma opinião negativa sobre a Simbiose, mas algumas coisas são simplesmente impossíveis de serem resolvidas (ou realmente não pretendemos resolver), pois fazem parte da [nossa cultura](nossa-cultura) e forma de trabalho.
 
+## Opiniões por vídeo
+
+ José Neto | Rodrigo
+ --- | ---
+[![Opinião José Neto](http://img.youtube.com/vi/ZgY-cFIQPz8/0.jpg)](http://www.youtube.com/watch?v=ZgY-cFIQPz8) | [![Opinião Rodrigo](http://img.youtube.com/vi/AqkVSRxNMoQ/0.jpg)](http://www.youtube.com/watch?v=AqkVSRxNMoQ)
+ Rafael | Amanda
+[![Opinião Rafael](http://img.youtube.com/vi/zjUS2r3l-80/0.jpg)](http://www.youtube.com/watch?v=zjUS2r3l-80) | [![Opinião Amanda](http://img.youtube.com/vi/EQaBMIZOlig/0.jpg)](http://www.youtube.com/watch?v=EQaBMIZOlig)
+ João | Hermogenes
+[![Opinião João](http://img.youtube.com/vi/t6-zglaWong/0.jpg)](http://www.youtube.com/watch?v=t6-zglaWong) | [![Opinião Hermogenes](http://img.youtube.com/vi/pNuB6eqaCPI/0.jpg)](http://www.youtube.com/watch?v=pNuB6eqaCPI)
+ Lucas |
+[![Opinião Lucas](http://img.youtube.com/vi/qFdzIdjmxx8/0.jpg)](http://www.youtube.com/watch?v=qFdzIdjmxx8) | 
+
+## Opiniões por texto
 
 ### Positivas
 
@@ -34,7 +47,7 @@ Pablo
 Alfredo
 > Acho que o melhor ponto da Simbiose são as pessoas, pessoal muito bom, disposto a te ajudar, compartilhar conhecimento. Apesar de um ambiente bem corrido, isso te faz evoluir bastante. Além de te permitir tomar decisões, evoluir o seu lado de "líder".
 
-### "Negativas" (pontos de atenção)
+### Negativas
 
 Alan
 >  Ninguém pode se manter na sua zona de conforto, ou fazendo um esforço apenas mediano. É assumido que qualquer problema tem uma solução - e é seu dever encontra-la. Aqui, as expectativas estão bem acima da média:   todos precisam ter uma visão empreendedora, se comportarem como donos de seus projetos, e cada um é responsável  pelo seu próprio sucesso ou fracasso. 
