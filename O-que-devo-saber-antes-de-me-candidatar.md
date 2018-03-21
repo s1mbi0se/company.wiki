@@ -6,8 +6,8 @@ Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que voc
 
 **Importante:** Não perca tempo se inscrevendo no processo ANTES de ter lido e cumprido com as etapas descritas abaixo, pois sua inscrição certamente NÃO será considerada para a próxima fase.  
 
-### Opiniões
-Após ler tudo sobre nossa [cultura](nossa-cultura) e [valores](nossos-valores), é fundamental que você [assista aos vídeos e leia os depoimentos](Opiniões-de-quem-trabalha-ou-já-trabalhou-conosco) de quem trabalha ou já trabalhou conosco..   
+### Opiniões das nossas pessoas
+Antes de considerar trabalhar conosco, é fundamental que você [assista aos vídeos e leia os depoimentos](Opiniões-de-quem-trabalha-ou-já-trabalhou-conosco) de quem trabalha ou já trabalhou conosco.  
 
 ### Materiais de estudo
 Antes de você se inscrever em nosso processo de seleção, pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
@@ -58,7 +58,7 @@ Veja [o que (e quem) nós buscamos (ou não)](O-que-(e-quem)-nós-buscamos-(ou-n
 Veja os [fluxos e prazos](Fluxo-e-prazos) do processo de seleção e tenha certeza que eles estejam de acordo com suas expectativas e necessidades.  
 
 ### Decisão final
-Após ter lido todo o material acima, antes de tomar sua decisão final, sugerimos que leia também as [opiniões das pessoas que trabalham ou que já trabalharam conosco](Opiniões%20de%20quem%20trabalha%20ou%20já%20trabalhou%20conosco).  
+Após ter lido todo o material acima, antes de tomar sua decisão final, sugerimos que assista novamente aos vídeos e também leia as [opiniões das pessoas que trabalham ou que já trabalharam conosco](Opiniões%20de%20quem%20trabalha%20ou%20já%20trabalhou%20conosco).  
 
 Por fim, se você realmente acredita que possui o perfil, características e comportamentos das pessoas que buscamos, POR FAVOR candidate-se, pois será muito bem vindo(a) na Simbiose.
 
