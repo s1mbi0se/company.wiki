@@ -6,6 +6,9 @@ Diante disso, visando alinhar as expectativas, descrevemos abaixo TUDO o que voc
 
 **Importante:** Não perca tempo se inscrevendo no processo ANTES de ter lido e cumprido com as etapas descritas abaixo, pois sua inscrição certamente NÃO será considerada para a próxima fase.  
 
+### Opiniões
+Após ler tudo sobre nossa [cultura](nossa-cultura) e [valores](nossos-valores), é fundamental que você [assista aos videos e leia os depoimentos](Opiniões-de-quem-trabalha-ou-já-trabalhou-conosco) de quem trabalha ou já trabalhou conosco..   
+
 ### Materiais de estudo
 Antes de você se inscrever em nosso processo de seleção, pedimos que você estude o material abaixo, pois eles são utilizados durante o processo seletivo.   
 
