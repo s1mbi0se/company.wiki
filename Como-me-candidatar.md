@@ -2,7 +2,7 @@ Caso tenha interesse em sonhar conosco, basta preencher o formulário abaixo e a
 
 * Processo de Seleção **Técnico**:
 
-[Formulário de Inscrição no Processo Seletivo Técnico - 2017](https://docs.google.com/a/simbioseventures.com/forms/d/e/1FAIpQLSfafWBKDdxuquzhLybtwPORwMPhvGtfjgDiCTKYbDZ1aSxg-w/viewform)
+[Formulário de Inscrição no Processo Seletivo Técnico - 2018](https://docs.google.com/forms/d/e/1FAIpQLSeNRjBg2iqaY1v-I9y9mpCfCFlo8btlW9jVuPfFf7hsLocR0A/viewform)
 
 Detalhes do Processo:  
 http://medium.com/@simbioseventure/processo-de-seleção-simbiose-2017-f5da6eb4023e
@@ -11,7 +11,7 @@ http://medium.com/@simbioseventure/processo-de-seleção-simbiose-2017-f5da6eb40
 
 * Processo de Seleção **Comercial**:
 
-[Formulário de Inscrição no Processo Seletivo **Comercial** - 2017](https://docs.google.com/forms/d/e/1FAIpQLSfCsZ4RDERg6a6CIROO4OaKFj_Naw7JGDxxya4ep00SssbznQ/viewform)
+Formulário de Inscrição no Processo Seletivo **Comercial** - 2017
 
 Detalhes do Processo:  
 https://medium.com/@simbioseventure/processo-de-sele%C3%A7%C3%A3o-comercial-2017-c22c35ed2be0
