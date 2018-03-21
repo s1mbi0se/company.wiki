@@ -1,4 +1,4 @@
-O processo de seleção da Simbiose é simples e relativamente rápido, variando entre 30 e 45 dias corridos.
+O processo de seleção da Simbiose é complexo e demora de 60 a 90 dias.
 
 Importante: Por uma questão de respeito, TODAS as pessoas que participam do nosso processo de seleção SEMPRE recebem algum retorno sobre sua evolução ou não para a próxima fase do processo seletivo.
 
@@ -6,7 +6,7 @@ Importante: Por uma questão de respeito, TODAS as pessoas que participam do nos
 O processo se inicia através do preenchimento de um formulário online, conforme descrito na página: [como se candidatar](Como%20me%20candidatar).
 
 ### 2) Avaliação das Respostas
-Prazo: em até 7 dias após o envio de suas respostas;  
+Prazo: em até 15 dias após o envio de suas respostas;  
 Semanalmente revisamos todas as novas inscrições e avisamos as pessoas que passaram (ou não) para a próxima fase do processo.
 
 ### 3) Teste prático de habilidades/competências específicas (técnicas)
