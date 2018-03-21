@@ -41,7 +41,7 @@ Após ler tudo sobre nosso sonho, valores e cultura, sugerimos que leia sobre ca
 - [Férias e Feriados](Férias-e-Feriados)  
 - [Regras para Investimento em Cursos e Treinamentos](Regras-para-Investimento-em-Cursos-e-Treinamentos)  
 
-Atente-se principalmente ao fato de que TODAS as pessoas que entram na empresa [começam recebendo a remuneração equivalente a primeira faixa do nosso plano de carreira](https://github.com/s1mbi0se/company/wiki/Plano%20de%20Carreira#funcionamento-do-plano-de-carreira) (por volta de R$ 1.300,00), independente se você atualmente recebe muito mais que isso.  
+Atente-se principalmente ao fato de que TODAS as pessoas que entram na empresa [começam recebendo a remuneração equivalente as primeiras faixas do nosso plano de carreira](https://github.com/s1mbi0se/company/wiki/Plano%20de%20Carreira#funcionamento-do-plano-de-carreira) (entre R$ 1.381,00 e R$ 3.519,47 por mês), independente se você atualmente recebe muito mais que isso.  
 Portanto, caso sua expectativa de remuneração inicial seja superior ao valor da primeira faixa do plano de carreira, não perca tempo se candidatando, pois essa questão/valor não é "negociável".
 
 **De qualquer maneira, vale ressaltar que essa remuneração inicial é válida apenas para os primeiros 6 meses, considerando que você terá a oportunidade de demonstrar sua capacidade nesse curto período e poderá crescer para outras faixas do plano de carreira, após a primeira revisão.**  
