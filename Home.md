@@ -1,4 +1,4 @@
-## Empresa (Público)
+## Empresa 
   - [Por que "Simbiose"?](Por-que-Simbiose%3F)
   - [Nosso Sonho](Nosso-Sonho)
   - [Nossos Valores](Nossos-Valores)
@@ -20,7 +20,7 @@
     - [Distribuição geográfica da nossa equipe](Distribuição-geográfica-da-nossa-equipe)
   
 
-## Processo de Seleção e Contratação (Público)
+## Processo de Seleção e Contratação 
   - [O que devo saber antes de me candidatar?](O-que-devo-saber-antes-de-me-candidatar)
   - [Fluxo e prazos](Fluxo-e-prazos)
   - [Como me candidatar](Como-me-candidatar)
@@ -32,7 +32,7 @@
   - [Opiniões de quem trabalha ou já trabalhou conosco](Opiniões-de-quem-trabalha-ou-já-trabalhou-conosco)
 
 
-## Projetos e Iniciativas Internas (Público/Privado)
+## Projetos e Iniciativas Internas 
   - [Desafios Simbiose](Desafios-Simbiose)
   - [Workshops Pessoais](Workshops-Pessoais)
   - [Hackathon](Hackathon)
@@ -42,18 +42,18 @@
   - [Eu também sou dono!](Eu-também-sou-dono)
 
 
-## Projetos & Produtos Simbiose (Público/Privado)
+## Projetos & Produtos Simbiose 
   - [Conceito Simbiótico](Conceito-Simbiótico)
   - [Mercado Foco](Mercado-Foco)
   - [Lista dos Projetos & Produtos](Lista-dos-Projetos-&-Produtos)
 
 
-## Documentos e Procedimentos Internos (Privado)
+## Documentos e Procedimentos Internos 
   - **Operações e Organizações Internas**
     - [Reuniões Oficiais e Horários](Reuniões-Oficiais-e-Horários)
     - [Comitê para Análise e Crescimento de Produtos](Comitê-para-Análise-e-Crescimento-de-Produtos)
 
-## Ferramentas Utilizadas no Dia a Dia (Público)
+## Ferramentas Utilizadas no Dia a Dia 
   - Comunicação
     - [Voz e texto - Discord](https://discordapp.com/)
     - [Compartilhamento de Tela - Appear.in](https://appear.in/)
@@ -66,7 +66,7 @@
     - [MySQL Workbench](https://www.mysql.com/products/workbench/)
     - [Sequelpro (Mac)](http://www.sequelpro.com/)
 
-## Leituras e Cursos Recomendados (Público)
+## Leituras e Cursos Recomendados 
   - Empreendedorismo, Gestão e Produtos:
     - [Startup e Empreendedorismo](Links-sobre-Startup-e-Empreendedorismo)
     - [Criação e Gestão de Produtos](Criação-e-Gestão-de-Produtos)
