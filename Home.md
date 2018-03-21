@@ -51,43 +51,7 @@
 ## Documentos e Procedimentos Internos (Privado)
   - **Operações e Organizações Internas**
     - [Reuniões Oficiais e Horários](Reuniões-Oficiais-e-Horários)
-    - [Comitê para Avaliação de Arquitetura](Comitê-para-Avaliação-de-Arquitetura)
-    - [Comitê para Avaliação de Ideias](Comitê-para-Avaliação-de-Ideias)
     - [Comitê para Análise e Crescimento de Produtos](Comitê-para-Análise-e-Crescimento-de-Produtos)
-  - **Tecnologia**
-    - Infraestrutura
-      - [Nossa Infraestrutura](Nossa-Infraestrutura)
-      - [Procedimento para Solicitações de Infra](Procedimento-para-Solicitações-de-Infra)
-    - Monitoramento
-      - [Nossos Monitoramentos](Nossos-Monitoramentos)
-      - [Procedimento para Solicitações de Monitoramento](Procedimento-para-Solicitações-de-Monitoramento)
-    - [Regras de SLA e Atendimento](Regras-de-SLA-e-Atendimento)
-    - [Regras de Desenvolvimento e Deploy](Regras-de-Desenvolvimento-e-Deploy)
-  - **RH**
-    - [Informações da Equipe](Informações-da-Equipe)
-    - [Contrato de Trabalho e Outros Documentos](Contrato-de-Trabalho-e-Outros-Documentos)
-    - [Holerite e Procedimentos Mensais](Holerite-e-Procedimentos-Mensais)
-    - [Controle de Férias e Faltas](Controle-de-Férias-e-Faltas)
-    - [Avaliações de Desempenho](Avaliações-de-Desempenho)
-    - [Procedimento para entrada de uma nova pessoa na equipe](Procedimento-para-entrada-de-uma-nova-pessoa)
-    - [Procedimento para saída de uma pessoa da equipe](Procedimento-para-saída-de-uma-pessoa)
-    - [Procedimento para Solicitações o RH](Procedimento-para-Solicitações-o-RH)
-
-
-## Tecnologias e Conceitos Utilizados (Público)
-  - [Linguagens](Linguagens-Utilizadas)
-  - Armazenamento de Dados
-    - SQL/Relacional
-      - [MySQL](MySQL)
-    - NoSQL
-      - [Aerospike](Aerospike)
-      - [ElasticSearch](ElasticSearch)
-  - [Processamento de Dados](Processamento-de-Dados)
-  - [Information Retrieval](Information-Retrieval)
-  - [Machine Learning](Machine-Learning)
-  - [Container e Orquestração](Container-e-Orquestração)
-  - [Linux](Linux)
-
 
 ## Ferramentas Utilizadas no Dia a Dia (Público)
   - Comunicação
@@ -95,7 +59,7 @@
     - [Compartilhamento de Tela - Appear.in](https://appear.in/)
   - Desenvolvimento
     - [PyCharm](https://www.jetbrains.com/pycharm/)
-    - [Eclipse](https://eclipse.org/)
+    - [IntelliJ](https://www.jetbrains.com/idea/)
     - [Sublime](https://www.sublimetext.com/)
   - Acesso Remoto
   - Acesso a Banco
@@ -116,9 +80,3 @@
     - [Materiais sobre Python](Links-sobre-Python)
     - [Materiais sobre Java](Links-sobre-Java)
     - [Git 101](Git-101)
-
-  - Publicidade e Mídia:
-    - [Nova Publicidade Digital (DSP, SSP, etc..)](Nova-Publicidade-Digital)
-
-  - Outros/Diversos:
-    - [Investimento em Bolsa de Valores](Investimento-em-Bolsa-de-Valores)
