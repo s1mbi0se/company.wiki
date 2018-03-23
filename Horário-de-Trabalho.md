@@ -25,5 +25,5 @@ Através do link abaixo, (disponível apenas para pessoas da Simbiose), é poss�
 4) Os horários de almoço e/ou lanche devem ficar em branco; (mas você pode fazer 6 horas "diretas" se preferir)  
 5) Seus horários preferencialmente não devem superar 8 horas por dia;  
 6) Caso, excepcionalmente, precise fazer apenas 3 horas em um determinado dia da semana, essas 3 horas restantes devem ser "compensadas" em outros dias da MESMA semana;  
-7) Seus horários de trabalho devem ser alocados entre 7:00 AM e 10:00 PM, de segunda-feira a sexta-feira.  
+7) Seus horários de trabalho devem ser alocados entre 7:00 AM e 20:00 PM, de segunda-feira a sexta-feira.  
 7) O total de horas trabalhadas na semana deve ser igual a 30; 
