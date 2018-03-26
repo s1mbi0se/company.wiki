@@ -16,4 +16,4 @@ Diante disso, listamos abaixo alguns itens que acreditamos ser os principais "di
 
 7) Evolução rápida e transformação profunda. As pessoas que trabalham conosco não apenas crescem e melhoram em aspectos técnicos, mas principalmente evoluem como pessoas e profissionais, em decorrência das exigências, disciplina e regras que incentivamos na empresa.
 
-8) Premiações e bonificações frequentes através das diversas [iniciativas internas](https://github.com/s1mbi0se/company/wiki#projetos-e-iniciativas-internas-p%C3%BAblicoprivado) da empresa, cuja participação é opcional.
+8) Premiações e bonificações frequentes através das diversas [iniciativas internas](https://github.com/s1mbi0se/company/wiki#projetos-e-iniciativas-internas) da empresa, cuja participação é opcional.
