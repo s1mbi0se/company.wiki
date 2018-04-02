@@ -2,12 +2,12 @@ Caso tenha interesse em sonhar conosco, basta preencher o formulário abaixo e a
 
 * Processo de Seleção **Técnico**:
 
-[Formulário de Inscrição no Processo Seletivo Técnico - 2018 - Para pessoas com inglês FLUENTE (Conversação)](https://docs.google.com/forms/d/e/1FAIpQLSeNRjBg2iqaY1v-I9y9mpCfCFlo8btlW9jVuPfFf7hsLocR0A/viewform)
+[Formulário de Inscrição no Processo Seletivo Técnico - 2018 - **Para pessoas com inglês FLUENTE (Conversação)**](https://docs.google.com/forms/d/e/1FAIpQLSeNRjBg2iqaY1v-I9y9mpCfCFlo8btlW9jVuPfFf7hsLocR0A/viewform)
 
 Detalhes do Processo:  
 https://medium.com/@simbioseventure/processo-de-sele%C3%A7%C3%A3o-t%C3%A9cnico-2018-c40c53682076
 
-[Formulário de Inscrição no Processo Seletivo Técnico - 2018 - Para pessoas com inglês avançado (leitura e escrita)](https://docs.google.com/forms/d/e/1FAIpQLSdHPMY-3dwjpsLGoNOaJW7SV9-F4ry9WcFz--FNpswJ_KK6kA/viewform?usp=sf_link)
+[Formulário de Inscrição no Processo Seletivo Técnico - 2018 - **Para pessoas com inglês avançado (leitura e escrita)**](https://docs.google.com/forms/d/e/1FAIpQLSdHPMY-3dwjpsLGoNOaJW7SV9-F4ry9WcFz--FNpswJ_KK6kA/viewform?usp=sf_link)
 
 Detalhes do Processo:  
 https://medium.com/@simbioseventure/processo-de-sele%C3%A7%C3%A3o-t%C3%A9cnico-2018-para-pessoas-sem-ingl%C3%AAs-fluente-ddbfe6112b43
