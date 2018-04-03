@@ -15,7 +15,8 @@ Diante disso, apresentamos abaixo opiniões positivas e negativas de diversas pe
 [![Opinião João](http://img.youtube.com/vi/t6-zglaWong/0.jpg)](http://www.youtube.com/watch?v=t6-zglaWong) | [![Opinião Hermogenes](http://img.youtube.com/vi/pNuB6eqaCPI/0.jpg)](http://www.youtube.com/watch?v=pNuB6eqaCPI)
  Lucas | Rafael
 [![Opinião Lucas](http://img.youtube.com/vi/qFdzIdjmxx8/0.jpg)](http://www.youtube.com/watch?v=qFdzIdjmxx8) | [![Opinião Rafael](http://img.youtube.com/vi/zjUS2r3l-80/0.jpg)](http://www.youtube.com/watch?v=zjUS2r3l-80)
-
+ Giovanne **(ex-colaborador)** | 
+[![Opinião Giovanne](http://img.youtube.com/vi/B1np_ZLiLek/0.jpg)](http://www.youtube.com/watch?v=B1np_ZLiLek)
 
 ## Opiniões por texto
 
