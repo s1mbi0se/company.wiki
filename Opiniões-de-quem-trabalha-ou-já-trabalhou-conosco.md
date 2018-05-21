@@ -9,7 +9,7 @@ Diante disso, apresentamos abaixo opiniões positivas e negativas de diversas pe
  José Neto | Rodrigo
  --- | ---
 [![Opinião José Neto](http://img.youtube.com/vi/ZgY-cFIQPz8/0.jpg)](http://www.youtube.com/watch?v=ZgY-cFIQPz8) | [![Opinião Rodrigo](http://img.youtube.com/vi/AqkVSRxNMoQ/0.jpg)](http://www.youtube.com/watch?v=AqkVSRxNMoQ)
- João Pedro **(ex-colaborador)** | Amanda **(ex-colaborador)**
+ João Pedro **(ex-colaborador)** | Amanda **(ex-colaboradora)**
 [![Opinião Lucas](http://img.youtube.com/vi/guL87bK1rm0/0.jpg)](http://www.youtube.com/watch?v=guL87bK1rm0) | [![Opinião Amanda](http://img.youtube.com/vi/EQaBMIZOlig/0.jpg)](http://www.youtube.com/watch?v=EQaBMIZOlig)
  João | Hermogenes
 [![Opinião João](http://img.youtube.com/vi/t6-zglaWong/0.jpg)](http://www.youtube.com/watch?v=t6-zglaWong) | [![Opinião Hermogenes](http://img.youtube.com/vi/pNuB6eqaCPI/0.jpg)](http://www.youtube.com/watch?v=pNuB6eqaCPI)
