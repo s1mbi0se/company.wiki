@@ -32,8 +32,6 @@ Caso a pessoa não atinja a pontuação mínima necessária para que possa ser p
 
 Caso a pessoa não apresente evoluções / melhoras em duas avaliações consecutivas, provavelmente será convidada a deixar de trabalhar conosco, visto que não compartilha dos [nossos valores](nossos-valores) e, consequentemente, não é a pessoa ideal para nos ajudar a conquistar o [nosso sonho](nosso-sonho).
 
-**IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, começar de baixo, tendo sua remuneração inicial as primeiras faixas do plano de carreira! Ninguém pode iniciar ganhando mais do que estabelece as primeiras faixas do plano de carreira, independentemente de quem seja ou quais competências e qualificações tenha.
-Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira avaliação de desempenho, que acontece religiosamente após 6 meses da data de entrada na empresa.
 
 ## Exemplo de uma avaliação
 No link abaixo você consegue ouvir um exemplo real de uma avaliação do plano de carreira de um dos membro da nossa equipe.
