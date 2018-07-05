@@ -61,7 +61,7 @@ Pelo ponto de vista de equipe, no final do ano, após um grande e rigoroso proce
 
 ### Início de 2016
 
-Todos os produtos e serviços que tiveram seu desenvolvimento iniciado em 2015, serão lançamos nos primeiros meses de 2016.
+Todos os produtos e serviços que tiveram seu desenvolvimento iniciado em 2015, serão lançados nos primeiros meses de 2016.
 
 PS: Continuamos totalmente independentes, sem precisar de nenhum capital externo para crescer e evoluir nossos projetos e sonhos.  
 
