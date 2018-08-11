@@ -1,6 +1,6 @@
 Obrigado por considerar trabalhar conosco e contribuir para a realização do [nosso sonho](nosso-sonho).
 
-Antes de ler qualquer outra página da nossa wiki, pedimos que leia e entenda o [motivo de termos criamos essa wiki](Por-que-criamos-essa-wiki%3F).
+Antes de ler qualquer outra página da nossa wiki, pedimos que leia e entenda o [**motivo de termos criamos essa wiki**](Por-que-criamos-essa-wiki%3F).
 
 Trabalhar na Simbiose não é NADA convencional, visto que temos uma [cultura](nossa-cultura) e [valores](nossos-valores) muito fortes e únicos, que realmente levamos "ao pé da letra".
 
