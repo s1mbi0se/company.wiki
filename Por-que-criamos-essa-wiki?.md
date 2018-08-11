@@ -1,4 +1,4 @@
-**Transparência** e **alinhamento de expectativas**, esses são os dois principais motivos que nos levou a criar essa wiki pública.
+**Transparência** e **alinhamento de expectativas**, esses são os dois principais motivos que nos levaram a criar essa wiki pública.
 
 ## Transparência
 Apesar das nossas opiniões e forma de trabalho não agradarem à todos, nós não temos nenhum medo de falar o que pensamos e buscamos.
