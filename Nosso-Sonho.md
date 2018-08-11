@@ -11,5 +11,6 @@ Nosso objetivo é criar um ecossistema onde boas pessoas, principalmente desenvo
 ### Então a Simbiose é uma "aceleradora"?
 Não. Nós somos o que os Americanos chamam de "startup studio, a company that creates new companies".
 
-Nós não buscamos projetos externos para investir ou acelerar. Nós buscamos boas pessoas, com o perfil e atitudes certas, para capacitar e apoiar, até que se tornem bem sucedidas.  
-Para nós o que conta são as pessoas (certas) e não as ideias!
+Nós não buscamos projetos externos para investir ou acelerar. Nós buscamos boas pessoas, com o perfil e atitudes certas, para capacitar e apoiar, até que se tornem bem sucedidas. Para nós o que conta são as pessoas (certas) e não as ideias!
+
+Nosso foco principal está no desenvolvimento individual, pessoal e profissional, de cada uma das nossas pessoas.
