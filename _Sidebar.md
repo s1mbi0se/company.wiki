@@ -1,7 +1,7 @@
 **[Página Inicial](home)**
 
 # Sobre essa wiki
-  - [Por que criamos essa wiki?](Por-que-criamos-essa-wiki%3F) - Leia essa página primeiro!
+  - [Por que criamos essa wiki?](Por-que-criamos-essa-wiki%3F) - **Leia essa página primeiro**!
 
 # Empresa 
   - [Por que "Simbiose"?](Por-que-Simbiose%3F)
