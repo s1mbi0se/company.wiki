@@ -1,7 +1,7 @@
 **Transparência** e **alinhamento de expectativas**, esses são os dois principais motivos que nos levaram a criar essa wiki pública.
 
 ## Transparência
-Apesar das nossas opiniões e forma de trabalho não agradarem à todos, nós não temos nenhum medo de falar o que pensamos e buscamos.
+Apesar das nossas opiniões e forma de trabalho não agradarem à todos, nós não temos nenhum receio de falar o que pensamos e buscamos.
 
 Nós acreditamos que se todas as empresas falassem abertamente o que desejam e esperam das pessoas com quem trabalham, existiria menos frustração e infelicidade nas relações de trabalho.
 
