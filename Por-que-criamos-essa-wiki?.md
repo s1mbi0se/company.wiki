@@ -14,4 +14,4 @@ Entenda que nosso objetivo é apenas alinhar expectativas logo de início, para 
 
 Apesar da nossa forma forte de colocar nossas opiniões, nós realmente acreditamos que não existem pessoas "boas" ou "ruins", mas sim algumas que estão mais alinhadas com a nossa forma pensar e trabalhar.
 
-Portanto, ao ler o conteúdo da nossa wiki, se alguma das nossas opiniões te gerar desconforto, pedimos gentilmente que não encare isso como sendo um ataque ou falta de respeito com a sua pessoa, mas sim como uma forma de você saber rapidamente se deve ou não investir seu tempo se relacionando conosco.
+Portanto, ao ler o conteúdo da nossa wiki, **se alguma das nossas opiniões te gerar desconforto, pedimos gentilmente que não encare isso como sendo um ataque ou falta de respeito com a sua pessoa, mas sim como uma forma de você saber rapidamente se deve ou não investir seu tempo se relacionando conosco**.
