@@ -6,14 +6,14 @@ Diante disso, apresentamos abaixo opiniões positivas e negativas de diversas pe
 
 ## Opiniões por vídeo
 
- José Neto | Rodrigo
+ José Neto **(ex-colaborador)** | Rodrigo
  --- | ---
 [![Opinião José Neto](http://img.youtube.com/vi/ZgY-cFIQPz8/0.jpg)](http://www.youtube.com/watch?v=ZgY-cFIQPz8) | [![Opinião Rodrigo](http://img.youtube.com/vi/AqkVSRxNMoQ/0.jpg)](http://www.youtube.com/watch?v=AqkVSRxNMoQ)
- João Pedro **(ex-colaborador)** | Amanda **(ex-colaboradora)**
+ João Pedro | Amanda **(ex-colaboradora)**
 [![Opinião Lucas](http://img.youtube.com/vi/guL87bK1rm0/0.jpg)](http://www.youtube.com/watch?v=guL87bK1rm0) | [![Opinião Amanda](http://img.youtube.com/vi/EQaBMIZOlig/0.jpg)](http://www.youtube.com/watch?v=EQaBMIZOlig)
  João | Hermogenes
 [![Opinião João](http://img.youtube.com/vi/t6-zglaWong/0.jpg)](http://www.youtube.com/watch?v=t6-zglaWong) | [![Opinião Hermogenes](http://img.youtube.com/vi/pNuB6eqaCPI/0.jpg)](http://www.youtube.com/watch?v=pNuB6eqaCPI)
- Lucas **(ex-colaborador)** | Rafael
+ Lucas **(ex-colaborador)** | Rafael **(ex-colaborador)**
 [![Opinião Lucas](http://img.youtube.com/vi/qFdzIdjmxx8/0.jpg)](http://www.youtube.com/watch?v=qFdzIdjmxx8) | [![Opinião Rafael](http://img.youtube.com/vi/zjUS2r3l-80/0.jpg)](http://www.youtube.com/watch?v=zjUS2r3l-80)
  Giovanne **(ex-colaborador)** | 
 [![Opinião Giovanne](http://img.youtube.com/vi/B1np_ZLiLek/0.jpg)](http://www.youtube.com/watch?v=B1np_ZLiLek)
