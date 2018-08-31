@@ -58,7 +58,7 @@ Essas são regras definidas para guiar nossos projetos de uma forma padronizada,
 
 As regras não foram criadas para impôr preferências pessoais de quaisquer membros da equipe.
 
-Como consequência das regras serem usadas para melhor o trabalho, qualidade e consistência, elas podem ser mudadas, caso uma maneira mais interessante e produtiva apareça, portanto, não são absolutas. Caso tenha sugestões para melhores de nosso processo, basta entrar em contato e iremos todos discutir em conjunto.
+Como consequência das regras serem usadas para melhorar o trabalho, qualidade e consistência, elas podem ser mudadas, caso uma maneira mais interessante e produtiva apareça, portanto, não são absolutas. Caso tenha sugestões para melhoras de nosso processo, basta entrar em contato e iremos todos discutir em conjunto.
 
 Todos os padrões devem ser seguidos conforme orientado em cada um, para qualquer dúvida, sinta-se a vontade para fazer perguntas no chat da empresa ou enviando e-mail para: joaop AT simbioseventures DOT com
 
