@@ -82,6 +82,7 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Development branch:** `develop`
 - **Feature branches:** `feature/nome-da-feature`
 - **Optimization branches:** `optimization/nome-da-otimização`
+- **Tests branches:** `tests/nome-do-teste-ou-pacote`
 - **Fixbugs branches:** `fixbug/bug-sendo-resolvido`
 - **Release branches:** `release/x.x.x`
 
