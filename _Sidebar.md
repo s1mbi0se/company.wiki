@@ -8,7 +8,7 @@
   - [Nosso Sonho](Nosso-Sonho)
   - [Nossos Valores](Nossos-Valores)
   - [Nossa Cultura](Nossa-Cultura)
-    - [Diferenças na Forma de Pensar entre um Dono e um Funcionário](Diferen%C3%A7as-na-Forma-de-Pensar-entre-um-Dono-e-um-Funcion%C3%A1rio)
+    - [Diferenças na Forma de Pensar entre um Dono e um Funcionário](Diferenças-na-Forma-de-Pensar-entre-um-Empreendedor-e-um-Funcionário)
   - [Estrutura Organizacional](Estrutura-Organizacional)
   - [Fale conosco](Fale-conosco)
   - **RH**
