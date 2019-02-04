@@ -9,7 +9,7 @@ Stephen Covey, Os hábitos das pessoas altamente eficazes.
 
 - Quem manda na empresa são nossos clientes/usuários;  
 - Um serviço ou produto "muito bom" não é suficiente para nossos clientes/usuários;
-- [Pense e aja como dono, não como um funcionário](Diferenças%20na%20Forma%20de%20Pensar%20entre%20um%20Dono%20e%20um%20Funcionário);  
+- [Pense e aja como dono, não como um funcionário](Diferenças-na-Forma-de-Pensar-entre-um-Empreendedor-e-um-Funcionário);  
   - Somos uma empresa de "donos". Donos encaram os resultados obtidos de forma pessoal, não apenas profissional.  
 - Faça o bem, sempre;
 - Diga a verdade, sempre; (Não minta ou omita, pois um dia a verdade aparece e sua credibilidade acaba)  
