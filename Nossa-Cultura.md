@@ -47,9 +47,6 @@ Criamos um [plano de carreira](plano-de-carreira) que serve como base para o cre
 
 Não buscamos pessoas que queiram apenas atingir o nível máximo do plano de carreira, pois isso não garantiria a "independência financeira" e, consequentemente, a concretização do [nosso sonho](nosso-sonho).
 
-**IMPORTANTE:** Todas as novas pessoas que entram na empresa devem, obrigatoriamente, "começar de baixo", tendo sua remuneração inicial a primeira faixa do [plano de carreira](plano-de-carreira)! Ninguém pode iniciar ganhando mais do que estabelece a primeira faixa do plano de carreira, independente de quem seja ou quais competências e qualificações tenha.  
-Ainda assim, nada impede que as novas pessoas cresçam e saltem rapidamente para outras faixas do plano de carreira após a realização da primeira [avaliação de desempenho](https://github.com/s1mbi0se/company/wiki/Como-nossas-pessoas-s%C3%A3o-avaliadas#avalia%C3%A7%C3%A3o-individual-semestral), que acontece religiosamente após 6 meses da data de entrada na empresa.
-
 Portanto, se você busca apenas um lugar para "trabalhar" e ganhar "x mil reais por mês", a Simbiose não é o melhor lugar para você.  
 
 ## Cultura sobre forma de trabalho
