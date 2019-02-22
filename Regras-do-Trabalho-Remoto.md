@@ -31,3 +31,11 @@ Qualquer mudança nos seus horários de trabalho devem ser comunicados à direto
 
 * **Seu humor, seus problemas;**  
 Todas as pessoas possuem problemas pessoais/particulares que, as vezes, afetam o humor e capacidade de lidar com situações ou outras pessoas. Ainda assim, é esperado que você tenha autocontrole e não "desconte seus problemas" nos seus colegas de trabalho.  
+
+
+***
+
+## Dúvidas sobre como é trabalhar remotamente?
+Assista ao vídeo abaixo e entenda melhor o como funciona na prática trabalhar remotamente na Simbiose.
+
+[![Como funciona o trabalho remoto na Simbiose](http://img.youtube.com/vi/C1o9oFHt7Ww/0.jpg)](https://www.youtube.com/watch?v=C1o9oFHt7Ww)
