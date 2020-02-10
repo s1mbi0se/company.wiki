@@ -4,40 +4,13 @@
 - [Regras atuais](#regras-atuais)
     - [Versioning e Branching](#versioning-e-branching)
         - [Padronização dos nomes dos branches](#padronização-dos-nomes-dos-branches)
-        - [Ferramenta git flow](#ferramenta-git-flow)
-            - [Nota sobre a inicialização](#nota-sobre-a-inicialização)
-            - [GUI](#gui)
-    - [Code Review](#code-review)
-        - [Processo](#processo)
-        - [Quantidade de reviewers](#quantidade-de-reviewers)
-        - [O que avaliar em um Code Review](#o-que-avaliar-em-um-code-review)
-        - [Referências](#referências)
-    - [Code Styling Guide](#code-styling-guide)
-        - [Python](#python)
-        - [Javascript](#javascript)
     - [Boas práticas de programação](#boas-práticas-de-programação)
         - [Nomes](#nomes)
         - [Espaçamento](#espaçamento)
         - [Estruturas de controle](#estruturas-de-controle)
         - [Variáveis globais](#variáveis-globais)
         - [Idioma e padronização](#idioma-e-padronização)
-    - [Princípios de desenvolvimento: 12-Factor Apps](#princípios-de-desenvolvimento-12-factor-apps)
-    - [Organização de tarefas](#organização-de-tarefas)
-    - [Padrões de API](#padrões-de-api)
-        - [Padrões de status HTTP](#padrões-de-status-http)
-        - [Mensagem de retorno de sucesso](#mensagem-de-retorno-de-sucesso)
-        - [Mensagem de retorno de erro](#mensagem-de-retorno-de-erro)
-            - [Especificação](#especificação)
-            - [Exemplos](#exemplos)
-    - [Arquivo de Changelog](#arquivo-de-changelog)
-    - [Informações confidenciais e/ou sensíveis](#informações-confidenciais-eou-sensíveis)
-    - [Arquivo de configuração](#arquivo-de-configuração)
-        - [Descrição e motivação](#descrição-e-motivação)
-        - [Formato do arquivo](#formato-do-arquivo)
-        - [Arquivo sample](#arquivo-sample)
-        - [Acesso às configurações dentro do projeto](#acesso-às-configurações-dentro-do-projeto)
     - [Padrão de mensagem de commit](#padrão-de-mensagem-de-commit)
-    - [Revisão posterior de código](#revisão-posterior-de-código)
     - [Test Driven Development](#test-driven-development)
     - [Produtividade](#produtividade)
         - [Alias](#alias)
@@ -47,8 +20,6 @@
             - [Exemplo 4](#exemplo-4)
         - [ctrl + r](#ctrl--r)
         - [Refactor](#refactor)
-- [Pautas Futuras](#pautas-futuras)
-- [Pautas sugeridas pela equipe](#pautas-sugeridas-pela-equipe)
 
 <!-- /MarkdownTOC -->
 
@@ -86,6 +57,7 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Fixbugs branches:** `fixbug/bug-sendo-resolvido`
 - **Release branches:** `release/x.x.x`
 
+## Boas práticas de programação
 
 ### Nomes
 Para o significado dos nomes, como regra geral, é bom adotar o formato:
