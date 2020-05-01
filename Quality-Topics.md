@@ -47,16 +47,17 @@ Descrição mais detalhada da ferramenta:
 https://github.com/nvie/gitflow
 
 ### Padronização dos nomes dos branches
-Para manter a organização dos repositórios de forma consistentes entre todos os projetos, devemos aplicar o padrão seguinte (o mesmo sugerido pelo git flow):
+Para manter a organização dos repositórios de forma consistentes entre todos os projetos, devemos aplicar o padrão seguinte (nos baseamos [nesta padronização](https://deepsource.io/blog/git-branch-naming-conventions/)):
 
 - **Production releases branch:** `master`
 - **Development branch:** `develop`
-- **Feature branches:** `feature/nome-da-feature`
-- **Optimization branches:** `optimization/nome-da-otimização`
-- **Tests branches:** `tests/nome-do-teste-ou-pacote`
-- **Fixbugs branches:** `fixbug/bug-sendo-resolvido`
+- **Feature branches:** `feature/123-nome-da-feature`
+- **Optimization branches:** `optimization/123-nome-da-otimização`
+- **Tests branches:** `tests/123-nome-do-teste-ou-pacote`
+- **Fixbugs branches:** `fixbug/123-bug-sendo-resolvido`
 - **Release branches:** `release/x.x.x`
 
+Obs.: Note que os números representam os IDs das tarefas sendo desenvolvidas
 ## Boas práticas de programação
 
 ### Nomes
