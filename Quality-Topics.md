@@ -52,7 +52,6 @@ Para manter a organização dos repositórios de forma consistentes entre todos 
 - **Production releases branch:** `master`
 - **Development branch:** `develop`
 - **Feature branches:** `feature/123-nome-da-feature`
-- **Optimization branches:** `optimization/123-nome-da-otimização`
 - **Tests branches:** `tests/123-nome-do-teste-ou-pacote`
 - **Fixbugs branches:** `fixbug/123-bug-sendo-resolvido`
 - **Release branches:** `release/x.x.x`
