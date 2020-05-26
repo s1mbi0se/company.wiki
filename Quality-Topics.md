@@ -193,27 +193,23 @@ console.log(GLOBALS.variable_a);
 
 A motivação de ter um padrão de mensagem advém da necessidade de reler as mesmas para entender o que aconteceu recentemente em um repositório a um nível mais granular.
 
-O padrão de commit que será seguido está disponível online em [How to write a Git Commit Message](http://chris.beams.io/posts/git-commit/). Os pontos seguidos à risca são 3, 4 e 5, tanto para mensagens curtas como longas. As mensagens mais longas, que tem um corpo, devem seguir os padrões 1, 2, 6 e 7 também.
+O padrão de commit que será seguido está disponível online em [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#specification). 
 
-Segue abaixo o que cada um dos pontos diz. Deve-se ler o link fornecido para se entender cada um desses pontos em detalhes.
+Para toda mensagem de commit deve-se definir um dos prefixos abaixo:
+- **Feat**: add translation method to 
+- **Fix**: solve bug on insertion flow
+- **Test**: add test for replication message
+- **Docs**: add parameter on query docstring
 
-1. Separar título do corpo da mensagem com uma linha em branco
-2. Limitar o título a 50 caracteres
-3. Iniciar título com letra maiúscula
-4. Não termine o título com um ponto final
-5. Utilize o imperativo no título do commit
-6. Limite as linhas do corpo da mensagem a 72 caracteres
-7. Utilize o corpo da mensagem para explicar o que e o por quê ao invés de como foi feito
-
-Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa. No inglês, o padrão do título é basicamente completar `This commit will ` com o que você fez. Tal como `Change core data structures`. No português, basta completar `Este commit `, que resultaria em uma mensagem `Muda a estrutura de dados do core`.
+Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa, no nosso caso sempre o inglês. O padrão é explicitar claramente e de maneira unitária o que foi alterado naquele commit como `Feat: add core data replication structure`.
 
 Exemplos:
 ```bash
 # RUIM
-Modifiquei a estrutura de posting list
+I have changed the data replication structure
 
 # BOM
-Modifica a estrutura de posting list
+Feat: add core data replication structure
 ```
 
 
