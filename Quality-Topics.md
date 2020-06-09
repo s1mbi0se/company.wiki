@@ -10,7 +10,10 @@
         - [Estruturas de controle](#estruturas-de-controle)
         - [Variáveis globais](#variáveis-globais)
         - [Idioma e padronização](#idioma-e-padronização)
-    - [Padrão de mensagem de commit](#padrão-de-mensagem-de-commit)
+    - [Boas práticas em Pull Requests](#boas-práticas-em-pull-requests)
+        - [Padrão dos nomes dos PRs](#padrão-dos-nomes-dos-prs)
+        - [Uso de labels](#uso-de-labels)
+        - [Padrão de mensagem de commit](#padrão-de-mensagem-de-commit)
     - [Test Driven Development](#test-driven-development)
     - [Produtividade](#produtividade)
         - [Alias](#alias)
@@ -188,8 +191,21 @@ GLOBALS = {
 console.log(GLOBALS.variable_a);
 ```
 
+## Boas práticas em Pull Requests
+### Padrão dos nomes dos PRs
+Os nomes dos PRs devem ser compostos por uma frase sucinta de até 120 caracteres que resuma bem qual funcionalidade está sendo adicionada ou qual bug está sendo resolvido naquele Pull Request. Abaixo você pode visualizar exemplos de um nome ruim e de um bom nome para determinado PR. 
 
-## Padrão de mensagem de commit
+```
+// RUIM
+feature/create a new tool to the API query flow
+
+// BOM
+Create a SQL parser method on the data access flow
+```
+
+### Uso de labels
+
+### Padrão de mensagem de commit
 
 A motivação de ter um padrão de mensagem advém da necessidade de reler as mesmas para entender o que aconteceu recentemente em um repositório a um nível mais granular.
 
