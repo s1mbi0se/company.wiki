@@ -204,12 +204,15 @@ Create a SQL parser method on the data access flow
 ```
 
 ### Uso de labels
-Nos repositórios da Simbiose é uma regra que sejam definidas labels em seu PR, para facilitar a identificação do status do seu trabalho. Isso ajuda o revisor a compreender o que ele deve ou não revisar e também dá uma visibilidade para toda a equipe sobre o andamento de cada atividade definida. Abaixo você pode ver cada label possível de ser adicionada em um PR.
+Nos repositórios da Simbiose é uma regra que sejam definidas labels em seu PR, para facilitar a identificação do status do seu trabalho. Isso ajuda o revisor a compreender o que ele deve ou não revisar e também dá uma visibilidade para toda a equipe sobre o andamento de cada atividade definida. Abaixo você pode ver cada label possível de ser adicionada em um PR separada por tipo e por estado.
 
+Tipo do PR:
 - **Bug**: informa que o PR foi criado para a resolução de um bug do sistema;
 - **Feature**: informa que o PR foi criado para adicionar uma nova funcionalidade ou melhorar alguma já existente;
 - **Test**: informa que o PR foi criado para adicionar, corrigir ou melhorar testes existentes no sistema;
 - **Documentation**: informa que o PR foi criado para adicionar alguma documentação necessária no código;
+
+Estado do PR:
 - **Changes Requested**: informa que o PR foi revisado e algumas mudanças foram requisitadas;
 - **In progress**: informa que o PR ainda possui trabalho em desenvolvimento;
 - **Ready**: informa que o trabalho executado no PR está finalizado e pode ser revisado;
