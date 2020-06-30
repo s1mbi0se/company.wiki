@@ -226,10 +226,10 @@ A motivação de ter um padrão de mensagem advém da necessidade de reler as me
 O padrão de commit que será seguido está disponível online em [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#specification). 
 
 Para toda mensagem de commit deve-se definir um dos prefixos abaixo:
-- **Feat**: add translation method to 
-- **Fix**: solve bug on insertion flow
-- **Test**: add test for replication message
-- **Docs**: add parameter on query docstring
+- **feat**: add translation method to 
+- **fix**: solve bug on insertion flow
+- **test**: add test for replication message
+- **docs**: add parameter on query docstring
 
 Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa, no nosso caso sempre o inglês. O padrão é explicitar claramente e de maneira unitária o que foi alterado naquele commit como `Feat: add core data replication structure`.
 
@@ -239,7 +239,7 @@ Exemplos:
 I have changed the data replication structure
 
 # BOM
-Feat: add core data replication structure
+feat: add core data replication structure
 ```
 
 
