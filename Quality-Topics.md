@@ -231,7 +231,7 @@ Para toda mensagem de commit deve-se definir um dos prefixos abaixo:
 - **test**: add test for replication message
 - **docs**: add parameter on query docstring
 
-Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa, no nosso caso sempre o inglês. O padrão é explicitar claramente e de maneira unitária o que foi alterado naquele commit como `Feat: add core data replication structure`.
+Outro ponto importante é a língua na qual essas mensagens estão escritas, que deve ser a mesma que o projeto usa, no nosso caso sempre o inglês. O padrão é explicitar claramente e de maneira unitária o que foi alterado naquele commit como `feat: add core data replication structure`.
 
 Exemplos:
 ```bash
